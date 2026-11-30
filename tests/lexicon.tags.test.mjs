@@ -34,3 +34,10 @@ test("every chapter in tags.json is written the way a tidied tag would be", () =
     assert.equal(typeof chapter.order, "number", `chapter "${chapter.tag}" has no order`);
   }
 });
+
+// The game feedback phrases share the word list but are not a chapter to study.
+test("the feedback tag is accepted on words but hidden from the chapter list", () => {
+  assert.ok(knownTags().includes("feedback"));
+  const feedback = readChapters().find((chapter) => chapter.tag === "feedback");
+  assert.equal(feedback?.hidden, true);
+});

@@ -1,4 +1,5 @@
 import {
+  FEEDBACK_TAG,
   getChapters,
   getWordById,
   getWords,
@@ -222,7 +223,10 @@ async function showGame(game: GameTab, chapter: Chapter): Promise<void> {
 
 /** Words with a recording, which are the only ones a game may say out loud. */
 function spokenWordIds(): string[] {
-  return getWords({ requireAudio: true, includeNeedsReview: false }).map((entry) => entry.id);
+  // The feedback phrases ("Darn", "Good job") have recordings but are not words to learn.
+  return getWords({ requireAudio: true, includeNeedsReview: false, excludeTags: [FEEDBACK_TAG] }).map(
+    (entry) => entry.id
+  );
 }
 
 /** Every word tagged with the chapter. Being flagged for review does not hide a word. */
