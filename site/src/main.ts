@@ -111,6 +111,8 @@ const panelTabs = document.querySelector("#g-tabs");
 const panelBody = document.querySelector("#g-body");
 const guide = document.querySelector("#pg");
 const guideTitle = document.querySelector("#pg-title");
+const phrases = document.querySelector("#phr");
+const phrasesTitle = document.querySelector("#phr-title");
 
 function chapterCard(chapter: Chapter): HTMLElement {
   const decoration = DECORATION[chapter.tag];
@@ -306,6 +308,54 @@ function showGuide(): void {
   if (guideTitle instanceof HTMLElement) guideTitle.hidden = empty;
 }
 
+/** The order the Game Phrases guide lists them in: praise first, then "Darn". */
+const PHRASE_ORDER = ["correct", "good-job", "very-good", "very-good-job", "darn"];
+
+/**
+ * The phrases FishyBird says, read from the lexicon exactly as entered in lexicon.xlsx.
+ * Only text nodes are used, so no Klallam mark is ever reinterpreted.
+ */
+function phraseCard(entry: LexiconEntry): HTMLElement {
+  const card = document.createElement("div");
+  card.className = "pc phrase";
+
+  const klallam = document.createElement("div");
+  klallam.className = "ps";
+  klallam.textContent = entry.klallam;
+
+  const english = document.createElement("div");
+  english.className = "pd";
+  english.textContent = entry.english;
+
+  card.append(klallam, english);
+
+  if (recordingUrl(entry) !== null) {
+    const play = document.createElement("button");
+    play.type = "button";
+    play.className = "p-play";
+    play.textContent = "\u{1F50A}";
+    play.setAttribute("aria-label", `Play "${entry.english}"`);
+    play.addEventListener("click", () => {
+      playRecording(entry);
+    });
+    card.append(play);
+  }
+  return card;
+}
+
+/** Hidden entirely until the phrases are in the lexicon. */
+function showPhrases(): void {
+  const rank = (entry: LexiconEntry) => {
+    const at = PHRASE_ORDER.indexOf(entry.id);
+    return at === -1 ? PHRASE_ORDER.length : at;
+  };
+  const found = getWords({ tags: [FEEDBACK_TAG] }).sort((a, b) => rank(a) - rank(b));
+  phrases?.replaceChildren(...found.map(phraseCard));
+  const empty = found.length === 0;
+  if (phrases instanceof HTMLElement) phrases.hidden = empty;
+  if (phrasesTitle instanceof HTMLElement) phrasesTitle.hidden = empty;
+}
+
 /** The address is what says which chapter and game are open, so back and reload work. */
 function showWhatTheAddressAsksFor(scroll: boolean): void {
   const params = new URLSearchParams(location.search);
@@ -321,6 +371,7 @@ function showWhatTheAddressAsksFor(scroll: boolean): void {
 
 if (grid !== null) grid.replaceChildren(...getChapters().map(chapterCard));
 showGuide();
+showPhrases();
 // A game awards its points as a round ends, which is when the header can catch up.
 panelBody?.addEventListener(GAME_FINISHED_EVENT, showPoints);
 window.addEventListener("popstate", () => showWhatTheAddressAsksFor(false));

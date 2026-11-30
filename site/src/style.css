@@ -737,3 +737,18 @@ body {
     transition: none;
   }
 }
+
+/* Game Phrases: the words FishyBird says, under the pronunciation guide. */
+.pc.phrase {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+.pc.phrase .p-play {
+  align-self: flex-end;
+}
+.pg[hidden],
+.sec-title[hidden] {
+  display: none;
+}
