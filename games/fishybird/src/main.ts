@@ -5,7 +5,7 @@ import eagleUrl from "./eagle.png";
 import orcaUrl from "./orca.png";
 import salmonUrl from "./salmon.png";
 import backgroundUrl from "./background.png";
-import { playCatchChime, playWord } from "./audio";
+import { playCatchChime, playWord, playWrong } from "./audio";
 import { addPlayer, choosePlayer, currentPlayer, listPlayers } from "./players";
 import { roundsFor, saveRound } from "./rounds";
 import { setSoundOn, soundOn } from "./sound";
@@ -493,7 +493,7 @@ class RoundScene extends Phaser.Scene {
     this.wordInPlay = false;
     this.scatter();
     // Wait for the catch sound to finish before presenting the next word,
-    // so the whoop does not overlap the Klallam recording.
+    // so the praise phrase does not overlap the Klallam recording.
     void chime.then(() => this.advance());
   }
 
@@ -517,7 +517,7 @@ class RoundScene extends Phaser.Scene {
     this.wrongGrabs += 1;
     // Gated by its own setting: hearing the word again after a miss is teaching,
     // not the same thing as the player asking for a replay.
-    if (TUNING.replayAudioOnWrong && word !== undefined) playWord(word.audioUrl);
+    playWrong(TUNING.replayAudioOnWrong && word !== undefined ? word.audioUrl : null);
 
     // It wriggles free and bolts, so a wrong answer reads as a miss without relying on colour.
     this.tweens.add({
