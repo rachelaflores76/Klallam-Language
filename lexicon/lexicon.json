@@ -125,10 +125,13 @@
         "U+0075",
         "U+0073"
       ],
-      "english": "cow",
+      "english": "cow / beef",
       "audio": "cow.mp3",
       "image": null,
-      "tags": [],
+      "tags": [
+        "ch-4",
+        "mealtime"
+      ],
       "needs_review": false,
       "review_reasons": []
     },
@@ -3109,6 +3112,5050 @@
       ],
       "needs_review": false,
       "review_reasons": []
+    },
+    {
+      "id": "good-day-most-common-used-anytime",
+      "klallam": "ʔə́y̕ skʷáči.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0315",
+        "U+0020",
+        "U+0073",
+        "U+006B",
+        "U+02B7",
+        "U+00E1",
+        "U+010D",
+        "U+0069",
+        "U+002E"
+      ],
+      "english": "Good day. (most common, used anytime)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "greetings"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "good-morning",
+      "klallam": "ʔə́y̕ kʷaʔčéy̕.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0315",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0061",
+        "U+0294",
+        "U+010D",
+        "U+00E9",
+        "U+0079",
+        "U+0315",
+        "U+002E"
+      ],
+      "english": "Good morning.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "greetings"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "good-evening",
+      "klallam": "ʔə́y̕ táŋən.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0315",
+        "U+0020",
+        "U+0074",
+        "U+00E1",
+        "U+014B",
+        "U+0259",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "Good evening.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "greetings"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "good-night",
+      "klallam": "ʔə́y̕ ʔəsnát.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0315",
+        "U+0020",
+        "U+0294",
+        "U+0259",
+        "U+0073",
+        "U+006E",
+        "U+00E1",
+        "U+0074",
+        "U+002E"
+      ],
+      "english": "Good night.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "greetings"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "did-you-get-here",
+      "klallam": "táči u cxʷ.",
+      "codepoints": [
+        "U+0074",
+        "U+00E1",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "Did you get here?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "greetings"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-got-here",
+      "klallam": "táči cn.",
+      "codepoints": [
+        "U+0074",
+        "U+00E1",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "I got here.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "greetings"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-managed-to-get-here",
+      "klallam": "tačinúŋət cn.",
+      "codepoints": [
+        "U+0074",
+        "U+0061",
+        "U+010D",
+        "U+0069",
+        "U+006E",
+        "U+00FA",
+        "U+014B",
+        "U+0259",
+        "U+0074",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "I managed to get here.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "greetings"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-just-got-here",
+      "klallam": "čaʔtáči cn.",
+      "codepoints": [
+        "U+010D",
+        "U+0061",
+        "U+0294",
+        "U+0074",
+        "U+00E1",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "I just got here.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "greetings"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "goodbye-then-said-first",
+      "klallam": "húy̕ kʷi.",
+      "codepoints": [
+        "U+0068",
+        "U+00FA",
+        "U+0079",
+        "U+0315",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0069",
+        "U+002E"
+      ],
+      "english": "Goodbye, then. (said first)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "greetings"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "goodbye-then-said-first-another-way",
+      "klallam": "húy̕ kʷaʔčaʔ.",
+      "codepoints": [
+        "U+0068",
+        "U+00FA",
+        "U+0079",
+        "U+0315",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0061",
+        "U+0294",
+        "U+010D",
+        "U+0061",
+        "U+0294",
+        "U+002E"
+      ],
+      "english": "Goodbye, then. (said first) (another way)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "greetings"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "goodbye-said-in-response",
+      "klallam": "húy̕.",
+      "codepoints": [
+        "U+0068",
+        "U+00FA",
+        "U+0079",
+        "U+0315",
+        "U+002E"
+      ],
+      "english": "Goodbye. (said in response)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "greetings"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "goodbye-to-you-all-plural",
+      "klallam": "húy̕ hay.",
+      "codepoints": [
+        "U+0068",
+        "U+00FA",
+        "U+0079",
+        "U+0315",
+        "U+0020",
+        "U+0068",
+        "U+0061",
+        "U+0079",
+        "U+002E"
+      ],
+      "english": "Goodbye to you all. (plural)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "greetings"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "how-are-you",
+      "klallam": "ʔəsx̣ʷəníŋ̕ cxʷ.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0073",
+        "U+0078",
+        "U+0323",
+        "U+02B7",
+        "U+0259",
+        "U+006E",
+        "U+00ED",
+        "U+014B",
+        "U+0315",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "How are you?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "how-are-you"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "how-are-you-folks",
+      "klallam": "ʔəsx̣ʷəníŋ̕ cxʷ hay.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0073",
+        "U+0078",
+        "U+0323",
+        "U+02B7",
+        "U+0259",
+        "U+006E",
+        "U+00ED",
+        "U+014B",
+        "U+0315",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+0068",
+        "U+0061",
+        "U+0079",
+        "U+002E"
+      ],
+      "english": "How are you folks?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "how-are-you"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "are-you-good",
+      "klallam": "ʔuʔə́y̕ u cxʷ.",
+      "codepoints": [
+        "U+0294",
+        "U+0075",
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0315",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "Are you good?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "how-are-you"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "are-you-okay",
+      "klallam": "ʔəsƛ̕úʔƛ̕əm̕ u cxʷ.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0073",
+        "U+019B",
+        "U+0315",
+        "U+00FA",
+        "U+0294",
+        "U+019B",
+        "U+0315",
+        "U+0259",
+        "U+006D",
+        "U+0315",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "Are you okay?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "how-are-you"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-m-good",
+      "klallam": "ʔuʔə́y̕ cn.",
+      "codepoints": [
+        "U+0294",
+        "U+0075",
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0315",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "I’m good.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "how-are-you"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-m-okay",
+      "klallam": "ʔəsƛ̕úʔƛ̕əm̕ cn.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0073",
+        "U+019B",
+        "U+0315",
+        "U+00FA",
+        "U+0294",
+        "U+019B",
+        "U+0315",
+        "U+0259",
+        "U+006D",
+        "U+0315",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "I’m okay.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "how-are-you"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-m-sleepy",
+      "klallam": "ʔaʔtútəŋ cn.",
+      "codepoints": [
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+0074",
+        "U+00FA",
+        "U+0074",
+        "U+0259",
+        "U+014B",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "I’m sleepy.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "how-are-you"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-m-hungry",
+      "klallam": "xʷáʔəm cn.",
+      "codepoints": [
+        "U+0078",
+        "U+02B7",
+        "U+00E1",
+        "U+0294",
+        "U+0259",
+        "U+006D",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "I’m hungry.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "how-are-you",
+        "mealtime"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-m-thirsty",
+      "klallam": "šáʔš cn.",
+      "codepoints": [
+        "U+0161",
+        "U+00E1",
+        "U+0294",
+        "U+0161",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "I’m thirsty.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "how-are-you"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-m-happy",
+      "klallam": "šaʔšúʔɬ cn.",
+      "codepoints": [
+        "U+0161",
+        "U+0061",
+        "U+0294",
+        "U+0161",
+        "U+00FA",
+        "U+0294",
+        "U+026C",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "I’m happy.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "how-are-you"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-m-sad",
+      "klallam": "háʔpiʔ cn.",
+      "codepoints": [
+        "U+0068",
+        "U+00E1",
+        "U+0294",
+        "U+0070",
+        "U+0069",
+        "U+0294",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "I’m sad.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "how-are-you"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-m-sick",
+      "klallam": "ʔəsx̣áɬɬ cn.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0073",
+        "U+0078",
+        "U+0323",
+        "U+00E1",
+        "U+026C",
+        "U+026C",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "I’m sick.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "how-are-you"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "thank-you-i-m-thankful",
+      "klallam": "háʔnəŋ cn.",
+      "codepoints": [
+        "U+0068",
+        "U+00E1",
+        "U+0294",
+        "U+006E",
+        "U+0259",
+        "U+014B",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "Thank you. (I’m thankful)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pleasantries"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "thank-you-we-re-thankful",
+      "klallam": "háʔnəŋ st.",
+      "codepoints": [
+        "U+0068",
+        "U+00E1",
+        "U+0294",
+        "U+006E",
+        "U+0259",
+        "U+014B",
+        "U+0020",
+        "U+0073",
+        "U+0074",
+        "U+002E"
+      ],
+      "english": "Thank you. (We’re thankful)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pleasantries"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "you-re-welcome-i-m-also-thankful",
+      "klallam": "ƛ̕áy cn ʔuʔ háʔnəŋ.",
+      "codepoints": [
+        "U+019B",
+        "U+0315",
+        "U+00E1",
+        "U+0079",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+0020",
+        "U+0294",
+        "U+0075",
+        "U+0294",
+        "U+0020",
+        "U+0068",
+        "U+00E1",
+        "U+0294",
+        "U+006E",
+        "U+0259",
+        "U+014B",
+        "U+002E"
+      ],
+      "english": "You’re welcome. (I’m also thankful)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pleasantries"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "you-re-welcome-we-re-also-thankful",
+      "klallam": "ƛ̕áy st ʔuʔ háʔnəŋ.",
+      "codepoints": [
+        "U+019B",
+        "U+0315",
+        "U+00E1",
+        "U+0079",
+        "U+0020",
+        "U+0073",
+        "U+0074",
+        "U+0020",
+        "U+0294",
+        "U+0075",
+        "U+0294",
+        "U+0020",
+        "U+0068",
+        "U+00E1",
+        "U+0294",
+        "U+006E",
+        "U+0259",
+        "U+014B",
+        "U+002E"
+      ],
+      "english": "You’re welcome. (We’re also thankful)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pleasantries"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "it-is-was-good-to-see-you",
+      "klallam": "ʔə́y̕ kʷi ʔaʔ či nəsk̕ʷənnúŋə.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0315",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0069",
+        "U+0020",
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+006E",
+        "U+0259",
+        "U+0073",
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+0259",
+        "U+006E",
+        "U+006E",
+        "U+00FA",
+        "U+014B",
+        "U+0259",
+        "U+002E"
+      ],
+      "english": "It is/was good to see you.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pleasantries"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "it-is-was-good-to-see-you-folks",
+      "klallam": "ʔə́y̕ kʷi ʔaʔ či nəsk̕ʷənnúŋə hay.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0315",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0069",
+        "U+0020",
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+006E",
+        "U+0259",
+        "U+0073",
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+0259",
+        "U+006E",
+        "U+006E",
+        "U+00FA",
+        "U+014B",
+        "U+0259",
+        "U+0020",
+        "U+0068",
+        "U+0061",
+        "U+0079",
+        "U+002E"
+      ],
+      "english": "It is/was good to see you folks.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pleasantries"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "take-care-of-yourself",
+      "klallam": "yəhúməct.",
+      "codepoints": [
+        "U+0079",
+        "U+0259",
+        "U+0068",
+        "U+00FA",
+        "U+006D",
+        "U+0259",
+        "U+0063",
+        "U+0074",
+        "U+002E"
+      ],
+      "english": "Take care of yourself.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pleasantries"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "y-all-take-care-of-yourselves",
+      "klallam": "yəhúməct hay.",
+      "codepoints": [
+        "U+0079",
+        "U+0259",
+        "U+0068",
+        "U+00FA",
+        "U+006D",
+        "U+0259",
+        "U+0063",
+        "U+0074",
+        "U+0020",
+        "U+0068",
+        "U+0061",
+        "U+0079",
+        "U+002E"
+      ],
+      "english": "Y’all take care of yourselves",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pleasantries"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-love-you-with-all-my-heart-being",
+      "klallam": "mán̕ cxʷ ʔuʔ nəsƛ̕éʔ ʔaʔ tə ʔuʔx̣ə́n̕ə nəx̣čŋín.",
+      "codepoints": [
+        "U+006D",
+        "U+00E1",
+        "U+006E",
+        "U+0315",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+0294",
+        "U+0075",
+        "U+0294",
+        "U+0020",
+        "U+006E",
+        "U+0259",
+        "U+0073",
+        "U+019B",
+        "U+0315",
+        "U+00E9",
+        "U+0294",
+        "U+0020",
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+0020",
+        "U+0074",
+        "U+0259",
+        "U+0020",
+        "U+0294",
+        "U+0075",
+        "U+0294",
+        "U+0078",
+        "U+0323",
+        "U+0259",
+        "U+0301",
+        "U+006E",
+        "U+0315",
+        "U+0259",
+        "U+0020",
+        "U+006E",
+        "U+0259",
+        "U+0078",
+        "U+0323",
+        "U+010D",
+        "U+014B",
+        "U+00ED",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "I love you with all my heart/being.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "affection"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-love-you-all-with-all-of-my-heart-being-plural",
+      "klallam": "ʔuʔmán̕ cxʷ hay ʔuʔ nəsƛ̕éʔ ʔaʔ kʷ ʔuʔx̣ə́n̕ə nəx̣čŋín.",
+      "codepoints": [
+        "U+0294",
+        "U+0075",
+        "U+0294",
+        "U+006D",
+        "U+00E1",
+        "U+006E",
+        "U+0315",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+0068",
+        "U+0061",
+        "U+0079",
+        "U+0020",
+        "U+0294",
+        "U+0075",
+        "U+0294",
+        "U+0020",
+        "U+006E",
+        "U+0259",
+        "U+0073",
+        "U+019B",
+        "U+0315",
+        "U+00E9",
+        "U+0294",
+        "U+0020",
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0020",
+        "U+0294",
+        "U+0075",
+        "U+0294",
+        "U+0078",
+        "U+0323",
+        "U+0259",
+        "U+0301",
+        "U+006E",
+        "U+0315",
+        "U+0259",
+        "U+0020",
+        "U+006E",
+        "U+0259",
+        "U+0078",
+        "U+0323",
+        "U+010D",
+        "U+014B",
+        "U+00ED",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "I love you all with all of my heart/being. (plural)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "affection"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-very-much-like-you-i-love-you",
+      "klallam": "mán̕ cxʷ ʔuʔ nəsƛ̕éʔ.",
+      "codepoints": [
+        "U+006D",
+        "U+00E1",
+        "U+006E",
+        "U+0315",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+0294",
+        "U+0075",
+        "U+0294",
+        "U+0020",
+        "U+006E",
+        "U+0259",
+        "U+0073",
+        "U+019B",
+        "U+0315",
+        "U+00E9",
+        "U+0294",
+        "U+002E"
+      ],
+      "english": "I very much like you. I love you.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "affection"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-like-you-i-love-you",
+      "klallam": "nəsƛ̕éʔ cxʷ.",
+      "codepoints": [
+        "U+006E",
+        "U+0259",
+        "U+0073",
+        "U+019B",
+        "U+0315",
+        "U+00E9",
+        "U+0294",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "I like you. / I love you.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "affection",
+        "spouse"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "give-me-a-hug",
+      "klallam": "qʷúyaʔməc kʷi.",
+      "codepoints": [
+        "U+0071",
+        "U+02B7",
+        "U+00FA",
+        "U+0079",
+        "U+0061",
+        "U+0294",
+        "U+006D",
+        "U+0259",
+        "U+0063",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0069",
+        "U+002E"
+      ],
+      "english": "Give me a hug.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "affection"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "give-me-a-kiss",
+      "klallam": "məkʷúcc kʷi.",
+      "codepoints": [
+        "U+006D",
+        "U+0259",
+        "U+006B",
+        "U+02B7",
+        "U+00FA",
+        "U+0063",
+        "U+0063",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0069",
+        "U+002E"
+      ],
+      "english": "Give me a kiss.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "affection"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-miss-you",
+      "klallam": "xʷám̕xʷəm̕ cn ʔaʔ nə́kʷ.",
+      "codepoints": [
+        "U+0078",
+        "U+02B7",
+        "U+00E1",
+        "U+006D",
+        "U+0315",
+        "U+0078",
+        "U+02B7",
+        "U+0259",
+        "U+006D",
+        "U+0315",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+0020",
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+0020",
+        "U+006E",
+        "U+0259",
+        "U+0301",
+        "U+006B",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "I miss you.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "affection"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-miss-you-folks-plural",
+      "klallam": "xʷám̕xʷəm̕ cn ʔaʔ nə́kʷ hay.",
+      "codepoints": [
+        "U+0078",
+        "U+02B7",
+        "U+00E1",
+        "U+006D",
+        "U+0315",
+        "U+0078",
+        "U+02B7",
+        "U+0259",
+        "U+006D",
+        "U+0315",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+0020",
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+0020",
+        "U+006E",
+        "U+0259",
+        "U+0301",
+        "U+006B",
+        "U+02B7",
+        "U+0020",
+        "U+0068",
+        "U+0061",
+        "U+0079",
+        "U+002E"
+      ],
+      "english": "I miss you folks. (plural)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "affection"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "come-here-light-command",
+      "klallam": "ʔənʔá.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0294",
+        "U+00E1",
+        "U+002E"
+      ],
+      "english": "Come here. (light command)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "commands"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "you-should-come-here-suggestion",
+      "klallam": "ʔənʔá kʷi.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0294",
+        "U+00E1",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0069",
+        "U+002E"
+      ],
+      "english": "You should come here. (suggestion)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "commands"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "come-here-strong-command",
+      "klallam": "ʔənʔá či.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0294",
+        "U+00E1",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+002E"
+      ],
+      "english": "Come here! (strong command)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "commands"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "be-quiet",
+      "klallam": "sə́məxʷ.",
+      "codepoints": [
+        "U+0073",
+        "U+0259",
+        "U+0301",
+        "U+006D",
+        "U+0259",
+        "U+0078",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "Be quiet.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "commands"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "hurry-up",
+      "klallam": "ŋəx̣áct.",
+      "codepoints": [
+        "U+014B",
+        "U+0259",
+        "U+0078",
+        "U+0323",
+        "U+00E1",
+        "U+0063",
+        "U+0074",
+        "U+002E"
+      ],
+      "english": "Hurry up.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "commands"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "let-s-go",
+      "klallam": "hiyáʔ tuŋɬ.",
+      "codepoints": [
+        "U+0068",
+        "U+0069",
+        "U+0079",
+        "U+00E1",
+        "U+0294",
+        "U+0020",
+        "U+0074",
+        "U+0075",
+        "U+014B",
+        "U+026C",
+        "U+002E"
+      ],
+      "english": "Let’s go.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "commands"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "stop",
+      "klallam": "ƛ̕áyuc̕i.",
+      "codepoints": [
+        "U+019B",
+        "U+0315",
+        "U+00E1",
+        "U+0079",
+        "U+0075",
+        "U+0063",
+        "U+0315",
+        "U+0069",
+        "U+002E"
+      ],
+      "english": "Stop.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "commands"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "listen",
+      "klallam": "yaʔyaʔŋít.",
+      "codepoints": [
+        "U+0079",
+        "U+0061",
+        "U+0294",
+        "U+0079",
+        "U+0061",
+        "U+0294",
+        "U+014B",
+        "U+00ED",
+        "U+0074",
+        "U+002E"
+      ],
+      "english": "Listen.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "commands"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "proceed-carry-on",
+      "klallam": "sə́ɬəŋ.",
+      "codepoints": [
+        "U+0073",
+        "U+0259",
+        "U+0301",
+        "U+026C",
+        "U+0259",
+        "U+014B",
+        "U+002E"
+      ],
+      "english": "Proceed/Carry on.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "commands"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "wait",
+      "klallam": "ŋaʔk̕ʷaʔcút.",
+      "codepoints": [
+        "U+014B",
+        "U+0061",
+        "U+0294",
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+0061",
+        "U+0294",
+        "U+0063",
+        "U+00FA",
+        "U+0074",
+        "U+002E"
+      ],
+      "english": "Wait.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "commands"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "sit-down-2",
+      "klallam": "ʔə́mət.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+006D",
+        "U+0259",
+        "U+0074",
+        "U+002E"
+      ],
+      "english": "Sit down.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "commands",
+        "pets"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "look-at-him-her-it-them",
+      "klallam": "k̕ʷə́nt.",
+      "codepoints": [
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+0259",
+        "U+0301",
+        "U+006E",
+        "U+0074",
+        "U+002E"
+      ],
+      "english": "Look at him/her/it/them.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "commands"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "what-are-you-doing",
+      "klallam": "ʔaʔstúʔŋət cxʷ ʔuč.",
+      "codepoints": [
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+0073",
+        "U+0074",
+        "U+00FA",
+        "U+0294",
+        "U+014B",
+        "U+0259",
+        "U+0074",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+0294",
+        "U+0075",
+        "U+010D",
+        "U+002E"
+      ],
+      "english": "What are you doing?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "questions"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "what-is-this",
+      "klallam": "stáŋ ʔuč tiə.",
+      "codepoints": [
+        "U+0073",
+        "U+0074",
+        "U+00E1",
+        "U+014B",
+        "U+0020",
+        "U+0294",
+        "U+0075",
+        "U+010D",
+        "U+0020",
+        "U+0074",
+        "U+0069",
+        "U+0259",
+        "U+002E"
+      ],
+      "english": "What is this?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "questions"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "what-is-that",
+      "klallam": "stáŋ ʔuč təsə.",
+      "codepoints": [
+        "U+0073",
+        "U+0074",
+        "U+00E1",
+        "U+014B",
+        "U+0020",
+        "U+0294",
+        "U+0075",
+        "U+010D",
+        "U+0020",
+        "U+0074",
+        "U+0259",
+        "U+0073",
+        "U+0259",
+        "U+002E"
+      ],
+      "english": "What is that?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "questions"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "what-was-that-no-longer-visible",
+      "klallam": "stáŋ ʔuč kʷəsə.",
+      "codepoints": [
+        "U+0073",
+        "U+0074",
+        "U+00E1",
+        "U+014B",
+        "U+0020",
+        "U+0294",
+        "U+0075",
+        "U+010D",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0259",
+        "U+0073",
+        "U+0259",
+        "U+002E"
+      ],
+      "english": "What was that? (no longer visible)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "questions"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "are-you-finished",
+      "klallam": "húy u cxʷ.",
+      "codepoints": [
+        "U+0068",
+        "U+00FA",
+        "U+0079",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "Are you finished?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "questions"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "are-you-finished-eating",
+      "klallam": "húčcən u cxʷ.",
+      "codepoints": [
+        "U+0068",
+        "U+00FA",
+        "U+010D",
+        "U+0063",
+        "U+0259",
+        "U+006E",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "Are you finished eating?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "questions"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "did-will-you-turn-off-the",
+      "klallam": "ƛ̕k̕ʷə́t u cxʷ cə _____.",
+      "codepoints": [
+        "U+019B",
+        "U+0315",
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+0259",
+        "U+0301",
+        "U+0074",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E"
+      ],
+      "english": "Did/will you turn off the ___?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "questions"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "did-will-you-turn-on-the",
+      "klallam": "čqʷə́t u cxʷ cə ___.",
+      "codepoints": [
+        "U+010D",
+        "U+0071",
+        "U+02B7",
+        "U+0259",
+        "U+0301",
+        "U+0074",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E"
+      ],
+      "english": "Did/will you turn on the ___?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "questions"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "what-time-is-it",
+      "klallam": "ʔaʔk̕ʷín ʔuč.",
+      "codepoints": [
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+00ED",
+        "U+006E",
+        "U+0020",
+        "U+0294",
+        "U+0075",
+        "U+010D",
+        "U+002E"
+      ],
+      "english": "What time is it?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "questions"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "are-you-ready",
+      "klallam": "syáyaʔct u cxʷ.",
+      "codepoints": [
+        "U+0073",
+        "U+0079",
+        "U+00E1",
+        "U+0079",
+        "U+0061",
+        "U+0294",
+        "U+0063",
+        "U+0074",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "Are you ready?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "questions"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "do-you-want-anything-from-the-store",
+      "klallam": "stáŋ ʔuč či ʔən̕sƛ̕éʔ čʔiyá ʔaʔ kʷə sxʷimáy.",
+      "codepoints": [
+        "U+0073",
+        "U+0074",
+        "U+00E1",
+        "U+014B",
+        "U+0020",
+        "U+0294",
+        "U+0075",
+        "U+010D",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+019B",
+        "U+0315",
+        "U+00E9",
+        "U+0294",
+        "U+0020",
+        "U+010D",
+        "U+0294",
+        "U+0069",
+        "U+0079",
+        "U+00E1",
+        "U+0020",
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0259",
+        "U+0020",
+        "U+0073",
+        "U+0078",
+        "U+02B7",
+        "U+0069",
+        "U+006D",
+        "U+00E1",
+        "U+0079",
+        "U+002E"
+      ],
+      "english": "Do you want anything from the store?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "questions"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "did-you-take-your-medicine",
+      "klallam": "ʔəɬst̕áyŋəxʷ u yaʔ cxʷ.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+026C",
+        "U+0073",
+        "U+0074",
+        "U+0315",
+        "U+00E1",
+        "U+0079",
+        "U+014B",
+        "U+0259",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0079",
+        "U+0061",
+        "U+0294",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "Did you take your medicine?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "questions"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "yes-2",
+      "klallam": "ʔáa.",
+      "codepoints": [
+        "U+0294",
+        "U+00E1",
+        "U+0061",
+        "U+002E"
+      ],
+      "english": "Yes.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "responses"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "yes-another-way",
+      "klallam": "mm̕.",
+      "codepoints": [
+        "U+006D",
+        "U+006D",
+        "U+0315",
+        "U+002E"
+      ],
+      "english": "Yes. (another way)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "responses"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "yes-a-third-way",
+      "klallam": "hmm.",
+      "codepoints": [
+        "U+0068",
+        "U+006D",
+        "U+006D",
+        "U+002E"
+      ],
+      "english": "Yes. (a third way)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "responses"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "no",
+      "klallam": "ʔáwə.",
+      "codepoints": [
+        "U+0294",
+        "U+00E1",
+        "U+0077",
+        "U+0259",
+        "U+002E"
+      ],
+      "english": "No.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "responses"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "no-another-way",
+      "klallam": "ʔáw.",
+      "codepoints": [
+        "U+0294",
+        "U+00E1",
+        "U+0077",
+        "U+002E"
+      ],
+      "english": "No. (another way)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "responses"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-don-t-know",
+      "klallam": "ʔáwənə nəsx̣čít.",
+      "codepoints": [
+        "U+0294",
+        "U+00E1",
+        "U+0077",
+        "U+0259",
+        "U+006E",
+        "U+0259",
+        "U+0020",
+        "U+006E",
+        "U+0259",
+        "U+0073",
+        "U+0078",
+        "U+0323",
+        "U+010D",
+        "U+00ED",
+        "U+0074",
+        "U+002E"
+      ],
+      "english": "I don’t know.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "responses"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-don-t-understand",
+      "klallam": "ʔáwənə nəsx̣čnáxʷ.",
+      "codepoints": [
+        "U+0294",
+        "U+00E1",
+        "U+0077",
+        "U+0259",
+        "U+006E",
+        "U+0259",
+        "U+0020",
+        "U+006E",
+        "U+0259",
+        "U+0073",
+        "U+0078",
+        "U+0323",
+        "U+010D",
+        "U+006E",
+        "U+00E1",
+        "U+0078",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "I don’t understand.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "responses"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "it-s-good",
+      "klallam": "ʔə́y̕ kʷaʔ.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0315",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0061",
+        "U+0294",
+        "U+002E"
+      ],
+      "english": "It’s good.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "responses"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "it-s-bad",
+      "klallam": "sx̣áʔəs kʷaʔ.",
+      "codepoints": [
+        "U+0073",
+        "U+0078",
+        "U+0323",
+        "U+00E1",
+        "U+0294",
+        "U+0259",
+        "U+0073",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0061",
+        "U+0294",
+        "U+002E"
+      ],
+      "english": "It’s bad.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "responses"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "it-s-not-good",
+      "klallam": "ʔáwə c ʔə́y̕.",
+      "codepoints": [
+        "U+0294",
+        "U+00E1",
+        "U+0077",
+        "U+0259",
+        "U+0020",
+        "U+0063",
+        "U+0020",
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0315",
+        "U+002E"
+      ],
+      "english": "It’s not good.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "responses"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "maybe-i-suppose-so-might-as-well",
+      "klallam": "sxʷə́wəs.",
+      "codepoints": [
+        "U+0073",
+        "U+0078",
+        "U+02B7",
+        "U+0259",
+        "U+0301",
+        "U+0077",
+        "U+0259",
+        "U+0073",
+        "U+002E"
+      ],
+      "english": "Maybe. I suppose so. Might as well.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "responses"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "oh-my-goodness",
+      "klallam": "čəná.",
+      "codepoints": [
+        "U+010D",
+        "U+0259",
+        "U+006E",
+        "U+00E1",
+        "U+002E"
+      ],
+      "english": "Oh my goodness!",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "responses"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "it-doesn-t-matter-it-s-unnecessary-it-s-inconsequential",
+      "klallam": "ʔuʔƛ̕xʷiyús kʷaʔ.",
+      "codepoints": [
+        "U+0294",
+        "U+0075",
+        "U+0294",
+        "U+019B",
+        "U+0315",
+        "U+0078",
+        "U+02B7",
+        "U+0069",
+        "U+0079",
+        "U+00FA",
+        "U+0073",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0061",
+        "U+0294",
+        "U+002E"
+      ],
+      "english": "It doesn’t matter; It’s unnecessary; It’s inconsequential.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "responses"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "it-ll-do-it-s-okay-correct-either-one-it-s-all-the-same-to-me",
+      "klallam": "ʔuʔƛ̕úy kʷi.",
+      "codepoints": [
+        "U+0294",
+        "U+0075",
+        "U+0294",
+        "U+019B",
+        "U+0315",
+        "U+00FA",
+        "U+0079",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0069",
+        "U+002E"
+      ],
+      "english": "It’ll do. It’s okay/correct. Either one. It’s all the same to me.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "responses"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "brush-your-teeth",
+      "klallam": "c̕aʔkʷcinísəŋ.",
+      "codepoints": [
+        "U+0063",
+        "U+0315",
+        "U+0061",
+        "U+0294",
+        "U+006B",
+        "U+02B7",
+        "U+0063",
+        "U+0069",
+        "U+006E",
+        "U+00ED",
+        "U+0073",
+        "U+0259",
+        "U+014B",
+        "U+002E"
+      ],
+      "english": "Brush your teeth.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "children"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "wash-your-hands",
+      "klallam": "c̕aʔkʷcísəŋ.",
+      "codepoints": [
+        "U+0063",
+        "U+0315",
+        "U+0061",
+        "U+0294",
+        "U+006B",
+        "U+02B7",
+        "U+0063",
+        "U+00ED",
+        "U+0073",
+        "U+0259",
+        "U+014B",
+        "U+002E"
+      ],
+      "english": "Wash your hands.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "children"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "put-it-away",
+      "klallam": "ʔáʔyət.",
+      "codepoints": [
+        "U+0294",
+        "U+00E1",
+        "U+0294",
+        "U+0079",
+        "U+0259",
+        "U+0074",
+        "U+002E"
+      ],
+      "english": "Put it away.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "children"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "put-away-your",
+      "klallam": "ʔáʔyət cə ʔən̕_________.",
+      "codepoints": [
+        "U+0294",
+        "U+00E1",
+        "U+0294",
+        "U+0079",
+        "U+0259",
+        "U+0074",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E"
+      ],
+      "english": "Put away your _____.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "children"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "throw-it-away",
+      "klallam": "kʷánəyu.",
+      "codepoints": [
+        "U+006B",
+        "U+02B7",
+        "U+00E1",
+        "U+006E",
+        "U+0259",
+        "U+0079",
+        "U+0075",
+        "U+002E"
+      ],
+      "english": "Throw it away.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "children"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "let-s-go-outside",
+      "klallam": "sqíyəŋ tuŋɬ.",
+      "codepoints": [
+        "U+0073",
+        "U+0071",
+        "U+00ED",
+        "U+0079",
+        "U+0259",
+        "U+014B",
+        "U+0020",
+        "U+0074",
+        "U+0075",
+        "U+014B",
+        "U+026C",
+        "U+002E"
+      ],
+      "english": "Let’s go outside.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "children"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "let-s-go-inside",
+      "klallam": "č̕ə́yəxʷ tuŋɬ.",
+      "codepoints": [
+        "U+010D",
+        "U+0315",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0259",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+0074",
+        "U+0075",
+        "U+014B",
+        "U+026C",
+        "U+002E"
+      ],
+      "english": "Let’s go inside.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "children"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "show-it-to-me",
+      "klallam": "k̕ʷənəstúŋəs.",
+      "codepoints": [
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+0259",
+        "U+006E",
+        "U+0259",
+        "U+0073",
+        "U+0074",
+        "U+00FA",
+        "U+014B",
+        "U+0259",
+        "U+0073",
+        "U+002E"
+      ],
+      "english": "Show it to me.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "children"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "watch-me",
+      "klallam": "k̕ʷəníc.",
+      "codepoints": [
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+0259",
+        "U+006E",
+        "U+00ED",
+        "U+0063",
+        "U+002E"
+      ],
+      "english": "Watch me.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "children"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "bring-it-here",
+      "klallam": "ʔənʔáxʷ.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0294",
+        "U+00E1",
+        "U+0078",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "Bring it here.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "children"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "calm-down-stop-crying-hush",
+      "klallam": "c̕ə́xʷiʔ.",
+      "codepoints": [
+        "U+0063",
+        "U+0315",
+        "U+0259",
+        "U+0301",
+        "U+0078",
+        "U+02B7",
+        "U+0069",
+        "U+0294",
+        "U+002E"
+      ],
+      "english": "Calm down. (stop crying/hush)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "children"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "put-it-down",
+      "klallam": "cákʷs.",
+      "codepoints": [
+        "U+0063",
+        "U+00E1",
+        "U+006B",
+        "U+02B7",
+        "U+0073",
+        "U+002E"
+      ],
+      "english": "Put it down.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "children"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "could-you-feed-the-dog-s-cat-s",
+      "klallam": "ʔəɬənístxʷ u q cxʷ cə ___. sqáx̣aʔ / píšpš",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+026C",
+        "U+0259",
+        "U+006E",
+        "U+00ED",
+        "U+0073",
+        "U+0074",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0071",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E",
+        "U+0020",
+        "U+0073",
+        "U+0071",
+        "U+00E1",
+        "U+0078",
+        "U+0323",
+        "U+0061",
+        "U+0294",
+        "U+0020",
+        "U+002F",
+        "U+0020",
+        "U+0070",
+        "U+00ED",
+        "U+0161",
+        "U+0070",
+        "U+0161"
+      ],
+      "english": "Could you feed the ___? dog(s) / cat(s)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pets"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "did-you-feed-the-dog-s-cat-s",
+      "klallam": "ʔəɬənístxʷ u cxʷ cə ___. sqáx̣aʔ / píšpš",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+026C",
+        "U+0259",
+        "U+006E",
+        "U+00ED",
+        "U+0073",
+        "U+0074",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E",
+        "U+0020",
+        "U+0073",
+        "U+0071",
+        "U+00E1",
+        "U+0078",
+        "U+0323",
+        "U+0061",
+        "U+0294",
+        "U+0020",
+        "U+002F",
+        "U+0020",
+        "U+0070",
+        "U+00ED",
+        "U+0161",
+        "U+0070",
+        "U+0161"
+      ],
+      "english": "Did you feed the ___? dog(s) / cat(s)",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pets"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "stay",
+      "klallam": "txʷʔiyá.",
+      "codepoints": [
+        "U+0074",
+        "U+0078",
+        "U+02B7",
+        "U+0294",
+        "U+0069",
+        "U+0079",
+        "U+00E1",
+        "U+002E"
+      ],
+      "english": "Stay.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pets"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "speak",
+      "klallam": "qʷáy.",
+      "codepoints": [
+        "U+0071",
+        "U+02B7",
+        "U+00E1",
+        "U+0079",
+        "U+002E"
+      ],
+      "english": "Speak.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pets"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "drop-it",
+      "klallam": "st̕ə́t.",
+      "codepoints": [
+        "U+0073",
+        "U+0074",
+        "U+0315",
+        "U+0259",
+        "U+0301",
+        "U+0074",
+        "U+002E"
+      ],
+      "english": "Drop it.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pets"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "the-is-thirsty",
+      "klallam": "šáʔš cə ___.",
+      "codepoints": [
+        "U+0161",
+        "U+00E1",
+        "U+0294",
+        "U+0161",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E"
+      ],
+      "english": "The ___ is thirsty.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pets"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "the-is-hungry",
+      "klallam": "xʷáʔəm cə ___.",
+      "codepoints": [
+        "U+0078",
+        "U+02B7",
+        "U+00E1",
+        "U+0294",
+        "U+0259",
+        "U+006D",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E"
+      ],
+      "english": "The ___ is hungry.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pets"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "what-what-do-you-want",
+      "klallam": "stáŋ. stáŋ ʔuč či ʔən̕sƛ̕éʔ.",
+      "codepoints": [
+        "U+0073",
+        "U+0074",
+        "U+00E1",
+        "U+014B",
+        "U+002E",
+        "U+0020",
+        "U+0073",
+        "U+0074",
+        "U+00E1",
+        "U+014B",
+        "U+0020",
+        "U+0294",
+        "U+0075",
+        "U+010D",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+019B",
+        "U+0315",
+        "U+00E9",
+        "U+0294",
+        "U+002E"
+      ],
+      "english": "What? What do you want?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pets"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "get-down",
+      "klallam": "xʷáŋ.",
+      "codepoints": [
+        "U+0078",
+        "U+02B7",
+        "U+00E1",
+        "U+014B",
+        "U+002E"
+      ],
+      "english": "Get down.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pets"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "get-away-from-there",
+      "klallam": "ʔəxʷéʔi či.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0078",
+        "U+02B7",
+        "U+00E9",
+        "U+0294",
+        "U+0069",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+002E"
+      ],
+      "english": "Get away from there!",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pets"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "do-you-want-to-go-outside",
+      "klallam": "sqiyəŋáy̕ŋən u cxʷ.",
+      "codepoints": [
+        "U+0073",
+        "U+0071",
+        "U+0069",
+        "U+0079",
+        "U+0259",
+        "U+014B",
+        "U+00E1",
+        "U+0079",
+        "U+0315",
+        "U+014B",
+        "U+0259",
+        "U+006E",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "Do you want to go outside?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "pets"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "are-you-hungry",
+      "klallam": "xʷáʔəm u cxʷ.",
+      "codepoints": [
+        "U+0078",
+        "U+02B7",
+        "U+00E1",
+        "U+0294",
+        "U+0259",
+        "U+006D",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "Are you hungry?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "mealtime"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "are-you-folks-hungry",
+      "klallam": "xʷáʔəm u cxʷ hay.",
+      "codepoints": [
+        "U+0078",
+        "U+02B7",
+        "U+00E1",
+        "U+0294",
+        "U+0259",
+        "U+006D",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+0068",
+        "U+0061",
+        "U+0079",
+        "U+002E"
+      ],
+      "english": "Are you folks hungry?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "mealtime"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-m-kind-of-sort-of-hungry",
+      "klallam": "nuʔxʷáʔəm cn.",
+      "codepoints": [
+        "U+006E",
+        "U+0075",
+        "U+0294",
+        "U+0078",
+        "U+02B7",
+        "U+00E1",
+        "U+0294",
+        "U+0259",
+        "U+006D",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "I’m kind of/sort of hungry.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "mealtime"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "what-do-you-want-to-eat",
+      "klallam": "stáŋ ʔay̕ či ʔən̕sƛ̕éʔ či ʔən̕sʔíɬən.",
+      "codepoints": [
+        "U+0073",
+        "U+0074",
+        "U+00E1",
+        "U+014B",
+        "U+0020",
+        "U+0294",
+        "U+0061",
+        "U+0079",
+        "U+0315",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+019B",
+        "U+0315",
+        "U+00E9",
+        "U+0294",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+0294",
+        "U+00ED",
+        "U+026C",
+        "U+0259",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "What do you want to eat?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "mealtime"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-want",
+      "klallam": "nəsƛ̕éʔ či ______.",
+      "codepoints": [
+        "U+006E",
+        "U+0259",
+        "U+0073",
+        "U+019B",
+        "U+0315",
+        "U+00E9",
+        "U+0294",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E"
+      ],
+      "english": "I want ___.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "mealtime"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "do-you-want",
+      "klallam": "ʔən̕sƛ̕éʔ u či _______.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+019B",
+        "U+0315",
+        "U+00E9",
+        "U+0294",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E"
+      ],
+      "english": "Do you want ___?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "mealtime"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "chicken",
+      "klallam": "číkən",
+      "codepoints": [
+        "U+010D",
+        "U+00ED",
+        "U+006B",
+        "U+0259",
+        "U+006E"
+      ],
+      "english": "chicken",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "mealtime"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "pork",
+      "klallam": "kʷəšú",
+      "codepoints": [
+        "U+006B",
+        "U+02B7",
+        "U+0259",
+        "U+0161",
+        "U+00FA"
+      ],
+      "english": "pork",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "mealtime"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "salmon",
+      "klallam": "sčánnəxʷ",
+      "codepoints": [
+        "U+0073",
+        "U+010D",
+        "U+00E1",
+        "U+006E",
+        "U+006E",
+        "U+0259",
+        "U+0078",
+        "U+02B7"
+      ],
+      "english": "salmon",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "mealtime"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "do-you-want-more",
+      "klallam": "ʔən̕sƛ̕éʔ u či ʔən̕sčúxʷt.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+019B",
+        "U+0315",
+        "U+00E9",
+        "U+0294",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+010D",
+        "U+00FA",
+        "U+0078",
+        "U+02B7",
+        "U+0074",
+        "U+002E"
+      ],
+      "english": "Do you want more?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "mealtime"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "wake-up",
+      "klallam": "c̕čə́ct kʷi.",
+      "codepoints": [
+        "U+0063",
+        "U+0315",
+        "U+010D",
+        "U+0259",
+        "U+0301",
+        "U+0063",
+        "U+0074",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0069",
+        "U+002E"
+      ],
+      "english": "Wake up.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "teens"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "did-you-shower-wash-up",
+      "klallam": "c̕áʔkʷəŋ u cxʷ.",
+      "codepoints": [
+        "U+0063",
+        "U+0315",
+        "U+00E1",
+        "U+0294",
+        "U+006B",
+        "U+02B7",
+        "U+0259",
+        "U+014B",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "Did you shower (wash up)?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "teens"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "do-you-have-schoolwork",
+      "klallam": "čsčáy u cxʷ ʔaʔ cə skʷúl.",
+      "codepoints": [
+        "U+010D",
+        "U+0073",
+        "U+010D",
+        "U+00E1",
+        "U+0079",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+0073",
+        "U+006B",
+        "U+02B7",
+        "U+00FA",
+        "U+006C",
+        "U+002E"
+      ],
+      "english": "Do you have schoolwork?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "teens"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "what-time-is-your-meeting",
+      "klallam": "ʔaʔk̕ʷín ʔuč cə ʔən̕sčəm̕əsnə́kʷi.",
+      "codepoints": [
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+00ED",
+        "U+006E",
+        "U+0020",
+        "U+0294",
+        "U+0075",
+        "U+010D",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+010D",
+        "U+0259",
+        "U+006D",
+        "U+0315",
+        "U+0259",
+        "U+0073",
+        "U+006E",
+        "U+0259",
+        "U+0301",
+        "U+006B",
+        "U+02B7",
+        "U+0069",
+        "U+002E"
+      ],
+      "english": "What time is your meeting?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "teens"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "did-you-finish-your-work",
+      "klallam": "húyt u cxʷ cə ʔən̕sčáy.",
+      "codepoints": [
+        "U+0068",
+        "U+00FA",
+        "U+0079",
+        "U+0074",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+010D",
+        "U+00E1",
+        "U+0079",
+        "U+002E"
+      ],
+      "english": "Did you finish your work?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "teens"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "what-are-you-working-on",
+      "klallam": "stáŋ ʔay̕ či ʔən̕sččát.",
+      "codepoints": [
+        "U+0073",
+        "U+0074",
+        "U+00E1",
+        "U+014B",
+        "U+0020",
+        "U+0294",
+        "U+0061",
+        "U+0079",
+        "U+0315",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+010D",
+        "U+010D",
+        "U+00E1",
+        "U+0074",
+        "U+002E"
+      ],
+      "english": "What are you working on?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "teens"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "can-i-help-you",
+      "klallam": "x̣ʷə́ŋ u cn ʔiʔ kʷənáŋəc.",
+      "codepoints": [
+        "U+0078",
+        "U+0323",
+        "U+02B7",
+        "U+0259",
+        "U+0301",
+        "U+014B",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+0020",
+        "U+0294",
+        "U+0069",
+        "U+0294",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0259",
+        "U+006E",
+        "U+00E1",
+        "U+014B",
+        "U+0259",
+        "U+0063",
+        "U+002E"
+      ],
+      "english": "Can I help you?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "teens"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "what-are-you-watching",
+      "klallam": "stáŋ ʔay̕ či ʔən̕sk̕ʷənít.",
+      "codepoints": [
+        "U+0073",
+        "U+0074",
+        "U+00E1",
+        "U+014B",
+        "U+0020",
+        "U+0294",
+        "U+0061",
+        "U+0079",
+        "U+0315",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+0259",
+        "U+006E",
+        "U+00ED",
+        "U+0074",
+        "U+002E"
+      ],
+      "english": "What are you watching?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "teens"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-m-watching",
+      "klallam": "k̕ʷənít cn cə _________.",
+      "codepoints": [
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+0259",
+        "U+006E",
+        "U+00ED",
+        "U+0074",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E"
+      ],
+      "english": "I’m watching ___.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "teens"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "stop-yelling",
+      "klallam": "ƛ̕áyuc̕i cə ʔən̕skʷáčəŋ.",
+      "codepoints": [
+        "U+019B",
+        "U+0315",
+        "U+00E1",
+        "U+0079",
+        "U+0075",
+        "U+0063",
+        "U+0315",
+        "U+0069",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+006B",
+        "U+02B7",
+        "U+00E1",
+        "U+010D",
+        "U+0259",
+        "U+014B",
+        "U+002E"
+      ],
+      "english": "Stop yelling.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "teens"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "get-the",
+      "klallam": "ƛ̕kʷə́t kʷi cə _______.",
+      "codepoints": [
+        "U+019B",
+        "U+0315",
+        "U+006B",
+        "U+02B7",
+        "U+0259",
+        "U+0301",
+        "U+0074",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0069",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E"
+      ],
+      "english": "Get the ___.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "teens"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "what-happened",
+      "klallam": "ʔaʔstúŋət ʔuč.",
+      "codepoints": [
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+0073",
+        "U+0074",
+        "U+00FA",
+        "U+014B",
+        "U+0259",
+        "U+0074",
+        "U+0020",
+        "U+0294",
+        "U+0075",
+        "U+010D",
+        "U+002E"
+      ],
+      "english": "What happened?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "teens"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-am-texting-writing",
+      "klallam": "x̣iʔsít cn ____. (name)",
+      "codepoints": [
+        "U+0078",
+        "U+0323",
+        "U+0069",
+        "U+0294",
+        "U+0073",
+        "U+00ED",
+        "U+0074",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+0020",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E",
+        "U+0020",
+        "U+0028",
+        "U+006E",
+        "U+0061",
+        "U+006D",
+        "U+0065",
+        "U+0029"
+      ],
+      "english": "I am texting/writing ___.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "technology"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "is-texting-writing-me",
+      "klallam": "x̣iʔəsítəŋ cn ʔaʔ ____.",
+      "codepoints": [
+        "U+0078",
+        "U+0323",
+        "U+0069",
+        "U+0294",
+        "U+0259",
+        "U+0073",
+        "U+00ED",
+        "U+0074",
+        "U+0259",
+        "U+014B",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+0020",
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+0020",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E"
+      ],
+      "english": "___ is texting/writing me.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "technology"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "my-is-texting-me",
+      "klallam": "x̣iʔəsítəŋ cn ʔaʔ cə nə____.",
+      "codepoints": [
+        "U+0078",
+        "U+0323",
+        "U+0069",
+        "U+0294",
+        "U+0259",
+        "U+0073",
+        "U+00ED",
+        "U+0074",
+        "U+0259",
+        "U+014B",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+0020",
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+006E",
+        "U+0259",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E"
+      ],
+      "english": "My ___ is texting me.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "technology"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "is-calling-me",
+      "klallam": "kʷčáŋətəŋ cn ʔaʔ ____.",
+      "codepoints": [
+        "U+006B",
+        "U+02B7",
+        "U+010D",
+        "U+00E1",
+        "U+014B",
+        "U+0259",
+        "U+0074",
+        "U+0259",
+        "U+014B",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+0020",
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+0020",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E"
+      ],
+      "english": "___ is calling me.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "technology"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-need-to-charge-fill-my",
+      "klallam": "yəc̕ə́yuʔáy̕ŋən cn cə nə________.",
+      "codepoints": [
+        "U+0079",
+        "U+0259",
+        "U+0063",
+        "U+0315",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0075",
+        "U+0294",
+        "U+00E1",
+        "U+0079",
+        "U+0315",
+        "U+014B",
+        "U+0259",
+        "U+006E",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+006E",
+        "U+0259",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E"
+      ],
+      "english": "I need to charge (fill) my ___.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "technology"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "where-is-my-charger",
+      "klallam": "ʔəx̣ín ʔuč cə nəsxʷyə́c̕ən.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0078",
+        "U+0323",
+        "U+00ED",
+        "U+006E",
+        "U+0020",
+        "U+0294",
+        "U+0075",
+        "U+010D",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+006E",
+        "U+0259",
+        "U+0073",
+        "U+0078",
+        "U+02B7",
+        "U+0079",
+        "U+0259",
+        "U+0301",
+        "U+0063",
+        "U+0315",
+        "U+0259",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "Where is my charger?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "technology"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "we-re-meeting-on-zoom",
+      "klallam": "q̕iq̕ə́p st ʔaʔ cə Zoom.",
+      "codepoints": [
+        "U+0071",
+        "U+0315",
+        "U+0069",
+        "U+0071",
+        "U+0315",
+        "U+0259",
+        "U+0301",
+        "U+0070",
+        "U+0020",
+        "U+0073",
+        "U+0074",
+        "U+0020",
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+005A",
+        "U+006F",
+        "U+006F",
+        "U+006D",
+        "U+002E"
+      ],
+      "english": "We’re meeting on Zoom.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "technology"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "can-everyone-hear-me",
+      "klallam": "ʔiyaʔnúŋəs u cxʷ hay.",
+      "codepoints": [
+        "U+0294",
+        "U+0069",
+        "U+0079",
+        "U+0061",
+        "U+0294",
+        "U+006E",
+        "U+00FA",
+        "U+014B",
+        "U+0259",
+        "U+0073",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+0068",
+        "U+0061",
+        "U+0079",
+        "U+002E"
+      ],
+      "english": "Can everyone hear me?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "technology"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-m-listening-to",
+      "klallam": "yaʔyaʔŋít cn či ______.",
+      "codepoints": [
+        "U+0079",
+        "U+0061",
+        "U+0294",
+        "U+0079",
+        "U+0061",
+        "U+0294",
+        "U+014B",
+        "U+00ED",
+        "U+0074",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E"
+      ],
+      "english": "I’m listening to ___.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "technology"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-m-going-to-listen-to-music",
+      "klallam": "yaʔyaʔŋít cn či st̕íym.",
+      "codepoints": [
+        "U+0079",
+        "U+0061",
+        "U+0294",
+        "U+0079",
+        "U+0061",
+        "U+0294",
+        "U+014B",
+        "U+00ED",
+        "U+0074",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+0073",
+        "U+0074",
+        "U+0315",
+        "U+00ED",
+        "U+0079",
+        "U+006D",
+        "U+002E"
+      ],
+      "english": "I’m going to listen to music.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "technology"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-m-watching-a-movie",
+      "klallam": "k̕ʷənít cn či sqʷay x̣iyúst.",
+      "codepoints": [
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+0259",
+        "U+006E",
+        "U+00ED",
+        "U+0074",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+0073",
+        "U+0071",
+        "U+02B7",
+        "U+0061",
+        "U+0079",
+        "U+0020",
+        "U+0078",
+        "U+0323",
+        "U+0069",
+        "U+0079",
+        "U+00FA",
+        "U+0073",
+        "U+0074",
+        "U+002E"
+      ],
+      "english": "I’m watching a movie.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "technology"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "do-you-have",
+      "klallam": "č_________ u cxʷ.",
+      "codepoints": [
+        "U+010D",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "Do you have ___?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "spouse"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-do-not-have",
+      "klallam": "ʔáwənə nə________.",
+      "codepoints": [
+        "U+0294",
+        "U+00E1",
+        "U+0077",
+        "U+0259",
+        "U+006E",
+        "U+0259",
+        "U+0020",
+        "U+006E",
+        "U+0259",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E"
+      ],
+      "english": "I do not have ___.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "spouse"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "it-s-a-nice-day-today",
+      "klallam": "ʔə́y̕ skʷáči ʔáynəkʷ.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0315",
+        "U+0020",
+        "U+0073",
+        "U+006B",
+        "U+02B7",
+        "U+00E1",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+0294",
+        "U+00E1",
+        "U+0079",
+        "U+006E",
+        "U+0259",
+        "U+006B",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "It’s a nice day today.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "spouse"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "have-a-good-day-at-work",
+      "klallam": "ʔə́y̕txʷ tiə skʷáči ʔiyá ʔaʔ cə ʔən̕sčáy.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0315",
+        "U+0074",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+0074",
+        "U+0069",
+        "U+0259",
+        "U+0020",
+        "U+0073",
+        "U+006B",
+        "U+02B7",
+        "U+00E1",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+0294",
+        "U+0069",
+        "U+0079",
+        "U+00E1",
+        "U+0020",
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+010D",
+        "U+00E1",
+        "U+0079",
+        "U+002E"
+      ],
+      "english": "Have a good day at work.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "spouse"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "do-you-want-to-go-for-a-walk",
+      "klallam": "ʔən̕sƛ̕éʔ u či ʔən̕shiyáʔ štəŋúsəŋ.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+019B",
+        "U+0315",
+        "U+00E9",
+        "U+0294",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+0068",
+        "U+0069",
+        "U+0079",
+        "U+00E1",
+        "U+0294",
+        "U+0020",
+        "U+0161",
+        "U+0074",
+        "U+0259",
+        "U+014B",
+        "U+00FA",
+        "U+0073",
+        "U+0259",
+        "U+014B",
+        "U+002E"
+      ],
+      "english": "Do you want to go for a walk?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "spouse"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "do-you-want-to-go-for-a-drive",
+      "klallam": "ʔən̕sƛ̕éʔ u či ʔən̕shiyáʔ c̕ikc̕ikháyəɬ.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+019B",
+        "U+0315",
+        "U+00E9",
+        "U+0294",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+0068",
+        "U+0069",
+        "U+0079",
+        "U+00E1",
+        "U+0294",
+        "U+0020",
+        "U+0063",
+        "U+0315",
+        "U+0069",
+        "U+006B",
+        "U+0063",
+        "U+0315",
+        "U+0069",
+        "U+006B",
+        "U+0068",
+        "U+00E1",
+        "U+0079",
+        "U+0259",
+        "U+026C",
+        "U+002E"
+      ],
+      "english": "Do you want to go for a drive?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "spouse"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "do-you-want-to-watch",
+      "klallam": "ʔən̕sƛ̕éʔ u či ʔən̕sk̕ʷənít či _____.",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+019B",
+        "U+0315",
+        "U+00E9",
+        "U+0294",
+        "U+0020",
+        "U+0075",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+0259",
+        "U+006E",
+        "U+00ED",
+        "U+0074",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+005F",
+        "U+002E"
+      ],
+      "english": "Do you want to watch ___?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "spouse"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "the-house-is-messy",
+      "klallam": "mimə́stəŋ cə ʔáʔyəŋɬ.",
+      "codepoints": [
+        "U+006D",
+        "U+0069",
+        "U+006D",
+        "U+0259",
+        "U+0301",
+        "U+0073",
+        "U+0074",
+        "U+0259",
+        "U+014B",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+0294",
+        "U+00E1",
+        "U+0294",
+        "U+0079",
+        "U+0259",
+        "U+014B",
+        "U+026C",
+        "U+002E"
+      ],
+      "english": "The house is messy.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "spouse"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "whose-turn-is-it",
+      "klallam": "kʷɬən̕cán.",
+      "codepoints": [
+        "U+006B",
+        "U+02B7",
+        "U+026C",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0063",
+        "U+00E1",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "Whose turn is it?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "playing-games"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "who-will-be-first",
+      "klallam": "cán či ɬčáʔi.",
+      "codepoints": [
+        "U+0063",
+        "U+00E1",
+        "U+006E",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+026C",
+        "U+010D",
+        "U+00E1",
+        "U+0294",
+        "U+0069",
+        "U+002E"
+      ],
+      "english": "Who will be first?",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "playing-games"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "it-s-my-turn",
+      "klallam": "kʷɬən̕ʔə́c.",
+      "codepoints": [
+        "U+006B",
+        "U+02B7",
+        "U+026C",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0063",
+        "U+002E"
+      ],
+      "english": "It’s my turn.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "playing-games"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "it-s-your-turn",
+      "klallam": "kʷɬən̕nə́kʷ.",
+      "codepoints": [
+        "U+006B",
+        "U+02B7",
+        "U+026C",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+006E",
+        "U+0259",
+        "U+0301",
+        "U+006B",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "It’s your turn.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "playing-games"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "it-s-his-her-their-turn",
+      "klallam": "kʷɬən̕níɬ.",
+      "codepoints": [
+        "U+006B",
+        "U+02B7",
+        "U+026C",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+006E",
+        "U+00ED",
+        "U+026C",
+        "U+002E"
+      ],
+      "english": "It’s his/her/their turn.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "playing-games"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-m-first",
+      "klallam": "ɬčáʔi cn.",
+      "codepoints": [
+        "U+026C",
+        "U+010D",
+        "U+00E1",
+        "U+0294",
+        "U+0069",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "I’m first.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "playing-games"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "you-are-first",
+      "klallam": "ɬčáʔi cxʷ.",
+      "codepoints": [
+        "U+026C",
+        "U+010D",
+        "U+00E1",
+        "U+0294",
+        "U+0069",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "You are first.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "playing-games"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "he-she-they-are-first",
+      "klallam": "ɬčáʔi.",
+      "codepoints": [
+        "U+026C",
+        "U+010D",
+        "U+00E1",
+        "U+0294",
+        "U+0069",
+        "U+002E"
+      ],
+      "english": "He/she/they are first.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "playing-games"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "yay",
+      "klallam": "xʷúy!",
+      "codepoints": [
+        "U+0078",
+        "U+02B7",
+        "U+00FA",
+        "U+0079",
+        "U+0021"
+      ],
+      "english": "Yay!",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "playing-games"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "dang-it",
+      "klallam": "šá!",
+      "codepoints": [
+        "U+0161",
+        "U+00E1",
+        "U+0021"
+      ],
+      "english": "Dang it!",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "playing-games"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-won",
+      "klallam": "c̕ələ́yuʔ cn.",
+      "codepoints": [
+        "U+0063",
+        "U+0315",
+        "U+0259",
+        "U+006C",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0075",
+        "U+0294",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "I won.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "playing-games"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "you-won",
+      "klallam": "c̕ələ́yuʔ cxʷ.",
+      "codepoints": [
+        "U+0063",
+        "U+0315",
+        "U+0259",
+        "U+006C",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0075",
+        "U+0294",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7",
+        "U+002E"
+      ],
+      "english": "You won.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "playing-games"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "they-won",
+      "klallam": "c̕ələ́yuʔ.",
+      "codepoints": [
+        "U+0063",
+        "U+0315",
+        "U+0259",
+        "U+006C",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0075",
+        "U+0294",
+        "U+002E"
+      ],
+      "english": "They won.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "playing-games"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "i-lost",
+      "klallam": "c̕ə́l cn.",
+      "codepoints": [
+        "U+0063",
+        "U+0315",
+        "U+0259",
+        "U+0301",
+        "U+006C",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+002E"
+      ],
+      "english": "I lost.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "playing-games"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "let-s-play-again",
+      "klallam": "húy̕ či ƛ̕áy qqíŋ.",
+      "codepoints": [
+        "U+0068",
+        "U+00FA",
+        "U+0079",
+        "U+0315",
+        "U+0020",
+        "U+010D",
+        "U+0069",
+        "U+0020",
+        "U+019B",
+        "U+0315",
+        "U+00E1",
+        "U+0079",
+        "U+0020",
+        "U+0071",
+        "U+0071",
+        "U+00ED",
+        "U+014B",
+        "U+002E"
+      ],
+      "english": "Let’s play again.",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "playing-games"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
     }
   ]
 }
