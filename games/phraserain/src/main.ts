@@ -25,8 +25,12 @@ function shuffle<T>(items: readonly T[]): T[] {
 }
 
 const LIVES = 3;
-/** Pixels per second a card falls. */
+/** Pixels per second a card falls at the start, how much each point adds, and the top. */
 const START_SPEED = 38;
+const SPEED_PER_POINT = 4;
+const TOP_SPEED = 130;
+const POINTS_PER_CATCH = 5;
+const BEST_KEY = "best.v1";
 /** Cards start just above the sky, staggered by up to this much, so they drift in. */
 const STAGGER = 50;
 
@@ -153,6 +157,7 @@ registerGame({
         if (item.gone) return;
         if (item.right) {
           score += 1;
+          context.awardPoints(POINTS_PER_CATCH);
           item.gone = true;
           item.node.classList.add("caught");
           showStatus();
@@ -180,7 +185,7 @@ registerGame({
         const floor = sky.clientHeight - water.clientHeight;
         for (const item of falling) {
           if (item.gone) continue;
-          item.y += START_SPEED * seconds;
+          item.y += Math.min(START_SPEED + score * SPEED_PER_POINT, TOP_SPEED) * seconds;
           item.node.style.transform = `translateY(${item.y}px)`;
           if (item.y + item.node.offsetHeight >= floor) {
             if (item.right) {
@@ -201,13 +206,39 @@ registerGame({
       frame = requestAnimationFrame(tick);
     }
 
+    /**
+     * The best score is kept per chapter. The game is told its words, not its chapter, so
+     * the chapter is recognised by a short fingerprint of its phrase ids.
+     */
+    function bestKey(): string {
+      let hash = 0;
+      for (const char of phrases.map((entry) => entry.id).sort().join(",")) {
+        hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
+      }
+      return `${BEST_KEY}.${hash.toString(36)}`;
+    }
+
     function gameOver(score: number): void {
       stop();
+      context.finish({ score, outOf: score });
+      const stored = context.storage.read(bestKey());
+      const previous = typeof stored === "number" && Number.isFinite(stored) ? stored : null;
+      const newBest = score > 0 && (previous === null || score > previous);
+      if (newBest) context.storage.write(bestKey(), score);
+      const bestLine = newBest
+        ? previous === null
+          ? `Your first best score: ${score}!`
+          : `New best! ${score} beats your old best of ${previous}.`
+        : previous === null
+          ? "Catch a phrase to set your best score."
+          : `Your best here is ${previous}. Can you beat it?`;
       const again = button("go", "Play again");
       again.addEventListener("click", play);
       body.replaceChildren(
         element("h2", "title", "Game over"),
         element("p", "result", `Score: ${score}`),
+        element("p", newBest ? "best new" : "best", bestLine),
+        element("p", "points", `+${score * POINTS_PER_CATCH} points`),
         again
       );
     }

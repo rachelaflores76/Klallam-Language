@@ -136,3 +136,23 @@
     height: 470px;
   }
 }
+
+.best {
+  margin: 4px 0 12px;
+  font-weight: 800;
+  color: #12406a;
+}
+
+.best.new {
+  display: inline-block;
+  color: #ffffff;
+  background: linear-gradient(90deg, #2f9bff, #18c29c);
+  padding: 8px 16px;
+  border-radius: 999px;
+}
+
+.points {
+  margin: 0 0 14px;
+  font-weight: 800;
+  color: #18a37f;
+}
