@@ -68,7 +68,15 @@ interface GameTab {
   wordsToHand: (chapter: Chapter) => string[];
   /** Downloaded only when the game is chosen, which is what registers its tag. */
   load: () => Promise<unknown>;
+  /** Fewer words than this and the game says "coming soon" instead of starting. */
+  minWords?: number;
 }
+
+/**
+ * FishyBird shows up to 4 fish per word and Memory Flip's smallest board is 4 pairs, so
+ * both need at least 4 recorded words before they can play properly.
+ */
+const MIN_SPOKEN_WORDS = 4;
 
 const GAMES: GameTab[] = [
   {
@@ -79,6 +87,7 @@ const GAMES: GameTab[] = [
     // playable word in the chosen chapter's section.
     wordsToHand: (chapter) => spokenWordIds(chapter),
     load: () => import("@klallam/fishybird"),
+    minWords: MIN_SPOKEN_WORDS,
   },
   {
     id: "flashcards",
@@ -109,6 +118,7 @@ const GAMES: GameTab[] = [
     // can be spoken, from every chapter in the section (the maintainer's choice, Nov 2026).
     wordsToHand: (chapter) => spokenWordIds(chapter),
     load: () => import("@klallam/memoryflip"),
+    minWords: MIN_SPOKEN_WORDS,
   },
   {
     id: "wordlist",
@@ -240,10 +250,10 @@ async function showGame(game: GameTab, chapter: Chapter): Promise<void> {
   }
 
   const words = game.wordsToHand(chapter);
-  if (words.length === 0) {
+  if (words.length === 0 || words.length < (game.minWords ?? 1)) {
     // FishyBird and Memory Flip need recordings, which a new section may not have yet.
     panelBody.replaceChildren(
-      message(`${game.label} is coming soon here: it needs recorded words, and none are in yet.`)
+      message(`${game.label} is coming soon here: it needs more recorded words first.`)
     );
     return;
   }
