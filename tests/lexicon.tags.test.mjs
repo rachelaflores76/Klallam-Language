@@ -54,8 +54,11 @@ test("every chapter a learner can choose belongs to a known section", async () =
   }
 });
 
-test("Useful Phrases stays hidden until the maintainer switches it on", async () => {
+// The maintainer switched Useful Phrases on (Dec 2026). Grammar must always stay live.
+test("Grammar and Useful Phrases are both live", async () => {
   const { readFile } = await import("node:fs/promises");
   const file = JSON.parse(await readFile(new URL("../lexicon/tags.json", import.meta.url), "utf8"));
-  assert.equal(file.sections.find((section) => section.id === "phrases").live, false);
+  for (const id of ["grammar", "phrases"]) {
+    assert.equal(file.sections.find((section) => section.id === id).live, true);
+  }
 });
