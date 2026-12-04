@@ -18,7 +18,9 @@ The maintainer changed the rules so she can track each player's improvement.
 - FishyBird, and only FishyBird, may send a finished round's result to the maintainer's
   own Google Sheet, through a Google Apps Script web app she deploys from her account.
 - What is sent: the player name typed on the device, date and time, level, caught out of
-  total, the English meaning of words missed, and a round id. Nothing else.
+  total, the English meaning of words missed, and a round id. Nothing else. The level
+  starts with the site section it was played in, for example "Grammar: Level 1" or
+  "Useful Phrases: Level 1" (the maintainer's choice, Dec 2026).
 - Every round is saved on the device first. Sending is best effort: with no internet, or
   no sheet address set, the game plays exactly as before and sends later.
 - Still not allowed, for every game: logins, passwords, accounts, leaderboards, showing one

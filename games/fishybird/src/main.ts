@@ -8,6 +8,7 @@ import backgroundUrl from "./background.png";
 import { playCatchChime, playWord, playWrong } from "./audio";
 import { addPlayer, choosePlayer, currentPlayer, listPlayers } from "./players";
 import { roundsFor, saveRound } from "./rounds";
+import { sectionLabel } from "./section";
 import { setSoundOn, soundOn } from "./sound";
 import { summarize } from "./progress";
 import { sendUnsentRounds, startSending } from "./sheet";
@@ -570,7 +571,7 @@ class RoundScene extends Phaser.Scene {
       saveRound({
         playerId: player.id,
         playerName: player.name,
-        level: this.level.name,
+        level: `${sectionLabel(this.pool)}: ${this.level.name}`,
         caught: this.caught,
         outOf: this.round.length,
         missed: this.missed.map((word) => word.english),
