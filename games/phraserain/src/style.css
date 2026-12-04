@@ -1,0 +1,25 @@
+/* Phrase Rain. Self-contained: nothing here depends on the page around the game.
+   Sky, clouds and water only; no cultural artwork (the maintainer's preference). */
+
+.phraserain {
+  text-align: center;
+  padding: 8px 4px 16px;
+}
+
+.title {
+  margin: 0 0 4px;
+  font-size: 1.6rem;
+  color: #12406a;
+}
+
+.lead {
+  margin: 0 0 16px;
+  color: #4a5570;
+  font-weight: 700;
+}
+
+.empty {
+  text-align: center;
+  color: #4a5570;
+  font-weight: 700;
+}

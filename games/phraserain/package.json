@@ -1,0 +1,19 @@
+{
+  "name": "@klallam/phraserain",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Phrase Rain: tap the falling Klallam phrase that matches the English before it reaches the water.",
+  "main": "./src/main.ts",
+  "types": "./src/main.ts",
+  "exports": {
+    ".": "./src/main.ts"
+  },
+  "dependencies": {
+    "@klallam/game-kit": "*",
+    "@klallam/lexicon": "*"
+  },
+  "devDependencies": {
+    "vite": "^8.2.2"
+  }
+}

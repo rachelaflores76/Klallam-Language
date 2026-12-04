@@ -140,6 +140,15 @@ const GAMES: GameTab[] = [
     sections: ["phrases"],
   },
   {
+    id: "phraserain",
+    label: "Phrase Rain",
+    icon: "\u{1F327}\uFE0F",
+    wordsToHand: (chapter) => chapterWordIds(chapter),
+    load: () => import("@klallam/phraserain"),
+    // An arcade game made for whole phrases (Dec 2026).
+    sections: ["phrases"],
+  },
+  {
     id: "wordlist",
     label: "Words",
     icon: "\u{1F4D6}",

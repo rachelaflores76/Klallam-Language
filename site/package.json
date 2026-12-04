@@ -17,6 +17,7 @@
     "@klallam/lexicon": "*",
     "@klallam/matching": "*",
     "@klallam/memoryflip": "*",
+    "@klallam/phraserain": "*",
     "@klallam/quiz": "*",
     "@klallam/wordlist": "*"
   },
