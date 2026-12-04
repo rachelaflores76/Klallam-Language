@@ -13,14 +13,19 @@ These are not v1 limitations. They apply for the life of the project.
 - Persist player progress in `localStorage` only.
 - Do not introduce a dependency that requires a server to function.
 
-### The one exception: FishyBird round results (decided by the maintainer, Nov 2026)
+### The one exception: game round results (decided by the maintainer, Nov and Dec 2026)
 The maintainer changed the rules so she can track each player's improvement.
-- FishyBird, and only FishyBird, may send a finished round's result to the maintainer's
-  own Google Sheet, through a Google Apps Script web app she deploys from her account.
-- What is sent: the player name typed on the device, date and time, level, caught out of
-  total, the English meaning of words missed, and a round id. Nothing else. The level
-  starts with the site section it was played in, for example "Grammar: Level 1" or
-  "Useful Phrases: Level 1" (the maintainer's choice, Dec 2026).
+- Three games, and only these three, may send a finished round's result to the maintainer's
+  own Google Sheet, through a Google Apps Script web app she deploys from her account:
+  FishyBird (Nov 2026), Build the Phrase and Phrase Rain (Dec 2026). Each has its own tab.
+- What is sent, and nothing else: a round id, the game, the player name typed on the
+  device, the date and time, and
+  - FishyBird: the level (starting with the site section, for example "Grammar: Level 1"),
+    caught out of total, and the English meaning of words missed.
+  - Build the Phrase: the chapter, first-try count out of the round's phrases, and the
+    English of phrases that took more than one try.
+  - Phrase Rain: the chapter, the score, the number of wrong taps, and the English of
+    phrases tapped wrong or missed.
 - Every round is saved on the device first. Sending is best effort: with no internet, or
   no sheet address set, the game plays exactly as before and sends later.
 - Still not allowed, for every game: logins, passwords, accounts, leaderboards, showing one
