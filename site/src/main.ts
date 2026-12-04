@@ -70,6 +70,8 @@ interface GameTab {
   load: () => Promise<unknown>;
   /** Fewer words than this and the game says "coming soon" instead of starting. */
   minWords?: number;
+  /** The sections this game appears in. Leave out for every section. */
+  sections?: string[];
 }
 
 /**
@@ -77,6 +79,12 @@ interface GameTab {
  * both need at least 4 recorded words before they can play properly.
  */
 const MIN_SPOKEN_WORDS = 4;
+
+/** The games offered for a chapter: those that appear in the chapter's section. */
+function gamesFor(chapter: Chapter): GameTab[] {
+  const section = chapter.section ?? "grammar";
+  return GAMES.filter((game) => game.sections === undefined || game.sections.includes(section));
+}
 
 const GAMES: GameTab[] = [
   {
@@ -88,6 +96,8 @@ const GAMES: GameTab[] = [
     wordsToHand: (chapter) => spokenWordIds(chapter),
     load: () => import("@klallam/fishybird"),
     minWords: MIN_SPOKEN_WORDS,
+    // Whole phrases do not fit on the fish, so Useful Phrases leaves it out (Dec 2026).
+    sections: ["grammar"],
   },
   {
     id: "flashcards",
@@ -220,7 +230,7 @@ function showChapter(chapter: Chapter, scroll: boolean): void {
     home.append(panel);
   }
 
-  panelTabs.replaceChildren(...GAMES.map((game) => gameTab(game, chapter)));
+  panelTabs.replaceChildren(...gamesFor(chapter).map((game) => gameTab(game, chapter)));
   panelBody.replaceChildren(message("Choose a game to start."));
   panel.classList.add("visible");
   if (scroll) panel.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -476,7 +486,7 @@ function showWhatTheAddressAsksFor(scroll: boolean): void {
     return;
   }
   showChapter(chapter, scroll);
-  const game = GAMES.find((item) => item.id === params.get("game"));
+  const game = gamesFor(chapter).find((item) => item.id === params.get("game"));
   if (game !== undefined) void showGame(game, chapter);
 }
 
