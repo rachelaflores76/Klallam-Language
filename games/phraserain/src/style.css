@@ -100,7 +100,10 @@
   background: #ffffff;
   color: #1a2035;
   cursor: pointer;
-  overflow-wrap: anywhere;
+  /* Wrap only between words: a Klallam word split across two lines reads as two. */
+  overflow-wrap: normal;
+  word-break: keep-all;
+  hyphens: none;
   box-shadow: 0 6px 14px rgba(10, 40, 70, 0.25);
 }
 
@@ -128,8 +131,8 @@
 
 @media (max-width: 560px) {
   .card {
-    font-size: 0.95rem;
-    padding: 8px 5px;
+    font-size: 0.9rem;
+    padding: 8px 4px;
   }
 
   .sky {
@@ -159,6 +162,8 @@
 
 /* The fun parts. */
 .bar {
+  /* Leaves room for the site's top bar when the game scrolls into view. */
+  scroll-margin-top: 80px;
   display: flex;
   justify-content: center;
   align-items: center;

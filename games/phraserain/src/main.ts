@@ -52,6 +52,18 @@ function confetti(box: HTMLElement, x: number, y: number, pieces: number, spread
   }
 }
 
+/**
+ * Shrinks a card's text until its longest word fits on one line, so a Klallam word is
+ * never cut in two. Stops at a size that is still readable.
+ */
+function fitText(node: HTMLElement): void {
+  let size = parseFloat(getComputedStyle(node).fontSize);
+  while (node.scrollWidth > node.clientWidth + 1 && size > 11) {
+    size -= 1;
+    node.style.fontSize = `${size}px`;
+  }
+}
+
 const LIVES = 3;
 /** Pixels per second a card falls at the start, how much each point adds, and the top. */
 const START_SPEED = 38;
@@ -217,6 +229,7 @@ registerGame({
           };
           node.addEventListener("click", () => tapped(item));
           sky.append(node);
+          fitText(node);
           // Just above the top edge, once its height is known, so it slides into view.
           item.y = -node.offsetHeight - Math.random() * STAGGER;
           node.style.transform = `translateY(${item.y}px)`;
@@ -291,7 +304,7 @@ registerGame({
 
       showStatus();
       // Bring the whole sky into view, clear of the page's top bar, before cards appear.
-      prompt.scrollIntoView({ block: "start", behavior: "smooth" });
+      bar.scrollIntoView({ block: "start", behavior: "smooth" });
       newWave();
       frame = requestAnimationFrame(tick);
     }

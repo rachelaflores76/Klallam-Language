@@ -192,7 +192,10 @@
   font-weight: 800;
   font-size: 1.05rem;
   line-height: 1.25;
-  overflow-wrap: anywhere;
+  /* Wrap only between words: a Klallam word split across two lines reads as two. */
+  overflow-wrap: normal;
+  word-break: keep-all;
+  hyphens: none;
 }
 
 /* Klallam stacks combining marks that other fonts misplace, so it never falls back. */

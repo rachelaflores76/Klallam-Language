@@ -73,6 +73,18 @@ function button(className: string, text: string): HTMLButtonElement {
   return node;
 }
 
+/**
+ * Shrinks a card face's text until its longest word fits on one line, so a Klallam word
+ * is never cut in two. Stops at a size that is still readable.
+ */
+function fitText(node: HTMLElement): void {
+  let size = parseFloat(getComputedStyle(node).fontSize);
+  while (node.scrollWidth > node.clientWidth + 1 && size > 11) {
+    size -= 1;
+    node.style.fontSize = `${size}px`;
+  }
+}
+
 /** Two words meaning the same thing would make a right pair look wrong. */
 function oneWordPerMeaning(words: readonly LexiconEntry[]): LexiconEntry[] {
   const seen = new Set<string>();
@@ -168,6 +180,7 @@ registerGame({
           { entry, side: "english" as const },
         ])
       );
+      const fronts: HTMLElement[] = [];
       for (const { entry, side } of cards) {
         const card = button(`card ${side}`, "");
         card.dataset["word"] = entry.id;
@@ -180,6 +193,7 @@ registerGame({
         card.append(inner);
         card.addEventListener("click", () => flip(card));
         grid.append(card);
+        fronts.push(front);
       }
 
       function turnUp(card: HTMLButtonElement): void {
@@ -252,6 +266,8 @@ registerGame({
       }
 
       const sizesButton = button("small", "Change size");
+      // Once the board is on the page and the cards have their size, fit each face.
+      requestAnimationFrame(() => fronts.forEach(fitText));
       sizesButton.addEventListener("click", chooseSize);
       const top = element("div", "top");
       const buttons = element("div", "status");
