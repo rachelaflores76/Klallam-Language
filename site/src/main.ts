@@ -1,9 +1,11 @@
 import {
   FEEDBACK_TAG,
   getChapters,
+  getSections,
   getWordById,
   getWords,
   type Chapter,
+  type Section,
   type LexiconEntry,
 } from "@klallam/lexicon";
 import {
@@ -103,7 +105,7 @@ const GAMES: GameTab[] = [
   },
 ];
 
-const grid = document.querySelector("#subj-grid");
+const sectionsBox = document.querySelector("#sections");
 const panel = document.querySelector("#game-area");
 const panelIcon = document.querySelector("#g-icon");
 const panelBadge = document.querySelector("#g-badge");
@@ -157,6 +159,9 @@ function addressFor(chapterTag: string | null, gameId: string | null): string {
   const params = new URLSearchParams();
   if (chapterTag !== null) params.set("chapter", chapterTag);
   if (gameId !== null) params.set("game", gameId);
+  // A preview of a section that is not live yet survives moving around the page.
+  const preview = new URLSearchParams(location.search).get("preview");
+  if (preview !== null) params.set("preview", preview);
   const query = params.toString();
   return query === "" ? location.pathname : `${location.pathname}?${query}`;
 }
@@ -182,6 +187,13 @@ function showChapter(chapter: Chapter, scroll: boolean): void {
     panelBadge.className =
       decoration === undefined ? "subj-badge" : `subj-badge sb-${decoration.color}`;
     panelBadge.textContent = chapter.label;
+  }
+
+  // The games open directly under the section the chapter belongs to.
+  const home = document.querySelector(`.section-block[data-section="${chapter.section ?? ""}"]`);
+  if (home !== null && panel.parentElement !== home) {
+    panelBody.replaceChildren();
+    home.append(panel);
   }
 
   panelTabs.replaceChildren(...GAMES.map((game) => gameTab(game, chapter)));
@@ -356,10 +368,56 @@ function showPhrases(): void {
   if (phrasesTitle instanceof HTMLElement) phrasesTitle.hidden = empty;
 }
 
+const SECTION_ICONS: Record<string, string> = {
+  grammar: "\u{1F4D8}",
+  phrases: "\u{1F4AC}",
+};
+
+/**
+ * Sections visitors can see. One that is not live yet shows only on a preview address,
+ * such as "?preview=phrases", so the maintainer can look before it goes live.
+ */
+function visibleSections(): Section[] {
+  const preview = new URLSearchParams(location.search).get("preview");
+  return getSections().filter((section) => section.live || section.id === preview);
+}
+
+function sectionBlock(section: Section): HTMLElement {
+  const block = document.createElement("section");
+  block.className = "section-block";
+  block.dataset["section"] = section.id;
+
+  const title = document.createElement("h2");
+  title.className = "sec-title";
+  title.textContent = `${SECTION_ICONS[section.id] ?? ""} ${section.label}`.trim();
+  block.append(title);
+
+  if (!section.live) {
+    block.append(message("Preview: visitors cannot see this section until it goes live."));
+  }
+
+  const chapters = getChapters(section.id);
+  if (chapters.length === 0) {
+    block.append(message("Chapters coming soon."));
+    return block;
+  }
+
+  const lead = document.createElement("p");
+  lead.className = "section-lead";
+  lead.textContent = "Choose a chapter to study";
+  const grid = document.createElement("div");
+  grid.className = "subject-grid";
+  grid.replaceChildren(...chapters.map(chapterCard));
+  block.append(lead, grid);
+  return block;
+}
+
 /** The address is what says which chapter and game are open, so back and reload work. */
 function showWhatTheAddressAsksFor(scroll: boolean): void {
   const params = new URLSearchParams(location.search);
-  const chapter = getChapters().find((item) => item.tag === params.get("chapter"));
+  const chapter = visibleSections()
+    .flatMap((section) => getChapters(section.id))
+    .find((item) => item.tag === params.get("chapter"));
   if (chapter === undefined) {
     closePanel();
     return;
@@ -369,7 +427,7 @@ function showWhatTheAddressAsksFor(scroll: boolean): void {
   if (game !== undefined) void showGame(game, chapter);
 }
 
-if (grid !== null) grid.replaceChildren(...getChapters().map(chapterCard));
+sectionsBox?.replaceChildren(...visibleSections().map(sectionBlock));
 showGuide();
 showPhrases();
 // A game awards its points as a round ends, which is when the header can catch up.

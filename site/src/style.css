@@ -752,3 +752,26 @@ body {
 .sec-title[hidden] {
   display: none;
 }
+
+/* Grammar and Useful Phrases, stacked. */
+.section-block {
+  margin-bottom: 34px;
+}
+.section-block + .section-block {
+  padding-top: 26px;
+  border-top: 3px dashed rgba(18, 64, 106, 0.18);
+}
+.section-block > .sec-title {
+  font-size: clamp(1.7rem, 3.6vw, 2.3rem);
+  margin-bottom: 4px;
+}
+.section-lead {
+  margin: 0 0 16px;
+  color: var(--heading);
+  font-weight: 700;
+  opacity: 0.8;
+}
+.section-block > .panel-note {
+  text-align: left;
+  margin: 8px 0 14px;
+}
