@@ -43,6 +43,21 @@ const DECORATION: Record<string, Decoration> = {
   "ch-4": { color: "teal", icon: "\u{1F3E0}" },
   "ch-6": { color: "orange", icon: "\u2728" },
   pronouns: { color: "purple", icon: "\u{1F64B}" },
+  // Useful Phrases.
+  greetings: { color: "blue", icon: "\u{1F44B}" },
+  "how-are-you": { color: "green", icon: "\u{1F60A}" },
+  pleasantries: { color: "teal", icon: "\u{1F64F}" },
+  affection: { color: "orange", icon: "\u2764\uFE0F" },
+  commands: { color: "purple", icon: "\u{1F4E3}" },
+  questions: { color: "blue", icon: "\u2753" },
+  responses: { color: "green", icon: "\u{1F4AC}" },
+  children: { color: "teal", icon: "\u{1F9D2}" },
+  pets: { color: "orange", icon: "\u{1F436}" },
+  mealtime: { color: "purple", icon: "\u{1F37D}\uFE0F" },
+  teens: { color: "blue", icon: "\u{1F3A7}" },
+  technology: { color: "green", icon: "\u{1F4F1}" },
+  spouse: { color: "teal", icon: "\u{1F491}" },
+  "playing-games": { color: "orange", icon: "\u{1F3B2}" },
 };
 
 interface GameTab {
