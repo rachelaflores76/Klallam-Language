@@ -1,0 +1,25 @@
+/* Build the Phrase. Self-contained: nothing here depends on the page around the game.
+   Bright and playful; no cultural artwork (the maintainer's preference). */
+
+.buildphrase {
+  text-align: center;
+  padding: 8px 4px 16px;
+}
+
+.title {
+  margin: 0 0 4px;
+  font-size: 1.6rem;
+  color: #3b2a8c;
+}
+
+.lead {
+  margin: 0 0 16px;
+  color: #4a5570;
+  font-weight: 700;
+}
+
+.empty {
+  text-align: center;
+  color: #4a5570;
+  font-weight: 700;
+}

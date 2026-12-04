@@ -1,0 +1,19 @@
+{
+  "name": "@klallam/buildphrase",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Build the Phrase: put the Klallam words of a phrase in the right order.",
+  "main": "./src/main.ts",
+  "types": "./src/main.ts",
+  "exports": {
+    ".": "./src/main.ts"
+  },
+  "dependencies": {
+    "@klallam/game-kit": "*",
+    "@klallam/lexicon": "*"
+  },
+  "devDependencies": {
+    "vite": "^8.2.2"
+  }
+}

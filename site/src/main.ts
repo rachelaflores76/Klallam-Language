@@ -131,6 +131,15 @@ const GAMES: GameTab[] = [
     minWords: MIN_SPOKEN_WORDS,
   },
   {
+    id: "buildphrase",
+    label: "Build the Phrase",
+    icon: "\u{1F9E9}",
+    wordsToHand: (chapter) => chapterWordIds(chapter),
+    load: () => import("@klallam/buildphrase"),
+    // Made for whole phrases (Dec 2026).
+    sections: ["phrases"],
+  },
+  {
     id: "wordlist",
     label: "Words",
     icon: "\u{1F4D6}",
