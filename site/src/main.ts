@@ -258,14 +258,18 @@ async function showGame(game: GameTab, chapter: Chapter): Promise<void> {
   }
 }
 
-/** The section a word's lessons come from: Grammar unless it is in a Useful Phrases chapter. */
-function sectionOf(entry: LexiconEntry): string {
+/**
+ * The sections a word belongs to: every section of its chapters, so a word in both a
+ * Grammar and a Useful Phrases chapter counts for both. A word in no chapter is Grammar's.
+ */
+function sectionsOf(entry: LexiconEntry): Set<string> {
+  const found = new Set<string>();
   for (const tag of entry.tags) {
-    const chapter = getChapters().find((item) => item.tag === tag);
-    if (chapter?.section !== undefined) return chapter.section;
+    const section = getChapters().find((item) => item.tag === tag)?.section;
+    if (section !== undefined) found.add(section);
   }
-  // Most recorded words are in no chapter yet; they have always been Grammar's.
-  return DEFAULT_SECTION;
+  if (found.size === 0) found.add(DEFAULT_SECTION);
+  return found;
 }
 
 const DEFAULT_SECTION = "grammar";
@@ -278,7 +282,7 @@ function spokenWordIds(chapter: Chapter): string[] {
   const section = chapter.section ?? DEFAULT_SECTION;
   // The feedback phrases ("Darn", "Good job") have recordings but are not words to learn.
   return getWords({ requireAudio: true, includeNeedsReview: false, excludeTags: [FEEDBACK_TAG] })
-    .filter((entry) => sectionOf(entry) === section)
+    .filter((entry) => sectionsOf(entry).has(section))
     .map((entry) => entry.id);
 }
 
