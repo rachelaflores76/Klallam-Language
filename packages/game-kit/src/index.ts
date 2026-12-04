@@ -6,6 +6,15 @@ import { awardPoints, getPoints, storageFor, type GameStorage } from "./storage"
 export type { GameStorage } from "./storage";
 export { awardPoints, getPoints, storageFor } from "./storage";
 export { recordingUrl, playRecording } from "./audio";
+export type { AddResult, Player } from "./players";
+export {
+  addPlayer,
+  choosePlayer,
+  cleanName,
+  currentPlayer,
+  listPlayers,
+  MAX_NAME_LENGTH,
+} from "./players";
 export { ensureKlallamFont, KLALLAM_FONT_FAMILY } from "./font";
 
 /** Whether the game wants the whole screen or is happy in a panel on a page. */

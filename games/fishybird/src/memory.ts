@@ -1,6 +1,6 @@
 import { storageFor } from "@klallam/game-kit";
 import { TUNING } from "./config";
-import { currentPlayer, SHARED_WORDS_KEY, wordsKeyFor } from "./players";
+import { currentPlayer, inheritEarlierMemory, listPlayers, SHARED_WORDS_KEY, wordsKeyFor } from "./players";
 
 // Each player's word memory is saved under their own name. "fishybird.words.v1", the
 // name this game stored under before players existed, is left in place untouched; the
@@ -10,7 +10,9 @@ const SCHEMA = 1;
 
 function key(): string {
   const player = currentPlayer();
-  return player === null ? SHARED_WORDS_KEY : wordsKeyFor(player.id);
+  if (player === null) return SHARED_WORDS_KEY;
+  if (listPlayers()[0]?.id === player.id) inheritEarlierMemory(player.id);
+  return wordsKeyFor(player.id);
 }
 
 export interface WordRecord {
