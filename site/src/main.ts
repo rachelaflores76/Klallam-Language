@@ -60,10 +60,9 @@ const GAMES: GameTab[] = [
     id: "fishybird",
     label: "FishyBird",
     icon: "\u{1F41F}",
-    // Says every word out loud, so it is given only words that can be spoken. Every
-    // playable word for now; narrowing this to the chapter is a change here and nowhere
-    // else.
-    wordsToHand: () => spokenWordIds(),
+    // Says every word out loud, so it is given only words that can be spoken: every
+    // playable word in the chosen chapter's section.
+    wordsToHand: (chapter) => spokenWordIds(chapter),
     load: () => import("@klallam/fishybird"),
   },
   {
@@ -92,8 +91,8 @@ const GAMES: GameTab[] = [
     label: "Memory Flip",
     icon: "\u{1F0CF}",
     // Plays each Klallam card's recording, so like FishyBird it is given only words that
-    // can be spoken, from every chapter (the maintainer's choice, Nov 2026).
-    wordsToHand: () => spokenWordIds(),
+    // can be spoken, from every chapter in the section (the maintainer's choice, Nov 2026).
+    wordsToHand: (chapter) => spokenWordIds(chapter),
     load: () => import("@klallam/memoryflip"),
   },
   {
@@ -225,22 +224,47 @@ async function showGame(game: GameTab, chapter: Chapter): Promise<void> {
       active && decoration !== undefined ? `gtab active ${decoration.color}` : "gtab";
   }
 
+  const words = game.wordsToHand(chapter);
+  if (words.length === 0) {
+    // FishyBird and Memory Flip need recordings, which a new section may not have yet.
+    panelBody.replaceChildren(
+      message(`${game.label} is coming soon here: it needs recorded words, and none are in yet.`)
+    );
+    return;
+  }
+
   panelBody.replaceChildren(message(`Loading ${game.label}...`));
   try {
     await game.load();
-    panelBody.replaceChildren(placeGame(game.id, game.wordsToHand(chapter)));
+    panelBody.replaceChildren(placeGame(game.id, words));
   } catch (error) {
     console.error(`${game.label} did not start:`, error);
     panelBody.replaceChildren(message(`${game.label} could not be started.`));
   }
 }
 
-/** Words with a recording, which are the only ones a game may say out loud. */
-function spokenWordIds(): string[] {
+/** The section a word's lessons come from: Grammar unless it is in a Useful Phrases chapter. */
+function sectionOf(entry: LexiconEntry): string {
+  for (const tag of entry.tags) {
+    const chapter = getChapters().find((item) => item.tag === tag);
+    if (chapter?.section !== undefined) return chapter.section;
+  }
+  // Most recorded words are in no chapter yet; they have always been Grammar's.
+  return DEFAULT_SECTION;
+}
+
+const DEFAULT_SECTION = "grammar";
+
+/**
+ * Words with a recording, which are the only ones a game may say out loud, from the
+ * chosen chapter's section only, so Grammar and Useful Phrases stay separate.
+ */
+function spokenWordIds(chapter: Chapter): string[] {
+  const section = chapter.section ?? DEFAULT_SECTION;
   // The feedback phrases ("Darn", "Good job") have recordings but are not words to learn.
-  return getWords({ requireAudio: true, includeNeedsReview: false, excludeTags: [FEEDBACK_TAG] }).map(
-    (entry) => entry.id
-  );
+  return getWords({ requireAudio: true, includeNeedsReview: false, excludeTags: [FEEDBACK_TAG] })
+    .filter((entry) => sectionOf(entry) === section)
+    .map((entry) => entry.id);
 }
 
 /** Every word tagged with the chapter. Being flagged for review does not hide a word. */
