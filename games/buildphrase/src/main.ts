@@ -58,7 +58,10 @@ registerGame({
       return;
     }
 
-    function showPhrase(entry: LexiconEntry): void {
+    /** How many wrong checks before "Show me" appears. */
+    const TRIES_BEFORE_SHOW = 2;
+
+    function showPhrase(entry: LexiconEntry, onDone: (firstTry: boolean) => void): void {
       const answer = tilesOf(entry);
       const tiles: Tile[] = answer.map((text, key) => ({ key, text }));
       // Shuffle until the bank is not already in the right order.
@@ -67,6 +70,8 @@ registerGame({
         bank = shuffle(tiles);
       }
       const placed: Tile[] = [];
+      let wrongTries = 0;
+      let locked = false;
 
       const prompt = element("div", "prompt");
       prompt.append(element("span", "prompt-label", "Build this phrase in Klallam:"));
@@ -81,6 +86,7 @@ registerGame({
         const node = button(`tile ${where}`, tile.text);
         node.dataset["key"] = String(tile.key);
         node.addEventListener("click", () => {
+          if (locked) return;
           if (where === "bank") {
             bank = bank.filter((item) => item !== tile);
             placed.push(tile);
@@ -93,6 +99,14 @@ registerGame({
         return node;
       }
 
+      const feedback = element("p", "feedback");
+      feedback.setAttribute("aria-live", "polite");
+      const checkButton = button("action check", "Check");
+      const showButton = button("action show", "Show me");
+      const nextButton = button("action next", "Next");
+      const actions = element("div", "actions");
+      actions.append(checkButton, showButton, nextButton);
+
       function draw(): void {
         answerRow.replaceChildren(
           ...(placed.length === 0
@@ -100,13 +114,78 @@ registerGame({
             : placed.map((tile) => tileButton(tile, "answer")))
         );
         bankRow.replaceChildren(...bank.map((tile) => tileButton(tile, "bank")));
+        bankRow.hidden = bank.length === 0;
+        checkButton.hidden = locked;
+        checkButton.disabled = bank.length > 0;
+        showButton.hidden = locked || wrongTries < TRIES_BEFORE_SHOW;
+        nextButton.hidden = !locked;
       }
 
+      /** Right when every place holds the right word; identical words count either way. */
+      function marks(): boolean[] {
+        return placed.map((tile, i) => tile.text === answer[i]);
+      }
+
+      function finishPhrase(message: string, className: string): void {
+        locked = true;
+        feedback.textContent = message;
+        feedback.className = `feedback ${className}`;
+        draw();
+        nextButton.focus();
+      }
+
+      checkButton.addEventListener("click", () => {
+        const right = marks();
+        if (right.every(Boolean)) {
+          finishPhrase(wrongTries === 0 ? "Perfect! First try!" : "You got it!", "good");
+          answerRow.classList.add("solved");
+          return;
+        }
+        wrongTries += 1;
+        draw();
+        // Green for words in the right place, red for the rest, until the next move.
+        answerRow.querySelectorAll(".tile").forEach((node, i) => {
+          node.classList.add(right[i] === true ? "right" : "wrong");
+        });
+        feedback.textContent =
+          wrongTries < TRIES_BEFORE_SHOW
+            ? "Not quite. Green words are in the right place. Try again!"
+            : "Not quite. Try again, or tap Show me.";
+        feedback.className = "feedback try";
+      });
+
+      showButton.addEventListener("click", () => {
+        // Lay the tiles out in the right order, matching identical words in turn.
+        const pool = [...placed, ...bank];
+        placed.length = 0;
+        for (const word of answer) {
+          const at = pool.findIndex((tile) => tile.text === word);
+          placed.push(pool.splice(at, 1)[0] as Tile);
+        }
+        bank = [];
+        finishPhrase("Here's how it goes. Read it once, then on to the next!", "shown");
+      });
+
+      nextButton.addEventListener("click", () => onDone(wrongTries === 0));
+
       draw();
-      body.replaceChildren(element("h2", "title", "Build the Phrase"), prompt, answerRow, bankRow);
+      body.replaceChildren(
+        element("h2", "title", "Build the Phrase"),
+        prompt,
+        answerRow,
+        bankRow,
+        feedback,
+        actions
+      );
     }
 
-    showPhrase(shuffle(phrases)[0] as LexiconEntry);
+    const order = shuffle(phrases);
+    let at = 0;
+    const next = (): void => {
+      at = (at + 1) % order.length;
+      showPhrase(order[at] as LexiconEntry, next);
+    };
+    showPhrase(order[0] as LexiconEntry, next);
     context.root.append(sheet, body);
   },
 });
