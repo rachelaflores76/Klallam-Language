@@ -41,3 +41,21 @@ test("the feedback tag is accepted on words but hidden from the chapter list", (
   const feedback = readChapters().find((chapter) => chapter.tag === "feedback");
   assert.equal(feedback?.hidden, true);
 });
+
+// Grammar and Useful Phrases are separate sections of the site.
+test("every chapter a learner can choose belongs to a known section", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const file = JSON.parse(await readFile(new URL("../lexicon/tags.json", import.meta.url), "utf8"));
+  const ids = new Set(file.sections.map((section) => section.id));
+  assert.ok(ids.has("grammar") && ids.has("phrases"));
+  for (const chapter of file.chapters) {
+    if (chapter.hidden === true) continue;
+    assert.ok(ids.has(chapter.section), `${chapter.tag} has no known section`);
+  }
+});
+
+test("Useful Phrases stays hidden until the maintainer switches it on", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const file = JSON.parse(await readFile(new URL("../lexicon/tags.json", import.meta.url), "utf8"));
+  assert.equal(file.sections.find((section) => section.id === "phrases").live, false);
+});

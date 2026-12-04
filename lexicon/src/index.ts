@@ -29,17 +29,40 @@ export interface Chapter {
   order: number;
   /** A tag that is not a chapter to study, such as the game feedback phrases. */
   hidden?: boolean;
+  /** The section the chapter belongs to; see Section. */
+  section?: string;
+}
+
+/**
+ * A part of the site with its own chapters and games: Grammar, Useful Phrases. A section
+ * that is not live is hidden from visitors (the maintainer decides when it goes live).
+ */
+export interface Section {
+  id: string;
+  label: string;
+  order: number;
+  live: boolean;
 }
 
 /** Phrases games say ("Darn", "Good job"), not vocabulary to learn. */
 export const FEEDBACK_TAG = "feedback";
 
 const lexicon = lexiconData as unknown as Lexicon;
-const chapters = (tagsData as unknown as { chapters: Chapter[] }).chapters;
+const tagsFile = tagsData as unknown as { sections?: Section[]; chapters: Chapter[] };
+const chapters = tagsFile.chapters;
+const sections = tagsFile.sections ?? [];
 
-/** The chapters, in the order they are meant to read. */
-export function getChapters(): Chapter[] {
-  return chapters.filter((chapter) => chapter.hidden !== true).sort((a, b) => a.order - b.order);
+/** The sections, in page order, whether live or not. */
+export function getSections(): Section[] {
+  return [...sections].sort((a, b) => a.order - b.order);
+}
+
+/** The chapters, in the order they are meant to read; only one section's if one is named. */
+export function getChapters(sectionId?: string): Chapter[] {
+  return chapters
+    .filter((chapter) => chapter.hidden !== true)
+    .filter((chapter) => sectionId === undefined || chapter.section === sectionId)
+    .sort((a, b) => a.order - b.order);
 }
 
 export interface WordQuery {
