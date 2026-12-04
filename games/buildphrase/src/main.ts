@@ -24,6 +24,32 @@ function shuffle<T>(items: readonly T[]): T[] {
   return out;
 }
 
+const ROUND_LENGTH = 8;
+const POINTS_PER_PHRASE = 10;
+const CONFETTI_COLOURS = ["#7b5cff", "#ff5c8a", "#ffb020", "#18c29c", "#2f9bff", "#ff7a3d"];
+
+function reducedMotion(): boolean {
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+/** A small burst of confetti from a point inside a positioned box. */
+function confetti(box: HTMLElement, x: number, y: number, pieces: number, spread: number): void {
+  if (reducedMotion()) return;
+  for (let i = 0; i < pieces; i += 1) {
+    const piece = element("span", "confetti");
+    const angle = Math.random() * Math.PI * 2;
+    const distance = spread * (0.5 + Math.random() * 0.7);
+    piece.style.left = `${x}px`;
+    piece.style.top = `${y}px`;
+    piece.style.background = CONFETTI_COLOURS[i % CONFETTI_COLOURS.length] ?? "#7b5cff";
+    piece.style.setProperty("--dx", `${Math.cos(angle) * distance}px`);
+    piece.style.setProperty("--dy", `${Math.sin(angle) * distance - spread * 0.3}px`);
+    piece.style.setProperty("--r", `${Math.round(Math.random() * 720 - 360)}deg`);
+    piece.addEventListener("animationend", () => piece.remove());
+    box.append(piece);
+  }
+}
+
 interface Tile {
   /** Position in the phrase; only used to tell two identical words apart. */
   key: number;
@@ -61,7 +87,11 @@ registerGame({
     /** How many wrong checks before "Show me" appears. */
     const TRIES_BEFORE_SHOW = 2;
 
-    function showPhrase(entry: LexiconEntry, onDone: (firstTry: boolean) => void): void {
+    function showPhrase(
+      entry: LexiconEntry,
+      progress: string,
+      onDone: (firstTry: boolean) => void
+    ): void {
       const answer = tilesOf(entry);
       const tiles: Tile[] = answer.map((text, key) => ({ key, text }));
       // Shuffle until the bank is not already in the right order.
@@ -139,6 +169,9 @@ registerGame({
         if (right.every(Boolean)) {
           finishPhrase(wrongTries === 0 ? "Perfect! First try!" : "You got it!", "good");
           answerRow.classList.add("solved");
+          const box = body.getBoundingClientRect();
+          const row = answerRow.getBoundingClientRect();
+          confetti(body, row.left - box.left + row.width / 2, row.top - box.top + row.height / 2, 26, 140);
           return;
         }
         wrongTries += 1;
@@ -171,6 +204,7 @@ registerGame({
       draw();
       body.replaceChildren(
         element("h2", "title", "Build the Phrase"),
+        element("p", "progress", progress),
         prompt,
         answerRow,
         bankRow,
@@ -179,13 +213,50 @@ registerGame({
       );
     }
 
-    const order = shuffle(phrases);
-    let at = 0;
-    const next = (): void => {
-      at = (at + 1) % order.length;
-      showPhrase(order[at] as LexiconEntry, next);
-    };
-    showPhrase(order[0] as LexiconEntry, next);
+    function playRound(): void {
+      const round = shuffle(phrases).slice(0, ROUND_LENGTH);
+      let at = 0;
+      let score = 0;
+      const step = (): void => {
+        const entry = round[at] as LexiconEntry;
+        showPhrase(entry, `Phrase ${at + 1} of ${round.length} \u00B7 Score ${score}`, (firstTry) => {
+          if (firstTry) {
+            score += 1;
+            context.awardPoints(POINTS_PER_PHRASE);
+          }
+          at += 1;
+          if (at < round.length) step();
+          else finished(score, round.length);
+        });
+      };
+      step();
+    }
+
+    function finished(score: number, outOf: number): void {
+      context.finish({ score, outOf });
+      const again = button("action next", "Play again");
+      again.addEventListener("click", playRound);
+      const cheer =
+        score === outOf
+          ? "Every phrase on the first try!"
+          : score >= outOf / 2
+            ? "Great building!"
+            : "Nice practice! Try again to build them faster.";
+      const done = element("div", "done");
+      done.append(
+        element("div", "big", score === outOf ? "\u{1F3C6}" : "\u{1F9E9}"),
+        element("h2", "title", "Round complete!"),
+        element("p", "result", `${score} of ${outOf} on the first try`),
+        element("p", "lead", cheer),
+        element("p", "points", `+${score * POINTS_PER_PHRASE} points`),
+        again
+      );
+      body.replaceChildren(done);
+      const box = done.getBoundingClientRect();
+      confetti(done, box.width / 2, 40, score === outOf ? 90 : 40, 240);
+    }
+
+    playRound();
     context.root.append(sheet, body);
   },
 });

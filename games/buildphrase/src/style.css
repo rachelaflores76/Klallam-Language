@@ -169,3 +169,77 @@
 .bank-row[hidden] {
   display: none;
 }
+
+.buildphrase,
+.done {
+  position: relative;
+}
+
+.progress {
+  margin: 0 0 10px;
+  font-weight: 800;
+  color: #6a5bb0;
+}
+
+.done {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0;
+}
+
+.big {
+  font-size: 3.4rem;
+  line-height: 1;
+  animation: pop 0.7s ease;
+}
+
+.result {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: #ffffff;
+  background: linear-gradient(90deg, #7b5cff, #ff5c8a);
+  padding: 10px 22px;
+  border-radius: 999px;
+}
+
+.points {
+  margin: 0;
+  font-weight: 800;
+  color: #18a37f;
+}
+
+.answer-row.solved {
+  animation: pop 0.5s ease;
+}
+
+@keyframes pop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+.confetti {
+  position: absolute;
+  width: 9px;
+  height: 14px;
+  border-radius: 2px;
+  pointer-events: none;
+  animation: burst 0.9s ease-out forwards;
+}
+
+@keyframes burst {
+  0% { transform: translate(0, 0) rotate(0); opacity: 1; }
+  100% { transform: translate(var(--dx), var(--dy)) rotate(var(--r)); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .big,
+  .answer-row.solved,
+  .tile {
+    animation: none;
+    transition: none;
+  }
+}
