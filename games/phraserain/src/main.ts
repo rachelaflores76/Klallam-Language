@@ -1,5 +1,5 @@
 import { registerGame } from "@klallam/game-kit";
-import type { LexiconEntry } from "@klallam/lexicon";
+import { getWordById, type LexiconEntry } from "@klallam/lexicon";
 import styles from "./style.css?inline";
 
 function element(tag: string, className: string, text?: string): HTMLElement {
@@ -24,6 +24,34 @@ function shuffle<T>(items: readonly T[]): T[] {
   return out;
 }
 
+const CONFETTI_COLOURS = ["#ffd447", "#ff5c8a", "#18c29c", "#2f9bff", "#ffffff", "#ff9a3c"];
+// The game feedback phrases Rachel recorded ("Darn", "Correct"...), from the shared lexicon.
+const DARN_ID = "darn";
+const PRAISE_IDS = ["correct", "good-job", "very-good", "very-good-job"];
+const SOUND_KEY = "sound.v1";
+
+function reducedMotion(): boolean {
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+/** A small burst of confetti from a point inside a positioned box. */
+function confetti(box: HTMLElement, x: number, y: number, pieces: number, spread: number): void {
+  if (reducedMotion()) return;
+  for (let i = 0; i < pieces; i += 1) {
+    const piece = element("span", "confetti");
+    const angle = Math.random() * Math.PI * 2;
+    const distance = spread * (0.5 + Math.random() * 0.7);
+    piece.style.left = `${x}px`;
+    piece.style.top = `${y}px`;
+    piece.style.background = CONFETTI_COLOURS[i % CONFETTI_COLOURS.length] ?? "#ffffff";
+    piece.style.setProperty("--dx", `${Math.cos(angle) * distance}px`);
+    piece.style.setProperty("--dy", `${Math.sin(angle) * distance - spread * 0.3}px`);
+    piece.style.setProperty("--r", `${Math.round(Math.random() * 720 - 360)}deg`);
+    piece.addEventListener("animationend", () => piece.remove());
+    box.append(piece);
+  }
+}
+
 const LIVES = 3;
 /** Pixels per second a card falls at the start, how much each point adds, and the top. */
 const START_SPEED = 38;
@@ -40,6 +68,14 @@ interface Falling {
   y: number;
   right: boolean;
   gone: boolean;
+}
+
+/**
+ * The meaning without an "(another way)" or "(a third way)" label, so another way of
+ * saying the same thing is never offered as a wrong answer.
+ */
+function meaning(entry: LexiconEntry): string {
+  return entry.english.replace(/\s*\((another|a third|a fourth) way\)\s*$/i, "").trim();
 }
 
 /** Two phrases with the same English would make a right tap look wrong. */
@@ -68,6 +104,31 @@ registerGame({
       return;
     }
 
+    // Sound: on unless switched off on this device; the button is in the bar and on the start screen.
+    const soundOn = (): boolean => context.storage.read(SOUND_KEY) !== false;
+    function soundButton(): HTMLButtonElement {
+      const toggle = button("sound", "");
+      const show = (): void => {
+        toggle.textContent = soundOn() ? "\u{1F50A} Sound: On" : "\u{1F507} Sound: Off";
+        toggle.setAttribute("aria-pressed", String(soundOn()));
+      };
+      show();
+      toggle.addEventListener("click", () => {
+        context.storage.write(SOUND_KEY, !soundOn());
+        show();
+      });
+      return toggle;
+    }
+    let nextPraise = 0;
+    function say(id: string): void {
+      const entry = getWordById(id);
+      if (entry !== undefined && soundOn()) context.playRecording(entry);
+    }
+    const praise = (): void => {
+      say(PRAISE_IDS[nextPraise % PRAISE_IDS.length] ?? "correct");
+      nextPraise += 1;
+    };
+
     let frame = 0;
     const timers = new Set<number>();
     const wait = (run: () => void, ms: number): void => {
@@ -93,8 +154,14 @@ registerGame({
           "lead",
           "Klallam phrases fall toward the water. Tap the one that matches the English before it splashes in!"
         ),
-        go
+        go,
+        soundButton()
       );
+    }
+
+    /** Clouds drifting across the sky; decoration only. */
+    function clouds(): HTMLElement[] {
+      return [1, 2, 3].map((n) => element("span", `cloud c${n}`));
     }
 
     function play(): void {
@@ -108,8 +175,10 @@ registerGame({
       const status = element("div", "status");
       const sky = element("div", "sky");
       const water = element("div", "water");
-      sky.append(water);
-      body.replaceChildren(status, prompt, sky);
+      sky.append(...clouds(), water);
+      const bar = element("div", "bar");
+      bar.append(status, soundButton());
+      body.replaceChildren(bar, prompt, sky);
 
       function showStatus(): void {
         status.textContent = `Score ${score} \u00B7 ${"\u2764\uFE0F".repeat(lives)}${"\u{1F90D}".repeat(LIVES - lives)}`;
@@ -124,7 +193,9 @@ registerGame({
         for (const item of falling) item.node.remove();
         const count = Math.min(lanes(), phrases.length);
         const target = phrases[Math.floor(Math.random() * phrases.length)] as LexiconEntry;
-        const others = shuffle(phrases.filter((entry) => entry !== target)).slice(0, count - 1);
+        const others = shuffle(
+          phrases.filter((entry) => entry !== target && meaning(entry) !== meaning(target))
+        ).slice(0, count - 1);
         const wave = shuffle([target, ...others]);
         // The English is shown as text, never markup.
         prompt.replaceChildren(
@@ -161,6 +232,10 @@ registerGame({
           item.gone = true;
           item.node.classList.add("caught");
           showStatus();
+          praise();
+          const box = sky.getBoundingClientRect();
+          const card = item.node.getBoundingClientRect();
+          confetti(sky, card.left - box.left + card.width / 2, card.top - box.top + card.height / 2, 22, 90);
           wait(newWave, 450);
           for (const other of falling) other.gone = true;
           return;
@@ -168,15 +243,29 @@ registerGame({
         // A wrong tap shakes; the card keeps falling and cannot be tapped again.
         item.node.classList.add("wrong");
         item.node.disabled = true;
+        say(DARN_ID);
       }
 
       function lostOne(item: Falling): void {
         for (const other of falling) other.gone = true;
         item.node.classList.add("splash");
+        splash(item);
+        say(DARN_ID);
         lives -= 1;
         showStatus();
         if (lives <= 0) wait(() => gameOver(score), 700);
         else wait(newWave, 700);
+      }
+
+      /** Rings on the water where a card went in. */
+      function splash(item: Falling): void {
+        if (reducedMotion()) return;
+        const ring = element("span", "ring");
+        const box = sky.getBoundingClientRect();
+        const card = item.node.getBoundingClientRect();
+        ring.style.left = `${card.left - box.left + card.width / 2}px`;
+        ring.addEventListener("animationend", () => ring.remove());
+        water.append(ring);
       }
 
       function tick(now: number): void {
@@ -194,6 +283,7 @@ registerGame({
             }
             item.gone = true;
             item.node.classList.add("sunk");
+            splash(item);
           }
         }
         frame = requestAnimationFrame(tick);

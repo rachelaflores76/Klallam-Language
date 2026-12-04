@@ -156,3 +156,162 @@
   font-weight: 800;
   color: #18a37f;
 }
+
+/* The fun parts. */
+.bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.bar .status {
+  margin: 0;
+}
+
+.sound {
+  font: inherit;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 2px solid #cfe3f3;
+  background: #ffffff;
+  color: #12406a;
+  cursor: pointer;
+}
+
+.go + .sound {
+  display: block;
+  margin: 14px auto 0;
+}
+
+.cloud {
+  position: absolute;
+  width: 120px;
+  height: 36px;
+  border-radius: 40px;
+  background: rgba(255, 255, 255, 0.85);
+  animation: drift 24s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+.cloud::before,
+.cloud::after {
+  content: "";
+  position: absolute;
+  background: inherit;
+  border-radius: 50%;
+}
+
+.cloud::before {
+  width: 54px;
+  height: 46px;
+  left: 18px;
+  top: -24px;
+}
+
+.cloud::after {
+  width: 64px;
+  height: 56px;
+  left: 50px;
+  top: -30px;
+}
+
+.cloud.c1 { top: 70px; left: 6%; }
+.cloud.c2 { top: 150px; left: 58%; transform: scale(0.8); animation-duration: 30s; }
+.cloud.c3 { top: 250px; left: 30%; transform: scale(0.65); animation-duration: 36s; animation-delay: -10s; }
+
+@keyframes drift {
+  from { translate: -30px 0; }
+  to { translate: 30px 0; }
+}
+
+.card {
+  z-index: 1;
+  transition: background 0.2s, border-color 0.2s, opacity 0.4s;
+}
+
+.card.wrong {
+  animation: shake 0.4s ease;
+}
+
+.card.caught {
+  animation: pop 0.45s ease forwards;
+}
+
+@keyframes shake {
+  0%, 100% { margin-left: 0; }
+  25% { margin-left: -8px; }
+  75% { margin-left: 8px; }
+}
+
+@keyframes pop {
+  0% { scale: 1; opacity: 1; }
+  50% { scale: 1.15; opacity: 1; }
+  100% { scale: 0.6; opacity: 0; }
+}
+
+.water {
+  z-index: 2;
+  overflow: hidden;
+}
+
+.water::before {
+  /* Gentle wave line along the top of the water. */
+  content: "";
+  position: absolute;
+  left: -40px;
+  right: -40px;
+  top: 6px;
+  height: 10px;
+  background: radial-gradient(circle at 10px -2px, transparent 9px, rgba(255, 255, 255, 0.6) 10px, rgba(255, 255, 255, 0.6) 12px, transparent 13px);
+  background-size: 20px 10px;
+  animation: lap 3s linear infinite;
+}
+
+@keyframes lap {
+  from { transform: translateX(0); }
+  to { transform: translateX(-20px); }
+}
+
+.ring {
+  position: absolute;
+  top: 4px;
+  width: 20px;
+  height: 8px;
+  margin-left: -10px;
+  border: 3px solid rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+  animation: ring 0.8s ease-out forwards;
+}
+
+@keyframes ring {
+  from { transform: scale(1); opacity: 1; }
+  to { transform: scale(5); opacity: 0; }
+}
+
+.confetti {
+  position: absolute;
+  z-index: 3;
+  width: 9px;
+  height: 14px;
+  border-radius: 2px;
+  pointer-events: none;
+  animation: burst 0.9s ease-out forwards;
+}
+
+@keyframes burst {
+  0% { transform: translate(0, 0) rotate(0); opacity: 1; }
+  100% { transform: translate(var(--dx), var(--dy)) rotate(var(--r)); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cloud,
+  .water::before,
+  .card.wrong,
+  .card.caught {
+    animation: none;
+  }
+}
