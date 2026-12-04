@@ -320,3 +320,8 @@
     animation: none;
   }
 }
+
+.who {
+  min-height: 1.6em;
+  margin-bottom: 8px;
+}

@@ -1,4 +1,11 @@
-import { registerGame } from "@klallam/game-kit";
+import {
+  pickerStyles,
+  playerBadge,
+  playerPicker,
+  registerGame,
+  whenPlayerChosen,
+  type Player,
+} from "@klallam/game-kit";
 import type { LexiconEntry } from "@klallam/lexicon";
 import styles from "./style.css?inline";
 
@@ -203,6 +210,7 @@ registerGame({
 
       draw();
       body.replaceChildren(
+        badge(),
         element("h2", "title", "Build the Phrase"),
         element("p", "progress", progress),
         prompt,
@@ -211,6 +219,34 @@ registerGame({
         feedback,
         actions
       );
+    }
+
+    let player: Player | null = null;
+
+    /** "Who's playing?" first, unless a name is already chosen on this device. */
+    function choosePlayerThen(start: () => void): void {
+      whenPlayerChosen(
+        (picker) => body.replaceChildren(picker),
+        (chosen) => {
+          player = chosen;
+          start();
+        }
+      );
+    }
+
+    function switchPlayer(): void {
+      body.replaceChildren(
+        playerPicker((chosen) => {
+          player = chosen;
+          playRound();
+        })
+      );
+    }
+
+    function badge(): HTMLElement {
+      const row = element("div", "who");
+      if (player !== null) row.append(playerBadge(player, switchPlayer));
+      return row;
     }
 
     function playRound(): void {
@@ -251,12 +287,12 @@ registerGame({
         element("p", "points", `+${score * POINTS_PER_PHRASE} points`),
         again
       );
-      body.replaceChildren(done);
+      body.replaceChildren(badge(), done);
       const box = done.getBoundingClientRect();
       confetti(done, box.width / 2, 40, score === outOf ? 90 : 40, 240);
     }
 
-    playRound();
-    context.root.append(sheet, body);
+    choosePlayerThen(playRound);
+    context.root.append(sheet, pickerStyles(), body);
   },
 });

@@ -1,4 +1,11 @@
-import { registerGame } from "@klallam/game-kit";
+import {
+  pickerStyles,
+  playerBadge,
+  playerPicker,
+  registerGame,
+  whenPlayerChosen,
+  type Player,
+} from "@klallam/game-kit";
 import { getWordById, type LexiconEntry } from "@klallam/lexicon";
 import styles from "./style.css?inline";
 
@@ -156,10 +163,31 @@ registerGame({
       timers.clear();
     };
 
+    let player: Player | null = null;
+
+    function badge(): HTMLElement {
+      const row = element("div", "who");
+      if (player !== null) {
+        row.append(
+          playerBadge(player, () => {
+            stop();
+            body.replaceChildren(
+              playerPicker((chosen) => {
+                player = chosen;
+                showStart();
+              })
+            );
+          })
+        );
+      }
+      return row;
+    }
+
     function showStart(): void {
       const go = button("go", "Start");
       go.addEventListener("click", play);
       body.replaceChildren(
+        badge(),
         element("h2", "title", "Phrase Rain"),
         element(
           "p",
@@ -190,7 +218,7 @@ registerGame({
       sky.append(...clouds(), water);
       const bar = element("div", "bar");
       bar.append(status, soundButton());
-      body.replaceChildren(bar, prompt, sky);
+      body.replaceChildren(badge(), bar, prompt, sky);
 
       function showStatus(): void {
         status.textContent = `Score ${score} \u00B7 ${"\u2764\uFE0F".repeat(lives)}${"\u{1F90D}".repeat(LIVES - lives)}`;
@@ -338,6 +366,7 @@ registerGame({
       const again = button("go", "Play again");
       again.addEventListener("click", play);
       body.replaceChildren(
+        badge(),
         element("h2", "title", "Game over"),
         element("p", "result", `Score: ${score}`),
         element("p", newBest ? "best new" : "best", bestLine),
@@ -346,8 +375,14 @@ registerGame({
       );
     }
 
-    showStart();
-    context.root.append(sheet, body);
+    whenPlayerChosen(
+      (picker) => body.replaceChildren(picker),
+      (chosen) => {
+        player = chosen;
+        showStart();
+      }
+    );
+    context.root.append(sheet, pickerStyles(), body);
     return stop;
   },
 });
