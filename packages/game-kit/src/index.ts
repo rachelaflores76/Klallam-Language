@@ -8,6 +8,8 @@ export { awardPoints, getPoints, storageFor } from "./storage";
 export { recordingUrl, playRecording } from "./audio";
 export type { AddResult, Player } from "./players";
 export { pickerStyles, playerBadge, playerPicker, whenPlayerChosen } from "./picker";
+export type { ResultDetails, RoundRecord } from "./results";
+export { markResultsSent, saveResult, unsentResults } from "./results";
 export {
   addPlayer,
   choosePlayer,

@@ -52,6 +52,19 @@ const tagsFile = tagsData as unknown as { sections?: Section[]; chapters: Chapte
 const chapters = tagsFile.chapters;
 const sections = tagsFile.sections ?? [];
 
+/**
+ * The chapter a set of words comes from: the one chapter every word belongs to. Games are
+ * handed words, not a chapter, so this is how a game names its chapter. Undefined when the
+ * words share no chapter.
+ */
+export function chapterOf(entries: readonly LexiconEntry[]): Chapter | undefined {
+  const first = entries[0];
+  if (first === undefined) return undefined;
+  return getChapters().find(
+    (chapter) => first.tags.includes(chapter.tag) && entries.every((entry) => entry.tags.includes(chapter.tag))
+  );
+}
+
 /** The sections, in page order, whether live or not. */
 export function getSections(): Section[] {
   return [...sections].sort((a, b) => a.order - b.order);

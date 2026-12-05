@@ -3,10 +3,11 @@ import {
   playerBadge,
   playerPicker,
   registerGame,
+  saveResult,
   whenPlayerChosen,
   type Player,
 } from "@klallam/game-kit";
-import { getWordById, type LexiconEntry } from "@klallam/lexicon";
+import { chapterOf, getWordById, type LexiconEntry } from "@klallam/lexicon";
 import styles from "./style.css?inline";
 
 function element(tag: string, className: string, text?: string): HTMLElement {
@@ -210,6 +211,10 @@ registerGame({
       let score = 0;
       let falling: Falling[] = [];
       let last = 0;
+      let wrongTaps = 0;
+      let target: LexiconEntry | null = null;
+      // The English of phrases tapped wrong or missed, once each, for the sheet.
+      const practice = new Set<string>();
 
       const prompt = element("div", "prompt");
       const status = element("div", "status");
@@ -232,15 +237,16 @@ registerGame({
       function newWave(): void {
         for (const item of falling) item.node.remove();
         const count = Math.min(lanes(), phrases.length);
-        const target = phrases[Math.floor(Math.random() * phrases.length)] as LexiconEntry;
+        const goal = phrases[Math.floor(Math.random() * phrases.length)] as LexiconEntry;
+        target = goal;
         const others = shuffle(
-          phrases.filter((entry) => entry !== target && meaning(entry) !== meaning(target))
+          phrases.filter((entry) => entry !== goal && meaning(entry) !== meaning(goal))
         ).slice(0, count - 1);
-        const wave = shuffle([target, ...others]);
+        const wave = shuffle([goal, ...others]);
         // The English is shown as text, never markup.
         prompt.replaceChildren(
           element("span", "prompt-label", "Tap the Klallam for:"),
-          element("span", "english", target.english)
+          element("span", "english", goal.english)
         );
         const laneWidth = 100 / count;
         falling = wave.map((entry, lane) => {
@@ -252,7 +258,7 @@ registerGame({
             entry,
             node,
             y: 0,
-            right: entry === target,
+            right: entry === goal,
             gone: false,
           };
           node.addEventListener("click", () => tapped(item));
@@ -284,17 +290,31 @@ registerGame({
         // A wrong tap shakes; the card keeps falling and cannot be tapped again.
         item.node.classList.add("wrong");
         item.node.disabled = true;
+        wrongTaps += 1;
+        if (target !== null) practice.add(target.english);
         say(DARN_ID);
       }
 
       function lostOne(item: Falling): void {
         for (const other of falling) other.gone = true;
         item.node.classList.add("splash");
+        practice.add(item.entry.english);
         splash(item);
         say(DARN_ID);
         lives -= 1;
         showStatus();
-        if (lives <= 0) wait(() => gameOver(score), 700);
+        if (lives <= 0) {
+          // Saved on the device first; sending to the sheet is a separate, later step.
+          if (player !== null) {
+            saveResult("phraserain", player.name, {
+              chapter: chapterOf(phrases)?.label ?? "",
+              score,
+              wrongTaps,
+              practice: [...practice],
+            });
+          }
+          wait(() => gameOver(score), 700);
+        }
         else wait(newWave, 700);
       }
 

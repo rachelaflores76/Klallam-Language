@@ -3,10 +3,11 @@ import {
   playerBadge,
   playerPicker,
   registerGame,
+  saveResult,
   whenPlayerChosen,
   type Player,
 } from "@klallam/game-kit";
-import type { LexiconEntry } from "@klallam/lexicon";
+import { chapterOf, type LexiconEntry } from "@klallam/lexicon";
 import styles from "./style.css?inline";
 
 function element(tag: string, className: string, text?: string): HTMLElement {
@@ -253,16 +254,30 @@ registerGame({
       const round = shuffle(phrases).slice(0, ROUND_LENGTH);
       let at = 0;
       let score = 0;
+      const practice: string[] = [];
       const step = (): void => {
         const entry = round[at] as LexiconEntry;
         showPhrase(entry, `Phrase ${at + 1} of ${round.length} \u00B7 Score ${score}`, (firstTry) => {
           if (firstTry) {
             score += 1;
             context.awardPoints(POINTS_PER_PHRASE);
+          } else {
+            practice.push(entry.english);
           }
           at += 1;
           if (at < round.length) step();
-          else finished(score, round.length);
+          else {
+            // Saved on the device first; sending to the sheet is a separate, later step.
+            if (player !== null) {
+              saveResult("buildphrase", player.name, {
+                chapter: chapterOf(phrases)?.label ?? "",
+                firstTry: score,
+                outOf: round.length,
+                practice,
+              });
+            }
+            finished(score, round.length);
+          }
         });
       };
       step();
