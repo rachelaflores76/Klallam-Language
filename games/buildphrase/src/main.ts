@@ -4,6 +4,7 @@ import {
   playerPicker,
   registerGame,
   saveResult,
+  sendResultsWhenOnline,
   whenPlayerChosen,
   type Player,
 } from "@klallam/game-kit";
@@ -267,7 +268,7 @@ registerGame({
           at += 1;
           if (at < round.length) step();
           else {
-            // Saved on the device first; sending to the sheet is a separate, later step.
+            // Saved on the device first, then sent to the sheet when it can be.
             if (player !== null) {
               saveResult("buildphrase", player.name, {
                 chapter: chapterOf(phrases)?.label ?? "",
@@ -275,6 +276,7 @@ registerGame({
                 outOf: round.length,
                 practice,
               });
+              sendResultsWhenOnline("buildphrase");
             }
             finished(score, round.length);
           }

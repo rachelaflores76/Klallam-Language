@@ -4,6 +4,7 @@ import {
   playerPicker,
   registerGame,
   saveResult,
+  sendResultsWhenOnline,
   whenPlayerChosen,
   type Player,
 } from "@klallam/game-kit";
@@ -304,7 +305,7 @@ registerGame({
         lives -= 1;
         showStatus();
         if (lives <= 0) {
-          // Saved on the device first; sending to the sheet is a separate, later step.
+          // Saved on the device first, then sent to the sheet when it can be.
           if (player !== null) {
             saveResult("phraserain", player.name, {
               chapter: chapterOf(phrases)?.label ?? "",
@@ -312,6 +313,7 @@ registerGame({
               wrongTaps,
               practice: [...practice],
             });
+              sendResultsWhenOnline("phraserain");
           }
           wait(() => gameOver(score), 700);
         }

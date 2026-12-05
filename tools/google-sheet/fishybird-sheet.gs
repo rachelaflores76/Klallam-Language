@@ -1,37 +1,75 @@
 /**
- * FishyBird round results -> this Google Sheet.
+ * Fun With Klallam round results -> this Google Sheet. Version 2 (Dec 2026).
  *
- * Paste this whole file into Extensions > Apps Script of the sheet that should receive
- * the results, then deploy it as a web app (see README.md next to this file).
- * Each finished FishyBird round arrives as one row on the "Rounds" tab.
+ * Paste this whole file into Extensions > Apps Script of the results sheet, replacing what
+ * is there, then deploy it as a NEW VERSION of the existing deployment (see README.md next
+ * to this file) so the web address stays the same.
+ *
+ * Each game has its own tab: FishyBird, Build the Phrase, Phrase Rain. The tab version 1
+ * used, "Rounds", is renamed "FishyBird" the first time this runs; no rows are lost.
  */
 
-var SHEET_NAME = 'Rounds';
-var HEADERS = ['Round id', 'Date', 'Player', 'Level', 'Caught', 'Out of', 'Percent', 'Words missed'];
 var MAX_ROUNDS_PER_REQUEST = 200;
+var OLD_FISHYBIRD_TAB = 'Rounds';
+
+var TABS = {
+  fishybird: {
+    name: 'FishyBird',
+    headers: ['Round id', 'Date', 'Player', 'Level', 'Caught', 'Out of', 'Percent', 'Words missed'],
+    row: function (r) {
+      var caught = num_(r.caught), outOf = num_(r.outOf);
+      if (caught === null || outOf === null) return null;
+      return [safe_(text_(r.level, 40)), caught, outOf, outOf > 0 ? caught / outOf : 0, list_(r.missed)];
+    },
+    percentColumn: 7
+  },
+  buildphrase: {
+    name: 'Build the Phrase',
+    headers: ['Round id', 'Date', 'Player', 'Chapter', 'First try', 'Out of', 'Percent', 'Phrases to practice'],
+    row: function (r) {
+      var first = num_(r.firstTry), outOf = num_(r.outOf);
+      if (first === null || outOf === null) return null;
+      return [safe_(text_(r.chapter, 40)), first, outOf, outOf > 0 ? first / outOf : 0, list_(r.practice)];
+    },
+    percentColumn: 7
+  },
+  phraserain: {
+    name: 'Phrase Rain',
+    headers: ['Round id', 'Date', 'Player', 'Chapter', 'Score', 'Wrong taps', 'Phrases to practice'],
+    row: function (r) {
+      var score = num_(r.score), wrong = num_(r.wrongTaps);
+      if (score === null || wrong === null) return null;
+      return [safe_(text_(r.chapter, 40)), score, wrong, list_(r.practice)];
+    },
+    percentColumn: 0
+  }
+};
 
 function doPost(e) {
   var lock = LockService.getScriptLock();
   lock.waitLock(20000);
   try {
     var data = JSON.parse(e.postData.contents);
+    // Version 1 of the game sent no game name; those rounds are FishyBird's.
+    var game = TABS[data.game] ? data.game : 'fishybird';
+    var tab = TABS[game];
     var rounds = Array.isArray(data.rounds) ? data.rounds.slice(0, MAX_ROUNDS_PER_REQUEST) : [];
-    var sheet = getSheet_();
+    var sheet = getSheet_(tab);
     var seen = existingIds_(sheet);
     var rows = [];
     for (var i = 0; i < rounds.length; i++) {
-      var row = toRow_(rounds[i]);
+      var row = toRow_(rounds[i], tab);
       if (row === null || seen[row[0]]) continue;
       seen[row[0]] = true;
       rows.push(row);
     }
     if (rows.length > 0) {
       var first = sheet.getLastRow() + 1;
-      sheet.getRange(first, 1, rows.length, HEADERS.length).setValues(rows);
+      sheet.getRange(first, 1, rows.length, tab.headers.length).setValues(rows);
       sheet.getRange(first, 2, rows.length, 1).setNumberFormat('yyyy-mm-dd h:mm am/pm');
-      sheet.getRange(first, 7, rows.length, 1).setNumberFormat('0%');
+      if (tab.percentColumn > 0) sheet.getRange(first, tab.percentColumn, rows.length, 1).setNumberFormat('0%');
     }
-    return reply_({ ok: true, added: rows.length });
+    return reply_({ ok: true, game: game, added: rows.length, version: 2 });
   } catch (error) {
     return reply_({ ok: false, error: String(error) });
   } finally {
@@ -41,17 +79,24 @@ function doPost(e) {
 
 /** Visiting the web app address in a browser shows this, which proves it is deployed. */
 function doGet() {
-  return reply_({ ok: true, message: 'FishyBird sheet is ready.' });
+  return reply_({ ok: true, message: 'Fun With Klallam sheet is ready.', version: 2 });
 }
 
-function getSheet_() {
+function getSheet_(tab) {
   var book = SpreadsheetApp.getActiveSpreadsheet();
-  var sheet = book.getSheetByName(SHEET_NAME);
-  if (sheet === null) sheet = book.insertSheet(SHEET_NAME);
+  var sheet = book.getSheetByName(tab.name);
+  if (sheet === null && tab === TABS.fishybird) {
+    var old = book.getSheetByName(OLD_FISHYBIRD_TAB);
+    if (old !== null) {
+      old.setName(tab.name);
+      sheet = old;
+    }
+  }
+  if (sheet === null) sheet = book.insertSheet(tab.name);
   if (sheet.getLastRow() === 0) {
-    sheet.appendRow(HEADERS);
+    sheet.appendRow(tab.headers);
     sheet.setFrozenRows(1);
-    sheet.getRange(1, 1, 1, HEADERS.length).setFontWeight('bold');
+    sheet.getRange(1, 1, 1, tab.headers.length).setFontWeight('bold');
   }
   return sheet;
 }
@@ -65,26 +110,26 @@ function existingIds_(sheet) {
   return seen;
 }
 
-function toRow_(round) {
+function toRow_(round, tab) {
   if (round === null || typeof round !== 'object') return null;
   var id = text_(round.id, 40);
-  var caught = Number(round.caught);
-  var outOf = Number(round.outOf);
   var at = new Date(round.at);
-  if (id === '' || !isFinite(caught) || !isFinite(outOf) || isNaN(at.getTime())) return null;
-  var missed = Array.isArray(round.missed) ? round.missed.slice(0, 50) : [];
+  if (id === '' || isNaN(at.getTime())) return null;
+  var rest = tab.row(round);
+  if (rest === null) return null;
+  return [id, at, safe_(text_(round.playerName, 30))].concat(rest);
+}
+
+function num_(value) {
+  var n = Number(value);
+  return isFinite(n) ? n : null;
+}
+
+function list_(value) {
+  var items = Array.isArray(value) ? value.slice(0, 50) : [];
   var words = [];
-  for (var i = 0; i < missed.length; i++) words.push(text_(missed[i], 80));
-  return [
-    id,
-    at,
-    safe_(text_(round.playerName, 30)),
-    safe_(text_(round.level, 30)),
-    caught,
-    outOf,
-    outOf > 0 ? caught / outOf : 0,
-    safe_(words.join(', ')),
-  ];
+  for (var i = 0; i < items.length; i++) words.push(text_(items[i], 80));
+  return safe_(words.join(', '));
 }
 
 function text_(value, max) {

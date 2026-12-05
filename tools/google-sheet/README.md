@@ -1,8 +1,30 @@
-# Sending FishyBird results to your Google Sheet
+# Sending game results to your Google Sheet
 
-Every finished FishyBird round can add one row to a Google Sheet that only you can open:
-round id, date, player, level, caught, out of, percent, and the English meaning of the
-words that got away. You set this up once. It takes about ten minutes.
+Every finished round of FishyBird, Build the Phrase and Phrase Rain can add one row to a
+Google Sheet that only you can open. Each game has its own tab:
+
+- **FishyBird:** round id, date, player, level, caught, out of, percent, and the English
+  meaning of the words that got away.
+- **Build the Phrase:** round id, date, player, chapter, how many phrases were right on the
+  first try, out of how many, percent, and the English of phrases that took more tries.
+- **Phrase Rain:** round id, date, player, chapter, score, wrong taps, and the English of
+  phrases tapped wrong or missed.
+
+You set this up once. It takes about ten minutes.
+
+## Already set up for FishyBird? Update the script (about 3 minutes)
+
+1. Open your results sheet, then **Extensions > Apps Script**.
+2. Delete everything in the code box, paste in the new `fishybird-sheet.gs`, and click
+   **Save**.
+3. Click **Deploy > Manage deployments**. Click the **pencil** (Edit) on your deployment.
+4. Under **Version**, choose **New version**. Click **Deploy**. (Do not make a new
+   deployment: that would change the address.)
+5. Visit the Web app address in a browser. It should now say `"version":2`.
+6. Tell Claude it is done, so Build the Phrase and Phrase Rain can start sending.
+
+Your **Rounds** tab becomes the **FishyBird** tab the next time a FishyBird round arrives.
+No rows are lost. The two new tabs appear the first time each game sends a round.
 
 Before you start: check with your department that it is OK to keep students' names in
 Google. First names or initials are safest.
@@ -10,7 +32,7 @@ Google. First names or initials are safest.
 ## 1. Make the sheet
 
 1. Go to <https://sheets.google.com> and sign in with the account that should own the data.
-2. Start a blank spreadsheet. Name it something like **FishyBird Results**.
+2. Start a blank spreadsheet. Name it something like **Fun With Klallam Results**.
 
 ## 2. Add the script
 
@@ -35,17 +57,17 @@ Google. First names or initials are safest.
 ## 4. Check it works
 
 Paste the Web app URL into a new browser tab. You should see:
-`{"ok":true,"message":"FishyBird sheet is ready."}`
+`{"ok":true,"message":"Fun With Klallam sheet is ready.","version":2}`
 
 ## 5. Send the address to Claude
 
 Give Claude the Web app URL. It goes into the game's settings, the game is republished,
-and from then on every finished round appears on the **Rounds** tab of your sheet.
+and from then on every finished round appears on its game's tab of your sheet.
 
 ## Good to know
 
 - Rounds are always saved on the device first. A device with no internet sends its saved
-  rounds the next time FishyBird opens online.
+  rounds the next time that game is played online.
 - The Web app URL is public inside the game's code. Someone who dug into the code could
   add fake rows, but they could never read the sheet.
 - If you change the script later, use **Deploy > Manage deployments**, edit the existing

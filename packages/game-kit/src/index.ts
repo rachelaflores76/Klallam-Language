@@ -10,6 +10,7 @@ export type { AddResult, Player } from "./players";
 export { pickerStyles, playerBadge, playerPicker, whenPlayerChosen } from "./picker";
 export type { ResultDetails, RoundRecord } from "./results";
 export { markResultsSent, saveResult, unsentResults } from "./results";
+export { postRounds, sendResultsWhenOnline, SHEET_URL } from "./sheet";
 export {
   addPlayer,
   choosePlayer,

@@ -24,14 +24,14 @@ in the others on that device. FishyBird's saved names and progress stay exactly 
 Both games ask for a name before starting, show it while playing, and have Switch player.
 **Done when:** each game shows the name picker first and the chosen name while playing.
 
-### 4. Save each finished round on the device
+### 4. Save each finished round on the device ✔
 - Build the Phrase: player, date, chapter, first-try count out of the phrases in the round,
   and the English of phrases that took more than one try.
 - Phrase Rain: player, date, chapter, score, wrong taps, and the English of phrases tapped
   wrong or missed.
 **Done when:** a finished round of each game is saved with these details.
 
-### 5. Send to the sheet, one tab per game
+### 5. Send to the sheet, one tab per game ✔
 One shared sender for all three games. A new version of the Google script puts each game on
 its own tab: FishyBird (the existing Rounds tab is renamed, nothing lost), Build the Phrase,
 and Phrase Rain. Rachel pastes the new script and deploys it as a new version, which keeps
