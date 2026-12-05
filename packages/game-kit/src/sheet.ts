@@ -9,11 +9,10 @@ export const SHEET_URL: string =
   "https://script.google.com/macros/s/AKfycbz4HCoMNrmrEBVk_EVptHzfDBgqjvvdEykzd9RgYB89CA1ihWC-DABIa3eg1DF2dsHZXw/exec";
 
 /**
- * Games whose rounds the sheet's script knows how to file. Build the Phrase and Phrase
- * Rain join this list once the maintainer has deployed version 2 of the script; until then
- * their rounds wait on the device and are sent the first time they are allowed.
+ * Games that send their rounds from the shared results store. Version 2 of the sheet's
+ * script (deployed Dec 2026) files each on its own tab. FishyBird sends its own list.
  */
-const SENDING: ReadonlySet<string> = new Set<string>([]);
+const SENDING: ReadonlySet<string> = new Set<string>(["buildphrase", "phraserain"]);
 
 /**
  * Posts rounds to the sheet. True only when the sheet confirms it has them. Never throws:
