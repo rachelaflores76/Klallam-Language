@@ -26,6 +26,8 @@ You set this up once. It takes about ten minutes.
 Your **Rounds** tab becomes the **FishyBird** tab the next time a FishyBird round arrives.
 No rows are lost. The two new tabs appear the first time each game sends a round.
 
+## Setting up for the first time
+
 Before you start: check with your department that it is OK to keep students' names in
 Google. First names or initials are safest.
 
