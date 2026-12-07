@@ -910,16 +910,18 @@ body {
    ------------------------------------------------------------------ */
 
 .sasquatch { display: none; }
-.sasquatch .fur { fill: #9a5326; stroke: #3b1c0b; stroke-width: 0.9; stroke-linejoin: round; }
-.sasquatch .fur.dark { fill: #7a3f1b; }
-.sasquatch .fur.light { fill: #b8693a; stroke: none; }
-.sasquatch .skin { fill: #e3ad7c; stroke: #3b1c0b; stroke-width: 0.9; }
-.sasquatch .skin.dark { fill: #c48f62; }
+.sasquatch .fur { fill: #7e4320; stroke: #2c1408; stroke-width: 0.9; stroke-linejoin: round; }
+.sasquatch .fur.dark { fill: #5f3117; }
+.sasquatch .fur.light { fill: #9a5a30; stroke: none; }
+.sasquatch .skin { fill: #b07a52; stroke: #2c1408; stroke-width: 0.9; }
+.sasquatch .face { fill: #7a5039; stroke: #2c1408; stroke-width: 0.8; }
+.sasquatch .brow { fill: #4a2410; }
+.sasquatch .skin.dark { fill: #8f6142; }
 .sasquatch .shades { fill: #15151c; }
 .sasquatch .shine,
 .sasquatch .grin { fill: none; stroke-linecap: round; }
 .sasquatch .shine { stroke: rgba(255, 255, 255, 0.75); stroke-width: 0.8; }
-.sasquatch .grin { stroke: #3b1c0b; stroke-width: 1; }
+.sasquatch .grin { stroke: #2c1408; stroke-width: 1; }
 /* Dimmed to sit in the evening and night light. */
 [data-sky="sunset"] .sasquatch { filter: brightness(0.82) saturate(0.9); }
 [data-sky="night"] .sasquatch { filter: brightness(0.55) saturate(0.7); }
@@ -927,8 +929,8 @@ body {
 .squatch-path { transform: translate(-80px, 352px); }
 .sasquatch.run .squatch-path { animation: squatch-cross 4.2s linear 1; }
 .sasquatch.run.leftward .squatch-path { animation-name: squatch-cross-back; }
-.squatch-facing { transform: scale(1.55); }
-.sasquatch.leftward .squatch-facing { transform: scale(-1.55, 1.55); }
+.squatch-facing { transform: scale(1.25); }
+.sasquatch.leftward .squatch-facing { transform: scale(-1.25, 1.25); }
 .sasquatch.run .squatch-body { animation: squatch-bob 0.36s ease-in-out infinite alternate; }
 .squatch-limb { transform-box: fill-box; transform-origin: 50% 0; }
 .sasquatch.run .leg-front,
