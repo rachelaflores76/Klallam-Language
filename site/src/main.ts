@@ -17,6 +17,8 @@ import {
   GAME_FINISHED_EVENT,
 } from "@klallam/game-kit";
 import pronunciation from "./pronunciation.json";
+import { showRealWeather } from "./weather";
+import { drawPrecipitation } from "./weather-scene";
 import "./style.css";
 
 // Loaded before anything shows a word, so no Klallam is ever drawn in a fallback font.
@@ -29,6 +31,8 @@ function showPoints(): void {
 }
 
 showPoints();
+drawPrecipitation();
+showRealWeather();
 
 interface Decoration {
   color: string;
