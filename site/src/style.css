@@ -875,3 +875,17 @@ body {
     animation: none;
   }
 }
+
+/* Snow on the mountains, only when it is snowing. */
+[data-weather="snow"] {
+  --ridge-far: #dfe8f0;
+  --snow: #ffffff;
+}
+[data-sky="sunset"][data-weather="snow"] {
+  --ridge-far: #e9cdd8;
+  --snow: #fbe7ee;
+}
+[data-sky="night"][data-weather="snow"] {
+  --ridge-far: #7d8db5;
+  --snow: #a9b8dd;
+}
