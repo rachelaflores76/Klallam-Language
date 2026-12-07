@@ -785,3 +785,93 @@ body {
   opacity: 0.7;
   padding: 18px 16px 28px;
 }
+
+/* ------------------------------------------------------------------
+   Weather, on top of the time of day: clear (nothing extra), cloudy,
+   fog, rain, snow. Set by data-weather on the page.
+   ------------------------------------------------------------------ */
+:root {
+  --overcast: #8796a6;
+  --storm-cloud: #dfe5ec;
+  --fog: rgba(236, 241, 246, 0.85);
+  --rain: rgba(225, 236, 248, 0.7);
+  --flake: #ffffff;
+}
+[data-sky="sunset"] {
+  --overcast: #6f5f78;
+  --storm-cloud: #c9b4bf;
+  --fog: rgba(236, 214, 220, 0.8);
+  --rain: rgba(255, 220, 210, 0.6);
+}
+[data-sky="night"] {
+  --overcast: #1c2540;
+  --storm-cloud: #3c4766;
+  --fog: rgba(120, 136, 170, 0.6);
+  --rain: rgba(190, 205, 235, 0.5);
+  --flake: #dfe7ff;
+}
+
+.overcast { fill: var(--overcast); opacity: 0; }
+.cloud.extra,
+.fog-band,
+.precip .rain,
+.precip .snowfall { display: none; }
+.fog-mid { stop-color: var(--fog); }
+.fog-edge { stop-color: var(--fog); stop-opacity: 0; }
+
+[data-weather="cloudy"] .overcast { opacity: 0.55; }
+[data-weather="fog"] .overcast { opacity: 0.5; }
+[data-weather="rain"] .overcast { opacity: 0.68; }
+[data-weather="snow"] .overcast { opacity: 0.5; }
+
+/* Under any cover the sun, moon and stars hide and the clouds gather. */
+[data-weather]:not([data-weather="clear"]) .sun,
+[data-weather]:not([data-weather="clear"]) .moon,
+[data-weather]:not([data-weather="clear"]) .stars { display: none; }
+[data-weather]:not([data-weather="clear"]) .cloud { fill: var(--storm-cloud); opacity: 0.95; }
+[data-weather="cloudy"] .cloud.extra,
+[data-weather="rain"] .cloud.extra,
+[data-weather="snow"] .cloud.extra { display: inline; }
+[data-weather="rain"] .cloud { fill: color-mix(in srgb, var(--storm-cloud) 75%, #4a5563); }
+
+[data-weather="fog"] .fog-band { display: inline; }
+[data-weather="fog"] .clouds { opacity: 0.5; }
+
+[data-weather="rain"] .precip .rain { display: inline; }
+.precip .rain line {
+  stroke: var(--rain);
+  stroke-width: 2;
+  stroke-linecap: round;
+  animation: fall 0.9s linear infinite;
+}
+@keyframes fall {
+  from { transform: translate(0, -60px); }
+  to { transform: translate(-16px, 380px); }
+}
+
+[data-weather="snow"] .precip .snowfall { display: inline; }
+.precip .snowfall circle {
+  fill: var(--flake);
+  opacity: 0.9;
+  animation: flurry 10s linear infinite;
+}
+@keyframes flurry {
+  0% { transform: translate(0, -440px); }
+  25% { transform: translate(12px, -220px); }
+  50% { transform: translate(-10px, 0); }
+  75% { transform: translate(12px, 220px); }
+  100% { transform: translate(0, 440px); }
+}
+
+.fog-band { animation: drift 40s ease-in-out infinite alternate; }
+.fog-band.f2 { animation-duration: 55s; animation-delay: -20s; }
+.fog-band.f3 { animation-duration: 48s; animation-delay: -10s; }
+
+/* Less motion: the rain and snow hold still where they are. */
+@media (prefers-reduced-motion: reduce) {
+  .precip .rain line,
+  .precip .snowfall circle,
+  .fog-band {
+    animation: none;
+  }
+}
