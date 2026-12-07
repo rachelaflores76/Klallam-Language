@@ -33,6 +33,19 @@ The maintainer changed the rules so she can track each player's improvement.
   the other games.
 - Do not widen this exception without the maintainer asking for it.
 
+### The second exception: the banner's weather (decided by the maintainer, Dec 2026)
+The maintainer asked for the main page's sky to show the real weather in Kitsap County.
+- The main page, and only the main page, may ask Open-Meteo (free, no account, no key) for
+  the current weather at one fixed spot near Port Gamble, WA.
+- Nothing is sent but that request: no player name, no score, nothing typed or stored on
+  the device. The answer is kept on the device for 30 minutes and only chooses the look of
+  the sky (clear, cloudy, fog, rain, snow).
+- It is best effort: with no internet or no answer, the sky shows clear, the page never
+  waits for it, and nothing else on the page depends on it.
+- Still not allowed: any other weather or data service, sending anything with the request,
+  and using the weather anywhere but the banner.
+- Do not widen this exception without the maintainer asking for it.
+
 ## Shared Lexicon Rules
 - All Klallam content lives in the shared lexicon package, never inside a single game.
 - Games consume the lexicon; they never define, duplicate, or override word data.
