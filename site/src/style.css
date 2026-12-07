@@ -876,19 +876,13 @@ body {
   }
 }
 
-/* Snow on the mountains, only when it is snowing. */
-[data-weather="snow"] {
-  --ridge-far: #dfe8f0;
-  --snow: #ffffff;
-}
-[data-sky="sunset"][data-weather="snow"] {
-  --ridge-far: #e9cdd8;
-  --snow: #fbe7ee;
-}
-[data-sky="night"][data-weather="snow"] {
-  --ridge-far: #7d8db5;
-  --snow: #a9b8dd;
-}
+/* Snow caps on the mountains, only when it is snowing: the peaks' upper slopes turn
+   white and the mountains keep their own colour below. */
+.snowcaps { fill: var(--snow); display: none; }
+[data-weather="snow"] .snowcaps { display: inline; }
+[data-weather="snow"] { --snow: #ffffff; }
+[data-sky="sunset"][data-weather="snow"] { --snow: #fbe3ec; }
+[data-sky="night"][data-weather="snow"] { --snow: #b7c5e8; }
 
 /* A dusting lower down: frosty hills and pale-edged evergreens. */
 [data-weather="snow"] {
