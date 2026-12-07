@@ -903,3 +903,48 @@ body {
   stroke-width: 1.2;
   stroke-linejoin: round;
 }
+
+/* ------------------------------------------------------------------
+   The occasional sasquatch, running between the far and near trees.
+   Hidden until src/sasquatch.ts adds "run".
+   ------------------------------------------------------------------ */
+:root { --squatch: #3d2a1c; }
+[data-sky="sunset"] { --squatch: #2e1c2c; }
+[data-sky="night"] { --squatch: #2a2340; }
+
+.sasquatch { display: none; fill: var(--squatch); }
+.sasquatch.run { display: inline; }
+.squatch-path { transform: translate(-80px, 352px); }
+.sasquatch.run .squatch-path { animation: squatch-cross 4.2s linear 1; }
+.sasquatch.run.leftward .squatch-path { animation-name: squatch-cross-back; }
+.squatch-facing { transform: scale(1.55); }
+.sasquatch.leftward .squatch-facing { transform: scale(-1.55, 1.55); }
+.sasquatch.run .squatch-body { animation: squatch-bob 0.36s ease-in-out infinite alternate; }
+.squatch-limb { transform-box: fill-box; transform-origin: 50% 0; }
+.sasquatch.run .leg-front,
+.sasquatch.run .arm-back { animation: squatch-swing 0.36s ease-in-out infinite alternate; }
+.sasquatch.run .leg-back,
+.sasquatch.run .arm-front { animation: squatch-swing 0.36s ease-in-out infinite alternate-reverse; }
+.squatch-snow { fill: var(--snow); display: none; }
+[data-weather="snow"] .squatch-snow { display: inline; }
+
+@keyframes squatch-cross {
+  from { transform: translate(-80px, 352px); }
+  to { transform: translate(1520px, 352px); }
+}
+@keyframes squatch-cross-back {
+  from { transform: translate(1520px, 352px); }
+  to { transform: translate(-80px, 352px); }
+}
+@keyframes squatch-bob {
+  from { transform: translateY(0) rotate(4deg); }
+  to { transform: translateY(-3px) rotate(8deg); }
+}
+@keyframes squatch-swing {
+  from { transform: rotate(-42deg); }
+  to { transform: rotate(42deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sasquatch { display: none !important; }
+}

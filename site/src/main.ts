@@ -17,6 +17,7 @@ import {
   GAME_FINISHED_EVENT,
 } from "@klallam/game-kit";
 import pronunciation from "./pronunciation.json";
+import { startSasquatch } from "./sasquatch";
 import { showRealWeather } from "./weather";
 import { drawPrecipitation } from "./weather-scene";
 import "./style.css";
@@ -33,6 +34,7 @@ function showPoints(): void {
 showPoints();
 drawPrecipitation();
 showRealWeather();
+startSasquatch();
 
 interface Decoration {
   color: string;
