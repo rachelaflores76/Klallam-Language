@@ -889,3 +889,23 @@ body {
   --ridge-far: #7d8db5;
   --snow: #a9b8dd;
 }
+
+/* A dusting lower down: frosty hills and pale-edged evergreens. */
+[data-weather="snow"] {
+  --ridge-mid: #a9c4b8;
+  --frost: rgba(255, 255, 255, 0.55);
+}
+[data-sky="sunset"][data-weather="snow"] {
+  --ridge-mid: #a88fa8;
+  --frost: rgba(255, 225, 235, 0.45);
+}
+[data-sky="night"][data-weather="snow"] {
+  --ridge-mid: #4a5a80;
+  --frost: rgba(200, 215, 245, 0.35);
+}
+[data-weather="snow"] .trees-far,
+[data-weather="snow"] .trees-near {
+  stroke: var(--frost);
+  stroke-width: 1.2;
+  stroke-linejoin: round;
+}
