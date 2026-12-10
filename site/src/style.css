@@ -960,3 +960,9 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .sasquatch { display: none !important; }
 }
+
+/* Opening a chapter scrolls the games panel into view: stop below the sticky header, so
+   its title and the row of game buttons are never hidden behind it. */
+#game-area {
+  scroll-margin-top: 76px;
+}
