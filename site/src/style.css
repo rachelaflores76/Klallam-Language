@@ -990,3 +990,62 @@ body {
   color: #4a5570;
   text-shadow: none;
 }
+
+/* ------------------------------------------------------------------
+   The five areas as big tiles at the top of the home page.
+   ------------------------------------------------------------------ */
+.area-tiles {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+  margin: 8px 0 34px;
+}
+.area-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 20px 12px 18px;
+  border-radius: 20px;
+  color: #fff;
+  text-decoration: none;
+  text-align: center;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.15), 0 10px 24px rgba(18, 82, 170, 0.18);
+  transition: transform 0.15s;
+}
+.area-tile:hover,
+.area-tile:focus-visible {
+  transform: translateY(-4px);
+}
+.area-tile.orange { background: linear-gradient(150deg, #ff9a3c, #ff5c6a); }
+.area-tile.green { background: linear-gradient(150deg, #34c86b, #1c9a6a); }
+.area-tile.blue { background: linear-gradient(150deg, #3c8dff, #1d5fc8); }
+.area-tile.purple { background: linear-gradient(150deg, #a368ff, #6c3fd4); }
+.area-tile.teal { background: linear-gradient(150deg, #22c1c3, #13879a); }
+.area-icon {
+  font-size: 2.3rem;
+  line-height: 1;
+}
+.area-name {
+  font-weight: 900;
+  font-size: 1.08rem;
+  line-height: 1.2;
+}
+.area-blurb {
+  font-size: 0.8rem;
+  font-weight: 700;
+  opacity: 0.92;
+}
+/* Jumping to an area stops below the sticky header. */
+.section-block {
+  scroll-margin-top: 76px;
+}
+@media (max-width: 900px) {
+  .area-tiles { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 560px) {
+  .area-tiles { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .area-tile { padding: 14px 8px; }
+  .area-tile:last-child { grid-column: span 2; }
+  .area-icon { font-size: 1.9rem; }
+}

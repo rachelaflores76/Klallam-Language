@@ -559,9 +559,46 @@ function visibleSections(): Section[] {
   return getSections().filter((section) => section.live || section.id === preview);
 }
 
+/** A line under each area's tile on the home page. */
+const SECTION_BLURBS: Record<string, string> = {
+  phrases: "Everyday things to say",
+  "frequent-words": "Animals, food, colors and more",
+  grammar: "How Klallam words fit together",
+  sounds: "Letters and the sounds they make",
+  nests: "Practice in everyday places",
+};
+
+const SECTION_TILE_COLOURS = ["orange", "green", "blue", "purple", "teal"];
+
+/** One big tile per area at the top of the page; it jumps down to that area. */
+function areaTile(section: Section, index: number): HTMLElement {
+  const tile = document.createElement("a");
+  tile.className = `area-tile ${SECTION_TILE_COLOURS[index % SECTION_TILE_COLOURS.length] ?? "blue"}`;
+  tile.href = `#area-${section.id}`;
+  const icon = document.createElement("span");
+  icon.className = "area-icon";
+  icon.textContent = SECTION_ICONS[section.id] ?? "";
+  const name = document.createElement("span");
+  name.className = "area-name";
+  name.textContent = section.label;
+  const blurb = document.createElement("span");
+  blurb.className = "area-blurb";
+  // Alphabet & Sounds has its guides to read even before any of its chapters open.
+  const ready =
+    section.id === "sounds" || getChapters(section.id).some((chapter) => chapter.comingSoon !== true);
+  blurb.textContent = ready ? (SECTION_BLURBS[section.id] ?? "") : "Coming soon";
+  tile.append(icon, name, blurb);
+  tile.addEventListener("click", (event) => {
+    event.preventDefault();
+    document.querySelector(`#area-${section.id}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  return tile;
+}
+
 function sectionBlock(section: Section): HTMLElement {
   const block = document.createElement("section");
   block.className = "section-block";
+  block.id = `area-${section.id}`;
   block.dataset["section"] = section.id;
 
   const title = document.createElement("h2");
@@ -610,6 +647,7 @@ function showWhatTheAddressAsksFor(scroll: boolean): void {
   if (game !== undefined) void showGame(game, chapter);
 }
 
+document.querySelector("#area-tiles")?.replaceChildren(...visibleSections().map(areaTile));
 sectionsBox?.replaceChildren(...visibleSections().map(sectionBlock));
 showGuide();
 showPhrases();

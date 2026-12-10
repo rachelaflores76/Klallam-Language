@@ -34,7 +34,7 @@ The Pronunciation Quick Guide and the Game Phrases guide move into this area, wi
 The area shows "Areas / Domains" and "Practice resources" as coming-soon cards.
 **Done when:** the area shows on the page with both cards.
 
-### 5. Five tiles at the top
+### 5. Five tiles at the top ✔
 Under the banner, five big tiles, one per area, that jump down to it.
 **Done when:** each tile lands on its area, below the top bar, on a computer and a phone.
 
