@@ -70,7 +70,9 @@
       "english": "flounder",
       "audio": "flounder.mp3",
       "image": null,
-      "tags": [],
+      "tags": [
+        "birds-water-animals"
+      ],
       "needs_review": false,
       "review_reasons": []
     },
@@ -991,7 +993,9 @@
       "english": "sheep",
       "audio": "sheep.mp3",
       "image": null,
-      "tags": [],
+      "tags": [
+        "land-animals"
+      ],
       "needs_review": false,
       "review_reasons": []
     },
@@ -1098,7 +1102,9 @@
       "english": "chinook salmon",
       "audio": "chinooksalmon.mp3",
       "image": null,
-      "tags": [],
+      "tags": [
+        "birds-water-animals"
+      ],
       "needs_review": false,
       "review_reasons": []
     },
@@ -1154,7 +1160,9 @@
       "english": "rat",
       "audio": "rat.mp3",
       "image": null,
-      "tags": [],
+      "tags": [
+        "land-animals"
+      ],
       "needs_review": false,
       "review_reasons": []
     },
@@ -1469,7 +1477,9 @@
       "english": "crab",
       "audio": "crab.mp3",
       "image": null,
-      "tags": [],
+      "tags": [
+        "birds-water-animals"
+      ],
       "needs_review": false,
       "review_reasons": []
     },
@@ -1739,7 +1749,9 @@
       "english": "jellyfish",
       "audio": "jellyfish.mp3",
       "image": null,
-      "tags": [],
+      "tags": [
+        "birds-water-animals"
+      ],
       "needs_review": false,
       "review_reasons": []
     },
@@ -1798,7 +1810,9 @@
       "english": "duck",
       "audio": "duck.mp3",
       "image": null,
-      "tags": [],
+      "tags": [
+        "birds-water-animals"
+      ],
       "needs_review": false,
       "review_reasons": []
     },
@@ -1835,7 +1849,8 @@
       "audio": "deer.mp3",
       "image": null,
       "tags": [
-        "ch-4"
+        "ch-4",
+        "land-animals"
       ],
       "needs_review": false,
       "review_reasons": []
@@ -6410,7 +6425,8 @@
       "audio": null,
       "image": null,
       "tags": [
-        "mealtime"
+        "mealtime",
+        "birds-water-animals"
       ],
       "needs_review": true,
       "review_reasons": [
