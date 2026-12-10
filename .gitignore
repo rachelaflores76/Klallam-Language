@@ -9,3 +9,4 @@ dist/
 # Scratch files holding Klallam text to copy by hand. Outside the integrity lock.
 WORDS-TO-FIX.txt
 WORD-TO-ADD.txt
+__pycache__/
