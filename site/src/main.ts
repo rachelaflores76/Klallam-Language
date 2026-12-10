@@ -64,6 +64,8 @@ const DECORATION: Record<string, Decoration> = {
   technology: { color: "green", icon: "\u{1F4F1}" },
   spouse: { color: "teal", icon: "\u{1F491}" },
   "playing-games": { color: "orange", icon: "\u{1F3B2}" },
+  "land-animals": { color: "green", icon: "\u{1F43B}" },
+  "birds-water-animals": { color: "blue", icon: "\u{1F985}" },
 };
 
 interface GameTab {
@@ -153,6 +155,16 @@ const GAMES: GameTab[] = [
     load: () => import("@klallam/phraserain"),
     // An arcade game made for whole phrases (Dec 2026).
     sections: ["phrases"],
+  },
+  {
+    id: "picturematch",
+    label: "Picture Match",
+    icon: "\u{1F5BC}\uFE0F",
+    wordsToHand: (chapter) => chapterWordIds(chapter),
+    load: () => import("@klallam/picturematch"),
+    minWords: 4,
+    // A picture game, for the chapters whose words have pictures (Animals, Dec 2026).
+    sections: ["animals"],
   },
   {
     id: "wordlist",

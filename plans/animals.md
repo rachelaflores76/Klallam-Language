@@ -42,7 +42,7 @@ One SVG per animal, one shared style: bold outlines, bright colours, expressive 
 and poses. A contact sheet goes to the maintainer.
 **Done when:** the maintainer approves the set (any she dislikes are redrawn first).
 
-### 4. Picture Match
+### 4. Picture Match ✔
 New game: a picture appears, tap the right Klallam word from four. Recording plays where
 there is one. Rounds of 8, points, confetti, Darn and praise sounds like the other games.
 **Done when:** a full round plays in Land Animals with no recordings needed.

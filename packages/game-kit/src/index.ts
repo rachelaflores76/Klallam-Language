@@ -6,6 +6,20 @@ import { awardPoints, getPoints, storageFor, type GameStorage } from "./storage"
 export type { GameStorage } from "./storage";
 export { awardPoints, getPoints, storageFor } from "./storage";
 export { pictureUrl, recordingUrl, playRecording } from "./audio";
+export type { Voices } from "./fun";
+export {
+  button,
+  confetti,
+  confettiAt,
+  element,
+  fitText,
+  funStyles,
+  oneWordPerMeaning,
+  picture,
+  reducedMotion,
+  shuffle,
+  voices,
+} from "./fun";
 export type { AddResult, Player } from "./players";
 export { pickerStyles, playerBadge, playerPicker, whenPlayerChosen } from "./picker";
 export type { ResultDetails, RoundRecord } from "./results";

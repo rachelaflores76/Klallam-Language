@@ -10,14 +10,15 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@klallam/fishybird": "*",
     "@klallam/buildphrase": "*",
+    "@klallam/fishybird": "*",
     "@klallam/flashcards": "*",
     "@klallam/game-kit": "*",
     "@klallam/lexicon": "*",
     "@klallam/matching": "*",
     "@klallam/memoryflip": "*",
     "@klallam/phraserain": "*",
+    "@klallam/picturematch": "*",
     "@klallam/quiz": "*",
     "@klallam/wordlist": "*"
   },
