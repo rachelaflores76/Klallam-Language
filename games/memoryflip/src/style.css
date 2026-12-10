@@ -207,6 +207,20 @@
 }
 
 
+/* A picture card shows the animal filling its face. */
+.picture .front {
+  padding: 6px;
+  border-color: #ffc46b;
+  background: radial-gradient(circle at 50% 40%, #ffffff 0%, #fff4e0 75%);
+}
+
+.picture .front img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
 .card.matched .front {
   border-color: #22b573;
   background: #e8fff3;

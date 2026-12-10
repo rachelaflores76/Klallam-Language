@@ -47,7 +47,7 @@ New game: a picture appears, tap the right Klallam word from four. Recording pla
 there is one. Rounds of 8, points, confetti, Darn and praise sounds like the other games.
 **Done when:** a full round plays in Land Animals with no recordings needed.
 
-### 5. Memory Flip with pictures
+### 5. Memory Flip with pictures ✔
 In the Animals section, each pair is a picture card and its Klallam word card, so it no
 longer needs recordings there. Grammar and Useful Phrases are unchanged.
 **Done when:** a board plays to the end in both Animals chapters.

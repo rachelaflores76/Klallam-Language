@@ -134,7 +134,9 @@ const GAMES: GameTab[] = [
     icon: "\u{1F0CF}",
     // Plays each Klallam card's recording, so like FishyBird it is given only words that
     // can be spoken, from every chapter in the section (the maintainer's choice, Nov 2026).
-    wordsToHand: (chapter) => spokenWordIds(chapter),
+    // In Animals the pairs are pictures, so every animal plays, recorded or not.
+    wordsToHand: (chapter) =>
+      chapter.section === "animals" ? chapterWordIds(chapter) : spokenWordIds(chapter),
     load: () => import("@klallam/memoryflip"),
     minWords: MIN_SPOKEN_WORDS,
   },

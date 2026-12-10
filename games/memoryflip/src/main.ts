@@ -1,4 +1,4 @@
-import { registerGame } from "@klallam/game-kit";
+import { pictureUrl, registerGame } from "@klallam/game-kit";
 import type { LexiconEntry } from "@klallam/lexicon";
 import styles from "./style.css?inline";
 
@@ -104,12 +104,24 @@ registerGame({
     const sheet = document.createElement("style");
     sheet.textContent = styles;
 
-    // The site hands this game only words with a recording, so every Klallam card speaks.
-    const usable = oneWordPerMeaning(context.words().filter((entry) => context.canPlay(entry)));
+    // Picture mode (Animals, Dec 2026): when every word handed over has a picture, each
+    // pair is the picture and the Klallam word, and no recording is needed. Otherwise
+    // the site hands only words with a recording, so every Klallam card speaks.
+    const handed = context.words();
+    const pictures = handed.length > 0 && handed.every((entry) => pictureUrl(entry) !== null);
+    const usable = oneWordPerMeaning(
+      pictures ? handed : handed.filter((entry) => context.canPlay(entry))
+    );
     if (usable.length < 2) {
       context.root.append(
         sheet,
-        element("p", "empty", "Memory Flip needs at least two words with recordings.")
+        element(
+          "p",
+          "empty",
+          pictures
+            ? "Memory Flip needs at least two words with pictures."
+            : "Memory Flip needs at least two words with recordings."
+        )
       );
       return;
     }
@@ -152,7 +164,13 @@ registerGame({
       }
       body.replaceChildren(
         element("h2", "title", "Memory Flip"),
-        element("p", "lead", "Flip two cards at a time. Find each Klallam word and its meaning!"),
+        element(
+          "p",
+          "lead",
+          pictures
+            ? "Flip two cards at a time. Find each Klallam word and its picture!"
+            : "Flip two cards at a time. Find each Klallam word and its meaning!"
+        ),
         sizes,
         soundButton()
       );
@@ -177,7 +195,7 @@ registerGame({
       const cards = shuffle(
         words.flatMap((entry) => [
           { entry, side: "klallam" as const },
-          { entry, side: "english" as const },
+          { entry, side: pictures ? ("picture" as const) : ("english" as const) },
         ])
       );
       const fronts: HTMLElement[] = [];
@@ -188,7 +206,19 @@ registerGame({
         const inner = element("span", "inner");
         const back = element("span", "back");
         // Built as text, never markup, so no Klallam mark can be lost to HTML parsing.
-        const front = element("span", "front", side === "klallam" ? entry.klallam : entry.english);
+        const front = element(
+          "span",
+          "front",
+          side === "klallam" ? entry.klallam : side === "english" ? entry.english : undefined
+        );
+        if (side === "picture") {
+          const image = document.createElement("img");
+          image.src = pictureUrl(entry) ?? "";
+          image.alt = entry.english;
+          image.draggable = false;
+          front.append(image);
+          front.dataset["label"] = entry.english;
+        }
         inner.append(back, front);
         card.append(inner);
         card.addEventListener("click", () => flip(card));
@@ -198,7 +228,8 @@ registerGame({
 
       function turnUp(card: HTMLButtonElement): void {
         card.classList.add("up");
-        card.setAttribute("aria-label", card.querySelector(".front")?.textContent ?? "");
+        const face = card.querySelector<HTMLElement>(".front");
+        card.setAttribute("aria-label", face?.dataset["label"] ?? face?.textContent ?? "");
       }
 
       function turnDown(card: HTMLButtonElement): void {
@@ -267,7 +298,7 @@ registerGame({
 
       const sizesButton = button("small", "Change size");
       // Once the board is on the page and the cards have their size, fit each face.
-      requestAnimationFrame(() => fronts.forEach(fitText));
+      requestAnimationFrame(() => fronts.filter((front) => front.dataset["label"] === undefined).forEach(fitText));
       sizesButton.addEventListener("click", chooseSize);
       const top = element("div", "top");
       const buttons = element("div", "status");
