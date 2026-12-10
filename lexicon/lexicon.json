@@ -130,7 +130,8 @@
       "image": null,
       "tags": [
         "ch-4",
-        "mealtime"
+        "mealtime",
+        "land-animals"
       ],
       "needs_review": false,
       "review_reasons": []
@@ -514,7 +515,9 @@
       "english": "bird",
       "audio": "bird(small).mp3",
       "image": null,
-      "tags": [],
+      "tags": [
+        "birds-water-animals"
+      ],
       "needs_review": false,
       "review_reasons": []
     },
@@ -720,7 +723,8 @@
       "audio": "cat.mp3",
       "image": null,
       "tags": [
-        "ch-4"
+        "ch-4",
+        "land-animals"
       ],
       "needs_review": false,
       "review_reasons": []
@@ -1187,7 +1191,9 @@
       "english": "raccoon",
       "audio": "raccoon.mp3",
       "image": null,
-      "tags": [],
+      "tags": [
+        "land-animals"
+      ],
       "needs_review": false,
       "review_reasons": []
     },
@@ -1377,7 +1383,8 @@
       "audio": "dog.mp3",
       "image": null,
       "tags": [
-        "ch-4"
+        "ch-4",
+        "land-animals"
       ],
       "needs_review": false,
       "review_reasons": []
@@ -2648,7 +2655,9 @@
       "english": "raven",
       "audio": null,
       "image": null,
-      "tags": [],
+      "tags": [
+        "birds-water-animals"
+      ],
       "needs_review": true,
       "review_reasons": [
         "no recording linked"
@@ -6422,7 +6431,8 @@
       "audio": null,
       "image": null,
       "tags": [
-        "mealtime"
+        "mealtime",
+        "land-animals"
       ],
       "needs_review": true,
       "review_reasons": [
@@ -6446,7 +6456,8 @@
       "audio": null,
       "image": null,
       "tags": [
-        "mealtime"
+        "mealtime",
+        "birds-water-animals"
       ],
       "needs_review": true,
       "review_reasons": [
@@ -8151,6 +8162,534 @@
       "image": null,
       "tags": [
         "playing-games"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "animal",
+      "klallam": "nəxʷx̣ən̕ŋínəkʷ",
+      "codepoints": [
+        "U+006E",
+        "U+0259",
+        "U+0078",
+        "U+02B7",
+        "U+0078",
+        "U+0323",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+014B",
+        "U+00ED",
+        "U+006E",
+        "U+0259",
+        "U+006B",
+        "U+02B7"
+      ],
+      "english": "animal",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "land-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "chipmunk",
+      "klallam": "x̣aʔx̣iyəw̕éʔč",
+      "codepoints": [
+        "U+0078",
+        "U+0323",
+        "U+0061",
+        "U+0294",
+        "U+0078",
+        "U+0323",
+        "U+0069",
+        "U+0079",
+        "U+0259",
+        "U+0077",
+        "U+0315",
+        "U+00E9",
+        "U+0294",
+        "U+010D"
+      ],
+      "english": "chipmunk",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "land-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "horse",
+      "klallam": "stiqéw̕",
+      "codepoints": [
+        "U+0073",
+        "U+0074",
+        "U+0069",
+        "U+0071",
+        "U+00E9",
+        "U+0077",
+        "U+0315"
+      ],
+      "english": "horse",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "land-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "mink",
+      "klallam": "mə́šču",
+      "codepoints": [
+        "U+006D",
+        "U+0259",
+        "U+0301",
+        "U+0161",
+        "U+010D",
+        "U+0075"
+      ],
+      "english": "mink",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "land-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "mouse",
+      "klallam": "k̕ʷaʔk̕ʷáʔt̕ən̕",
+      "codepoints": [
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+0061",
+        "U+0294",
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+00E1",
+        "U+0294",
+        "U+0074",
+        "U+0315",
+        "U+0259",
+        "U+006E",
+        "U+0315"
+      ],
+      "english": "mouse",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "land-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "rabbit",
+      "klallam": "qaʔqiʔcə́y̕",
+      "codepoints": [
+        "U+0071",
+        "U+0061",
+        "U+0294",
+        "U+0071",
+        "U+0069",
+        "U+0294",
+        "U+0063",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0315"
+      ],
+      "english": "rabbit",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "land-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "wolf",
+      "klallam": "stáʔčəŋ",
+      "codepoints": [
+        "U+0073",
+        "U+0074",
+        "U+00E1",
+        "U+0294",
+        "U+010D",
+        "U+0259",
+        "U+014B"
+      ],
+      "english": "wolf",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "land-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "squirrel",
+      "klallam": "c̕əc̕psiʔúcən",
+      "codepoints": [
+        "U+0063",
+        "U+0315",
+        "U+0259",
+        "U+0063",
+        "U+0315",
+        "U+0070",
+        "U+0073",
+        "U+0069",
+        "U+0294",
+        "U+00FA",
+        "U+0063",
+        "U+0259",
+        "U+006E"
+      ],
+      "english": "squirrel",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "land-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "grizzly-bear",
+      "klallam": "k̕ʷə́yəčən",
+      "codepoints": [
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0259",
+        "U+010D",
+        "U+0259",
+        "U+006E"
+      ],
+      "english": "grizzly bear",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "land-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "black-bear",
+      "klallam": "sčqʷáy̕əč",
+      "codepoints": [
+        "U+0073",
+        "U+010D",
+        "U+0071",
+        "U+02B7",
+        "U+00E1",
+        "U+0079",
+        "U+0315",
+        "U+0259",
+        "U+010D"
+      ],
+      "english": "black bear",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "land-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "crow",
+      "klallam": "sk̕ʷaʔk̕ʷaʔtúʔ",
+      "codepoints": [
+        "U+0073",
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+0061",
+        "U+0294",
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+0061",
+        "U+0294",
+        "U+0074",
+        "U+00FA",
+        "U+0294"
+      ],
+      "english": "crow",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "birds-water-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "eagle",
+      "klallam": "k̕ʷéyŋsən",
+      "codepoints": [
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+00E9",
+        "U+0079",
+        "U+014B",
+        "U+0073",
+        "U+0259",
+        "U+006E"
+      ],
+      "english": "eagle",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "birds-water-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "hummingbird",
+      "klallam": "x̣ʷaʔx̣ʷtč̕iʔí",
+      "codepoints": [
+        "U+0078",
+        "U+0323",
+        "U+02B7",
+        "U+0061",
+        "U+0294",
+        "U+0078",
+        "U+0323",
+        "U+02B7",
+        "U+0074",
+        "U+010D",
+        "U+0315",
+        "U+0069",
+        "U+0294",
+        "U+00ED"
+      ],
+      "english": "hummingbird",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "birds-water-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "robin",
+      "klallam": "k̕ʷə́sqq",
+      "codepoints": [
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+0259",
+        "U+0301",
+        "U+0073",
+        "U+0071",
+        "U+0071"
+      ],
+      "english": "robin",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "birds-water-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "butterfly",
+      "klallam": "ƛ̕aʔƛ̕ápt",
+      "codepoints": [
+        "U+019B",
+        "U+0315",
+        "U+0061",
+        "U+0294",
+        "U+019B",
+        "U+0315",
+        "U+00E1",
+        "U+0070",
+        "U+0074"
+      ],
+      "english": "butterfly",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "birds-water-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "orca",
+      "klallam": "q̕ɬúməčən",
+      "codepoints": [
+        "U+0071",
+        "U+0315",
+        "U+026C",
+        "U+00FA",
+        "U+006D",
+        "U+0259",
+        "U+010D",
+        "U+0259",
+        "U+006E"
+      ],
+      "english": "orca",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "birds-water-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "otter",
+      "klallam": "č̕aʔmús",
+      "codepoints": [
+        "U+010D",
+        "U+0315",
+        "U+0061",
+        "U+0294",
+        "U+006D",
+        "U+00FA",
+        "U+0073"
+      ],
+      "english": "otter",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "birds-water-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "octopus",
+      "klallam": "st̕íx̣ʷaʔc̕",
+      "codepoints": [
+        "U+0073",
+        "U+0074",
+        "U+0315",
+        "U+00ED",
+        "U+0078",
+        "U+0323",
+        "U+02B7",
+        "U+0061",
+        "U+0294",
+        "U+0063",
+        "U+0315"
+      ],
+      "english": "octopus",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "birds-water-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "shark",
+      "klallam": "k̕ʷaʔc̕ə́n̕tč",
+      "codepoints": [
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+0061",
+        "U+0294",
+        "U+0063",
+        "U+0315",
+        "U+0259",
+        "U+0301",
+        "U+006E",
+        "U+0315",
+        "U+0074",
+        "U+010D"
+      ],
+      "english": "shark",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "birds-water-animals"
+      ],
+      "needs_review": true,
+      "review_reasons": [
+        "no recording linked"
+      ]
+    },
+    {
+      "id": "frog",
+      "klallam": "wəx̣ə́ɬ",
+      "codepoints": [
+        "U+0077",
+        "U+0259",
+        "U+0078",
+        "U+0323",
+        "U+0259",
+        "U+0301",
+        "U+026C"
+      ],
+      "english": "frog",
+      "audio": null,
+      "image": null,
+      "tags": [
+        "birds-water-animals"
       ],
       "needs_review": true,
       "review_reasons": [
