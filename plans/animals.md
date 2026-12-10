@@ -26,18 +26,18 @@ Part 2 (steps 4-9): the four picture games, publishing hidden for preview, and t
 
 ## Steps
 
-### 1. The words into the lexicon
+### 1. The words into the lexicon ✔
 Copy the 20 new animals from the maintainer's document into `lexicon/lexicon.xlsx` by
 script, character for character (never retyped), tag all 28 into the two chapters, and
 add the hidden section and chapters to `tags.json`.
 **Done when:** the maintainer has seen the import dry run and said apply, and the checks pass.
 
-### 2. Pictures in the lexicon
+### 2. Pictures in the lexicon ✔
 A "picture file" column in the sheet, carried through the import into each word's
 `image`, with the files kept in `lexicon/images/`. The verifier fails on a missing file.
 **Done when:** a word with a picture in the sheet has it after import, and a missing file is refused.
 
-### 3. Draw the 28 animals
+### 3. Draw the 28 animals ✔
 One SVG per animal, one shared style: bold outlines, bright colours, expressive faces
 and poses. A contact sheet goes to the maintainer.
 **Done when:** the maintainer approves the set (any she dislikes are redrawn first).

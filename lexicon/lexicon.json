@@ -127,7 +127,7 @@
       ],
       "english": "cow / beef",
       "audio": "cow.mp3",
-      "image": null,
+      "image": "cow.svg",
       "tags": [
         "ch-4",
         "mealtime",
@@ -514,7 +514,7 @@
       ],
       "english": "bird",
       "audio": "bird(small).mp3",
-      "image": null,
+      "image": "bird.svg",
       "tags": [
         "birds-water-animals"
       ],
@@ -721,7 +721,7 @@
       ],
       "english": "cat",
       "audio": "cat.mp3",
-      "image": null,
+      "image": "cat.svg",
       "tags": [
         "ch-4",
         "land-animals"
@@ -1190,7 +1190,7 @@
       ],
       "english": "raccoon",
       "audio": "raccoon.mp3",
-      "image": null,
+      "image": "raccoon.svg",
       "tags": [
         "land-animals"
       ],
@@ -1381,7 +1381,7 @@
       ],
       "english": "dog",
       "audio": "dog.mp3",
-      "image": null,
+      "image": "dog.svg",
       "tags": [
         "ch-4",
         "land-animals"
@@ -2654,7 +2654,7 @@
       ],
       "english": "raven",
       "audio": null,
-      "image": null,
+      "image": "raven.svg",
       "tags": [
         "birds-water-animals"
       ],
@@ -6429,7 +6429,7 @@
       ],
       "english": "pork",
       "audio": null,
-      "image": null,
+      "image": "pork.svg",
       "tags": [
         "mealtime",
         "land-animals"
@@ -6454,7 +6454,7 @@
       ],
       "english": "salmon",
       "audio": null,
-      "image": null,
+      "image": "salmon.svg",
       "tags": [
         "mealtime",
         "birds-water-animals"
@@ -8190,7 +8190,7 @@
       ],
       "english": "animal",
       "audio": null,
-      "image": null,
+      "image": "animal.svg",
       "tags": [
         "land-animals"
       ],
@@ -8220,7 +8220,7 @@
       ],
       "english": "chipmunk",
       "audio": null,
-      "image": null,
+      "image": "chipmunk.svg",
       "tags": [
         "land-animals"
       ],
@@ -8243,7 +8243,7 @@
       ],
       "english": "horse",
       "audio": null,
-      "image": null,
+      "image": "horse.svg",
       "tags": [
         "land-animals"
       ],
@@ -8265,7 +8265,7 @@
       ],
       "english": "mink",
       "audio": null,
-      "image": null,
+      "image": "mink.svg",
       "tags": [
         "land-animals"
       ],
@@ -8296,7 +8296,7 @@
       ],
       "english": "mouse",
       "audio": null,
-      "image": null,
+      "image": "mouse.svg",
       "tags": [
         "land-animals"
       ],
@@ -8323,7 +8323,7 @@
       ],
       "english": "rabbit",
       "audio": null,
-      "image": null,
+      "image": "rabbit.svg",
       "tags": [
         "land-animals"
       ],
@@ -8346,7 +8346,7 @@
       ],
       "english": "wolf",
       "audio": null,
-      "image": null,
+      "image": "wolf.svg",
       "tags": [
         "land-animals"
       ],
@@ -8375,7 +8375,7 @@
       ],
       "english": "squirrel",
       "audio": null,
-      "image": null,
+      "image": "squirrel.svg",
       "tags": [
         "land-animals"
       ],
@@ -8401,7 +8401,7 @@
       ],
       "english": "grizzly bear",
       "audio": null,
-      "image": null,
+      "image": "grizzly-bear.svg",
       "tags": [
         "land-animals"
       ],
@@ -8426,7 +8426,7 @@
       ],
       "english": "black bear",
       "audio": null,
-      "image": null,
+      "image": "black-bear.svg",
       "tags": [
         "land-animals"
       ],
@@ -8456,7 +8456,7 @@
       ],
       "english": "crow",
       "audio": null,
-      "image": null,
+      "image": "crow.svg",
       "tags": [
         "birds-water-animals"
       ],
@@ -8481,7 +8481,7 @@
       ],
       "english": "eagle",
       "audio": null,
-      "image": null,
+      "image": "eagle.svg",
       "tags": [
         "birds-water-animals"
       ],
@@ -8511,7 +8511,7 @@
       ],
       "english": "hummingbird",
       "audio": null,
-      "image": null,
+      "image": "hummingbird.svg",
       "tags": [
         "birds-water-animals"
       ],
@@ -8535,7 +8535,7 @@
       ],
       "english": "robin",
       "audio": null,
-      "image": null,
+      "image": "robin.svg",
       "tags": [
         "birds-water-animals"
       ],
@@ -8560,7 +8560,7 @@
       ],
       "english": "butterfly",
       "audio": null,
-      "image": null,
+      "image": "butterfly.svg",
       "tags": [
         "birds-water-animals"
       ],
@@ -8585,7 +8585,7 @@
       ],
       "english": "orca",
       "audio": null,
-      "image": null,
+      "image": "orca.svg",
       "tags": [
         "birds-water-animals"
       ],
@@ -8608,7 +8608,7 @@
       ],
       "english": "otter",
       "audio": null,
-      "image": null,
+      "image": "otter.svg",
       "tags": [
         "birds-water-animals"
       ],
@@ -8635,7 +8635,7 @@
       ],
       "english": "octopus",
       "audio": null,
-      "image": null,
+      "image": "octopus.svg",
       "tags": [
         "birds-water-animals"
       ],
@@ -8664,7 +8664,7 @@
       ],
       "english": "shark",
       "audio": null,
-      "image": null,
+      "image": "shark.svg",
       "tags": [
         "birds-water-animals"
       ],
@@ -8687,7 +8687,7 @@
       ],
       "english": "frog",
       "audio": null,
-      "image": null,
+      "image": "frog.svg",
       "tags": [
         "birds-water-animals"
       ],
