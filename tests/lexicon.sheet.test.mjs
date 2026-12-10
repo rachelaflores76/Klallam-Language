@@ -77,7 +77,7 @@ test("a written sheet reads back through the schema", () => {
 
 test("the sheet carries only fields a speaker can act on", () => {
   const keys = COLUMNS.map((c) => c.key);
-  assert.deepEqual(keys, ["id", "klallam", "english", "audio", "tags"]);
+  assert.deepEqual(keys, ["id", "klallam", "english", "audio", "picture", "tags"]);
   for (const machineFacing of ["codepoints", "review", "needs_review"]) {
     assert.ok(!keys.includes(machineFacing), `${machineFacing} leaked into the sheet`);
   }

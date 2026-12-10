@@ -29,6 +29,7 @@ if (fs.existsSync(LEXICON_SHEET) && !force) {
         record.klallam !== entry.klallam ||
         record.english !== entry.english ||
         record.audio !== (entry.audio ?? "") ||
+        record.picture !== (entry.image ?? "") ||
         record.tags !== (entry.tags ?? []).join(", ")
       );
     });

@@ -14,6 +14,7 @@ export const COLUMNS = [
   { key: "klallam", label: "Klallam", width: 22, editable: true },
   { key: "english", label: "English", width: 30, editable: true },
   { key: "audio", label: "audio file", width: 22, editable: true },
+  { key: "picture", label: "picture file", width: 22, editable: true },
   { key: "tags", label: "tags (comma separated)", width: 24, editable: true },
 ];
 
@@ -30,6 +31,7 @@ export function entryToRow(entry) {
     entry.klallam,
     entry.english,
     entry.audio ?? "",
+    entry.image ?? "",
     (entry.tags ?? []).join(", "),
   ];
 }
@@ -83,6 +85,7 @@ export function rowsToRecords(rows) {
       klallam: get(row, "klallam"),
       english: get(row, "english"),
       audio: get(row, "audio"),
+      picture: get(row, "picture"),
       tags: get(row, "tags"),
       untrimmedKlallam: index.klallam === undefined ? "" : (row[index.klallam] ?? ""),
     };

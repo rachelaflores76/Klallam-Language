@@ -1,4 +1,4 @@
-import { audioUrl, type LexiconEntry } from "@klallam/lexicon";
+import { audioUrl, imageUrl, type LexiconEntry } from "@klallam/lexicon";
 
 /** Where the recordings are served from. See the audio plugin this package ships. */
 const AUDIO_BASE = `${import.meta.env.BASE_URL}audio`;
@@ -7,6 +7,13 @@ const player = new Audio();
 
 export function recordingUrl(entry: LexiconEntry): string | null {
   return audioUrl(entry, AUDIO_BASE);
+}
+
+/** Where the pictures are served from, by the same plugin as the recordings. */
+const IMAGES_BASE = `${import.meta.env.BASE_URL}images`;
+
+export function pictureUrl(entry: LexiconEntry): string | null {
+  return imageUrl(entry, IMAGES_BASE);
 }
 
 export function playRecording(entry: LexiconEntry): void {

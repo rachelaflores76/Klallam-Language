@@ -9,6 +9,7 @@ export const LEXICON_DIR = path.join(REPO_ROOT, "lexicon");
 export const LEXICON_JSON = path.join(LEXICON_DIR, "lexicon.json");
 export const LEXICON_LOCK = path.join(LEXICON_DIR, "lexicon.lock");
 export const AUDIO_DIR = path.join(LEXICON_DIR, "audio");
+export const IMAGES_DIR = path.join(LEXICON_DIR, "images");
 export const SOURCE_DIR = path.join(LEXICON_DIR, "source");
 export const LEXICON_SHEET = path.join(LEXICON_DIR, "lexicon.xlsx");
 export const TAGS_JSON = path.join(LEXICON_DIR, "tags.json");

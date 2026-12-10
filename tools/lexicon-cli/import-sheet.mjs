@@ -13,6 +13,7 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 import {
   AUDIO_DIR,
+  IMAGES_DIR,
   LEXICON_SHEET,
   REPO_ROOT,
   closestTag,
@@ -147,8 +148,13 @@ for (const record of records) {
     errors.push(`${where}: no such recording: lexicon/audio/${record.audio}`);
   }
 
+  if (record.picture && !fs.existsSync(path.join(IMAGES_DIR, record.picture))) {
+    errors.push(`${where}: no such picture: lexicon/images/${record.picture}`);
+  }
+
   const tags = parseTags(record.tags);
   const audio = record.audio || null;
+  const image = record.picture || null;
 
   // A tag nobody recognises is a word missing from a chapter, and nothing else
   // would ever say so. Better to stop the import than to lose it quietly.
@@ -177,7 +183,7 @@ for (const record of records) {
       continue;
     }
     record.status = "new";
-    additions.push({ record, tags, audio });
+    additions.push({ record, tags, audio, image });
     continue;
   }
 
@@ -201,16 +207,19 @@ for (const record of records) {
   if ((entry.audio ?? "") !== (audio ?? "")) {
     others.push(["audio", entry.audio ?? "(none)", audio ?? "(none)"]);
   }
+  if ((entry.image ?? "") !== (image ?? "")) {
+    others.push(["picture", entry.image ?? "(none)", image ?? "(none)"]);
+  }
   if ((entry.tags ?? []).join(", ") !== tags.join(", ")) {
     others.push(["tags", (entry.tags ?? []).join(", ") || "(none)", tags.join(", ") || "(none)"]);
   }
 
   if (klallamChanged) {
     record.status = "klallam-edit";
-    klallamEdits.push({ record, entry, tags, audio, others });
+    klallamEdits.push({ record, entry, tags, audio, image, others });
   } else if (others.length > 0) {
     record.status = "field-edit";
-    fieldEdits.push({ record, entry, tags, audio, others, lostRecording: Boolean(entry.audio) && !audio });
+    fieldEdits.push({ record, entry, tags, audio, image, others, lostRecording: Boolean(entry.audio) && !audio });
   } else {
     record.status = "unchanged";
     unchanged++;
@@ -403,7 +412,7 @@ if (changeCount === 0) {
 const taken = new Set(entries.map((e) => e.id));
 const generatedIds = new Map();
 
-for (const { record, tags, audio } of additions) {
+for (const { record, tags, audio, image } of additions) {
   const folded = foldGlottal(record.klallam);
   const nearMatch = entries.find((e) => foldGlottal(e.klallam) === folded);
   const id = uniqueId(slugify(record.english), taken);
@@ -416,7 +425,7 @@ for (const { record, tags, audio } of additions) {
     codepoints: toCodepoints(record.klallam),
     english: record.english,
     audio,
-    image: null,
+    image,
     tags,
     needs_review: !audio || Boolean(nearMatch),
     review_reasons: [
@@ -427,11 +436,12 @@ for (const { record, tags, audio } of additions) {
   console.log(`added   ${id}`);
 }
 
-for (const { record, entry, tags, audio } of klallamEdits) {
+for (const { record, entry, tags, audio, image } of klallamEdits) {
   entry.klallam = record.klallam;
   entry.codepoints = toCodepoints(record.klallam);
   entry.english = record.english;
   entry.audio = audio;
+  entry.image = image;
   entry.tags = tags;
   // The import cannot know whether a speaker approved this, so it says so.
   entry.needs_review = true;
@@ -440,9 +450,10 @@ for (const { record, entry, tags, audio } of klallamEdits) {
   console.log(`edited  ${entry.id}  (flagged for review)`);
 }
 
-for (const { record, entry, tags, audio, lostRecording } of fieldEdits) {
+for (const { record, entry, tags, audio, image, lostRecording } of fieldEdits) {
   entry.english = record.english;
   entry.audio = audio;
+  entry.image = image;
   entry.tags = tags;
   // A word left with no recording is the same open question as a new word without one.
   if (lostRecording) {

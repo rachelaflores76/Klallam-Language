@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import {
   AUDIO_DIR,
+  IMAGES_DIR,
   foldGlottal,
   hashEntries,
   readLexicon,
@@ -54,6 +55,16 @@ test("ids are unique and ASCII-safe", () => {
     assert.match(entry.id, /^[a-z0-9-]+$/, `id "${entry.id}" is not ASCII-safe`);
     assert.ok(!seen.has(entry.id), `duplicate id "${entry.id}"`);
     seen.add(entry.id);
+  }
+});
+
+test("referenced picture files exist", () => {
+  for (const entry of entries) {
+    if (!entry.image) continue;
+    assert.ok(
+      fs.existsSync(path.join(IMAGES_DIR, entry.image)),
+      `entry "${entry.id}" points at a missing picture: ${entry.image}`
+    );
   }
 });
 

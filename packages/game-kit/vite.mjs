@@ -18,6 +18,11 @@ const SHARED_ASSETS = [
     types: { ".mp3": "audio/mpeg" },
   },
   {
+    prefix: "/images/",
+    dir: path.join(LEXICON_DIR, "images"),
+    types: { ".svg": "image/svg+xml", ".png": "image/png", ".webp": "image/webp" },
+  },
+  {
     prefix: "/fonts/",
     dir: path.join(KIT_ROOT, "fonts"),
     types: { ".woff2": "font/woff2", ".txt": "text/plain; charset=utf-8" },

@@ -110,6 +110,10 @@ export function audioUrl(entry: LexiconEntry, basePath = "/audio"): string | nul
   return entry.audio ? `${basePath}/${encodeURIComponent(entry.audio)}` : null;
 }
 
+export function imageUrl(entry: LexiconEntry, basePath = "/images"): string | null {
+  return entry.image ? `${basePath}/${encodeURIComponent(entry.image)}` : null;
+}
+
 export function getLexiconVersion(): number {
   return lexicon.version;
 }

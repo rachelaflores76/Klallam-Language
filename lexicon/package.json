@@ -15,6 +15,7 @@
     "src",
     "lexicon.json",
     "lexicon.lock",
-    "audio"
+    "audio",
+    "images"
   ]
 }

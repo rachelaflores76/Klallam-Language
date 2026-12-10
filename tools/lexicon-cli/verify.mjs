@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import {
   AUDIO_DIR,
+  IMAGES_DIR,
   closestTag,
   foldGlottal,
   hashEntries,
@@ -70,6 +71,12 @@ for (const entry of entries) {
   if (entry.audio !== null && entry.audio !== undefined) {
     if (!fs.existsSync(path.join(AUDIO_DIR, entry.audio))) {
       errors.push(`${where}: audio file not found: ${entry.audio}`);
+    }
+  }
+
+  if (entry.image !== null && entry.image !== undefined) {
+    if (!fs.existsSync(path.join(IMAGES_DIR, entry.image))) {
+      errors.push(`${where}: picture file not found: ${entry.image}`);
     }
   }
 
