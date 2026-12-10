@@ -225,3 +225,109 @@ ART["frog"] = svg(
     + f'<ellipse cx="170" cy="40" rx="7" ry="5" fill="{INK}"/><ellipse cx="164" cy="32" rx="7" ry="4" fill="#cfe8ff" {S3}/><ellipse cx="176" cy="32" rx="7" ry="4" fill="#cfe8ff" {S3}/>'
     + blush(62, 110) + blush(138, 110)
 )
+
+
+# Jellyfish: a glowing pink bell, wavy tentacles, a sweet sleepy smile.
+ART["jellyfish"] = svg(
+    '<rect x="0" y="0" width="200" height="200" rx="0" fill="none"/>'
+    + ''.join(tube(d, "#ff9ccf", 5) for d in [
+        "M62 110 Q52 136 64 156 Q74 176 62 192",
+        "M84 114 Q92 140 82 162 Q74 180 86 194",
+        "M116 114 Q108 140 118 162 Q126 180 114 194",
+        "M138 110 Q148 136 136 156 Q126 176 138 192"])
+    + f'<path d="M100 110 Q104 140 98 168" fill="none" stroke="#c77dff" stroke-width="10" stroke-linecap="round" opacity="0.8"/>'
+    + f'<path d="M38 112 Q36 34 100 30 Q164 34 162 112 Q150 104 140 114 Q128 104 118 114 Q108 104 100 114 Q90 104 80 114 Q70 104 60 114 Q50 104 38 112 Z" fill="#ff8fc8" {S}/>'
+    + f'<path d="M60 64 Q72 44 96 42" fill="none" stroke="#ffd6ec" stroke-width="7" stroke-linecap="round"/>'
+    + happy_eye(80, 84, 9) + happy_eye(120, 84, 9)
+    + f'<path d="M90 96 Q100 104 110 96" fill="none" {S3}/>'
+    + blush(70, 96) + blush(130, 96)
+    + ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#b3e5fc" opacity="0.8" {S3}/>' for x, y, r in [(26, 50, 6), (176, 72, 7), (168, 30, 4)])
+)
+
+# Duck: a mallard drake, green head, yellow bill, paddling and quacking.
+ART["duck"] = svg(
+    f'<path d="M6 160 Q26 146 46 160 Q66 146 86 160 Q106 146 126 160 Q146 146 166 160 Q182 148 196 160 L196 196 L6 196 Z" fill="#4fc3f7"/>'
+    + f'<path d="M146 120 L182 96 L176 128 Z" fill="#6b5a4a" {S}/><path d="M168 102 Q176 96 182 100" fill="none" stroke="#fff" stroke-width="3"/>'
+    + f'<ellipse cx="114" cy="138" rx="62" ry="34" fill="#c9b8a6" {S}/>'
+    + f'<path d="M96 126 Q130 112 160 130 Q140 150 104 146 Z" fill="#8a7564" {S3}/>'
+    + f'<path d="M126 132 L146 132" stroke="#3f5fd6" stroke-width="6" stroke-linecap="round"/>'
+    + f'<path d="M58 108 Q60 130 80 132 Q96 120 92 104 Z" fill="#7a4a2c" {S3}/>'
+    + f'<path d="M66 110 L88 108" stroke="#fff" stroke-width="5" stroke-linecap="round"/>'
+    + f'<circle cx="72" cy="78" r="30" fill="#1f8a4c" {S}/>'
+    + f'<path d="M58 60 Q70 52 84 58" fill="none" stroke="#5fd18a" stroke-width="4" stroke-linecap="round"/>'
+    + eye(80, 74, 9, (-1, 0))
+    + f'<path d="M46 84 Q30 82 16 90 Q30 98 48 96 Z" fill="#ffc21a" {S3}/><path d="M18 90 L46 90" stroke="{INK}" stroke-width="2"/>'
+    + f'<text x="2" y="58" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="22" fill="#ffc21a" stroke="{INK}" stroke-width="1.5" transform="rotate(-12 2 58)">QUACK!</text>'
+    + f'<path d="M6 172 Q26 158 46 172 Q66 158 86 172 Q106 158 126 172 Q146 158 166 172 Q182 160 196 172 L196 196 L6 196 Z" fill="#4fc3f7" opacity="0.85"/>'
+)
+
+# Chicken: a plump white hen, red comb, proudly sitting on a fresh egg.
+ART["chicken"] = svg(
+    shadow()
+    + f'<ellipse cx="100" cy="174" rx="54" ry="12" fill="#e8c46c" {S3}/>'
+    + ''.join(f'<path d="M{x} 172 L{x + 8} 160" stroke="#c9a24a" stroke-width="3" stroke-linecap="round"/>' for x in range(56, 146, 14))
+    + f'<path d="M140 108 Q178 84 170 132 Q160 120 150 134 Z" fill="#ffffff" {S}/>'
+    + f'<ellipse cx="104" cy="132" rx="52" ry="40" fill="#ffffff" {S}/>'
+    + f'<path d="M98 126 Q126 114 146 134 Q126 156 100 146 Z" fill="#eef0f2" {S3}/>'
+    + f'<ellipse cx="74" cy="72" rx="30" ry="32" fill="#ffffff" {S}/>'
+    + f'<path d="M58 44 Q60 28 70 38 Q74 22 82 36 Q90 26 92 44 Z" fill="#e23b3b" {S3}/>'
+    + eye(76, 68, 9, (-1, 0))
+    + f'<path d="M48 74 L32 80 L48 86 Z" fill="#ffc21a" {S3}/>'
+    + f'<path d="M50 88 Q48 102 56 104 Q62 96 58 88 Z" fill="#e23b3b" {S3}/>'
+    + blush(84, 84, 6, 4)
+    + f'<ellipse cx="150" cy="166" rx="13" ry="16" fill="#fff6e0" {S}/>'
+    + f'<path d="M136 146 L132 138 M150 142 L150 132 M164 146 L168 138" stroke="#ffc21a" stroke-width="3" stroke-linecap="round"/>'
+)
+
+# Chinook salmon: the king salmon, big and silvery-blue with black spots, wearing a crown.
+ART["chinook-salmon"] = svg(
+    f'<path d="M6 172 Q26 158 46 172 Q66 158 86 172 Q106 158 126 172 Q146 158 166 172 Q182 160 196 172 L196 196 L6 196 Z" fill="#4fc3f7" {S3}/>'
+    + f'<path d="M156 100 L196 74 L188 112 L196 146 Z" fill="#3f6f8f" {S}/>'
+    + f'<path d="M18 112 Q36 64 108 62 Q160 66 166 110 Q156 150 100 154 Q36 154 18 112 Z" fill="#5d8fb0" {S}/>'
+    + f'<path d="M22 118 Q60 146 110 148 Q150 146 162 120 Q120 132 70 128 Q38 124 22 118 Z" fill="#e6edf2"/>'
+    + f'<path d="M30 104 Q80 92 160 104" fill="none" stroke="#c9d8e2" stroke-width="5" stroke-linecap="round"/>'
+    + ''.join(f'<circle cx="{x}" cy="{y}" r="3" fill="#1d2a36"/>' for x, y in [(70, 80), (86, 74), (102, 78), (118, 74), (134, 82), (94, 90), (112, 92), (128, 96), (148, 92)])
+    + f'<path d="M88 64 Q104 38 124 64 Z" fill="#3f6f8f" {S3}/>'
+    + f'<path d="M56 76 Q66 98 58 124" fill="none" {S3}/>'
+    + eye(42, 96, 9, (-1, 0))
+    + f'<path d="M20 116 Q30 122 40 114" fill="none" {S3}/>'
+    + f'<path d="M92 128 L102 150 L114 130 Z" fill="#3f6f8f" {S3}/>'
+    # The crown of the king salmon.
+    + f'<path d="M28 70 L32 44 L42 58 L50 38 L58 58 L68 44 L66 72 Z" fill="#ffd23f" {S3}/>'
+    + ''.join(f'<circle cx="{x}" cy="{y}" r="3" fill="#e23b3b"/>' for x, y in [(40, 64), (50, 62), (60, 64)])
+)
+
+# Crab: bright red, claws up, eyes on stalks, scuttling sideways on the sand.
+ART["crab"] = svg(
+    f'<ellipse cx="100" cy="180" rx="90" ry="14" fill="#f2d49b"/>'
+    + ''.join(tube(d, "#e8462c", 6) for d in [
+        "M62 150 Q36 154 28 176", "M58 138 Q30 136 18 156", "M66 160 Q50 170 48 186",
+        "M138 150 Q164 154 172 176", "M142 138 Q170 136 182 156", "M134 160 Q150 170 152 186"])
+    + tube("M60 118 Q34 102 36 70", "#e8462c", 9) + tube("M140 118 Q166 102 164 70", "#e8462c", 9)
+    + f'<path d="M36 70 Q14 60 22 36 Q34 44 38 56 Q44 40 56 42 Q56 64 36 70 Z" fill="#e8462c" {S}/>'
+    + f'<path d="M164 70 Q186 60 178 36 Q166 44 162 56 Q156 40 144 42 Q144 64 164 70 Z" fill="#e8462c" {S}/>'
+    + tube("M86 112 L82 82", "#e8462c", 5) + tube("M114 112 L118 82", "#e8462c", 5)
+    + eye(82, 76, 11) + eye(118, 76, 11)
+    + f'<ellipse cx="100" cy="138" rx="52" ry="36" fill="#e8462c" {S}/>'
+    + f'<path d="M66 128 Q100 112 134 128" fill="none" stroke="#ff8a6c" stroke-width="5" stroke-linecap="round"/>'
+    + f'<path d="M84 148 Q100 162 116 148" fill="none" {S}/>'
+    + blush(72, 146) + blush(128, 146)
+)
+
+# Flounder: a flat fish lying on the sand, both eyes on one side, looking a little puzzled.
+ART["flounder"] = svg(
+    f'<ellipse cx="100" cy="166" rx="94" ry="26" fill="#f2d49b"/>'
+    + ''.join(f'<circle cx="{x}" cy="{y}" r="2.5" fill="#d9b672"/>' for x, y in [(20, 166), (40, 180), (170, 176), (184, 160), (150, 186), (60, 186)])
+    + f'<path d="M160 116 L194 92 L188 120 L196 146 Z" fill="#a8835a" {S}/>'
+    + f'<path d="M20 120 Q60 50 140 76 Q170 96 162 128 Q140 168 80 164 Q30 158 20 120 Z" fill="#c49a68" {S}/>'
+    # A frilly fin all the way round.
+    + f'<path d="M30 104 Q60 58 132 70 Q120 60 96 56 Q50 56 30 104 Z" fill="#a8835a" {S3}/>'
+    + f'<path d="M30 136 Q70 178 140 156 Q120 172 84 172 Q44 168 30 136 Z" fill="#a8835a" {S3}/>'
+    + ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#8a6640" opacity="0.7"/>' for x, y, r in [(96, 120, 6), (120, 100, 5), (124, 136, 7), (146, 118, 5), (104, 146, 4)])
+    # Both eyes on the same side, one higher than the other.
+    + eye(52, 98, 10, (1, 0)) + eye(72, 86, 10, (1, 0))
+    + f'<path d="M44 82 Q52 76 58 82" fill="none" {S3}/>'
+    + f'<path d="M30 126 Q38 122 44 128" fill="none" {S3}/>'
+    + f'<path d="M86 52 L90 40 M96 50 L104 40" stroke="{INK}" stroke-width="3" stroke-linecap="round"/>'
+    + f'<text x="80" y="36" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="22" fill="#2f9bff" stroke="{INK}" stroke-width="1">?</text>'
+)

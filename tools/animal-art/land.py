@@ -271,3 +271,59 @@ ART["animal"] = svg(
     + f'<g transform="translate(44 80) scale(0.56)">{_inner("pork")}</g>'
     + f'<g transform="translate(88 72) scale(0.6)">{_inner("cat")}</g>'
 )
+
+
+# Deer: a young buck, small antlers, big ears, white chest, bashful smile.
+ART["deer"] = svg(
+    shadow()
+    + f'<ellipse cx="100" cy="158" rx="40" ry="26" fill="#b5713a" {S}/>'
+    + f'<ellipse cx="100" cy="164" rx="18" ry="14" fill="#fff3e0"/>'
+    + tube("M74 54 Q64 34 70 18 M70 34 Q58 30 54 22", "#8a5228", 5)
+    + tube("M126 54 Q136 34 130 18 M130 34 Q142 30 146 22", "#8a5228", 5)
+    + f'<ellipse cx="50" cy="74" rx="24" ry="12" fill="#b5713a" {S} transform="rotate(-25 50 74)"/><ellipse cx="50" cy="74" rx="14" ry="6" fill="#ffc6cf" transform="rotate(-25 50 74)"/>'
+    + f'<ellipse cx="150" cy="74" rx="24" ry="12" fill="#b5713a" {S} transform="rotate(25 150 74)"/><ellipse cx="150" cy="74" rx="14" ry="6" fill="#ffc6cf" transform="rotate(25 150 74)"/>'
+    + f'<path d="M100 48 Q138 50 136 92 Q132 132 100 144 Q68 132 64 92 Q62 50 100 48 Z" fill="#b5713a" {S}/>'
+    + f'<path d="M84 112 Q100 104 116 112 Q114 136 100 142 Q86 136 84 112 Z" fill="#fff3e0"/>'
+    + eye(84, 88, 10) + eye(116, 88, 10)
+    + f'<path d="M76 76 L72 70 M80 74 L78 68 M124 76 L128 70 M120 74 L122 68" {S3}/>'
+    + f'<ellipse cx="100" cy="122" rx="9" ry="7" fill="{INK}"/>'
+    + f'<path d="M94 132 Q100 136 106 132" fill="none" {S3}/>'
+    + blush(76, 108) + blush(124, 108)
+    + ''.join(f'<circle cx="{x}" cy="{y}" r="4" fill="#fff3e0"/>' for x, y in [(74, 148), (82, 140), (126, 148), (118, 140)])
+)
+
+# Sheep: a fluffy cloud of wool, dark face, happily munching a daisy.
+ART["sheep"] = svg(
+    shadow()
+    + f'<path d="M84 168 L84 184 M118 168 L118 184" stroke="{INK}" stroke-width="10" stroke-linecap="round"/>'
+    + ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#ffffff" {S}/>' for x, y, r in [
+        (52, 132, 24), (70, 108, 26), (100, 98, 28), (130, 108, 26), (148, 132, 24), (128, 154, 24), (100, 160, 26), (72, 154, 24)])
+    + f'<ellipse cx="100" cy="132" rx="50" ry="32" fill="#ffffff"/>'
+    + f'<ellipse cx="62" cy="90" rx="18" ry="9" fill="#3a3340" {S} transform="rotate(-30 62 90)"/><ellipse cx="138" cy="90" rx="18" ry="9" fill="#3a3340" {S} transform="rotate(30 138 90)"/>'
+    + f'<ellipse cx="100" cy="100" rx="32" ry="36" fill="#3a3340" {S}/>'
+    + ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#ffffff" {S3}/>' for x, y, r in [(84, 66, 12), (100, 60, 13), (116, 66, 12)])
+    + eye(88, 94, 9) + eye(112, 94, 9)
+    + f'<path d="M90 118 Q100 126 110 118" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>'
+    + blush(80, 110, 6, 4) + blush(120, 110, 6, 4)
+    + f'<path d="M106 122 L134 134" stroke="#3fae49" stroke-width="4" stroke-linecap="round"/>'
+    + ''.join(f'<ellipse cx="{136 + 8 * __import__("math").cos(a)}" cy="{136 + 8 * __import__("math").sin(a)}" rx="6" ry="3.5" fill="#fff" stroke="{INK}" stroke-width="1.5" transform="rotate({a * 57.3} {136 + 8 * __import__("math").cos(a)} {136 + 8 * __import__("math").sin(a)})"/>' for a in [0, 1.05, 2.1, 3.14, 4.19, 5.24])
+    + f'<circle cx="136" cy="136" r="4.5" fill="#ffd23f" stroke="{INK}" stroke-width="1.5"/>'
+)
+
+# Rat: bigger than the mouse, brown, long snout, small ears, long bare tail, a sly grin.
+ART["rat"] = svg(
+    shadow(96, 186, 66, 8)
+    + tube("M142 170 Q186 176 190 140 Q192 116 176 108", "#e8a0ae", 5)
+    + f'<ellipse cx="108" cy="148" rx="48" ry="34" fill="#8a7564" {S}/>'
+    + f'<ellipse cx="96" cy="158" rx="26" ry="18" fill="#d9c9b8"/>'
+    + f'<circle cx="64" cy="62" r="16" fill="#8a7564" {S}/><circle cx="64" cy="62" r="9" fill="#ffb3c1"/>'
+    + f'<circle cx="108" cy="60" r="16" fill="#8a7564" {S}/><circle cx="108" cy="60" r="9" fill="#ffb3c1"/>'
+    + f'<path d="M50 96 Q52 64 90 64 Q124 66 124 98 Q122 124 92 126 Q58 128 30 116 Q20 110 26 104 Q38 104 50 96 Z" fill="#8a7564" {S}/>'
+    + f'<circle cx="24" cy="108" r="7" fill="#ff7a8a" {S3}/>'
+    + eye(66, 90, 9, (-1, 0)) + eye(94, 88, 9, (-1, 0))
+    + f'<path d="M58 78 L74 82 M102 76 L86 80" {S3}/>'
+    + f'<path d="M34 116 Q48 124 62 116" fill="none" {S3}/><rect x="40" y="117" width="7" height="8" rx="1.5" fill="#fff" {S3}/>'
+    + f'<path d="M32 104 L10 96 M32 110 L10 112" {S3} fill="none"/>'
+    + blush(78, 108, 7, 4)
+    + f'<ellipse cx="80" cy="182" rx="12" ry="6" fill="#e8a0ae" {S3}/><ellipse cx="128" cy="182" rx="12" ry="6" fill="#e8a0ae" {S3}/>'
+)
