@@ -12,7 +12,15 @@ export const SHEET_URL: string =
  * Games that send their rounds from the shared results store. Version 2 of the sheet's
  * script (deployed Dec 2026) files each on its own tab. FishyBird sends its own list.
  */
-const SENDING: ReadonlySet<string> = new Set<string>(["buildphrase", "phraserain"]);
+const SENDING: ReadonlySet<string> = new Set<string>([
+  "buildphrase",
+  "phraserain",
+  // The Animals picture games; version 3 of the sheet's script (Dec 10, 2026).
+  "picturematch",
+  "memoryflip",
+  "picturerain",
+  "animalparade",
+]);
 
 /**
  * Posts rounds to the sheet. True only when the sheet confirms it has them. Never throws:
