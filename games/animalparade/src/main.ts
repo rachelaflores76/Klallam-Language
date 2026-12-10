@@ -16,7 +16,7 @@ import {
   whenPlayerChosen,
   type Player,
 } from "@klallam/game-kit";
-import type { LexiconEntry } from "@klallam/lexicon";
+import { chapterOf, type LexiconEntry } from "@klallam/lexicon";
 import styles from "./style.css?inline";
 
 // Animal Parade (Animals, Dec 2026), FishyBird's idea made for pictures: a Klallam word
@@ -33,6 +33,11 @@ const TOP_SPEED = 210;
 /** Size of an animal on the meadow, in pixels. */
 const ANIMAL_SIZE = 96;
 const BEST_KEY = "best.v1";
+/**
+ * At sea the top row is sky and the two below are water, so these fly in the top row and
+ * everything else swims. Lexicon ids, never shown.
+ */
+const FLYERS = new Set(["bird", "crow", "raven", "eagle", "hummingbird", "robin", "butterfly", "chicken"]);
 
 interface Walker {
   entry: LexiconEntry;
@@ -62,6 +67,9 @@ registerGame({
       body.append(element("p", "empty", "Animal Parade needs at least three animals with pictures in this chapter."));
       return;
     }
+
+    // Birds and water animals parade over the sea, not across a meadow.
+    const atSea = chapterOf(animals)?.tag === "birds-water-animals";
 
     const voice = voices(context);
     let frame = 0;
@@ -108,7 +116,9 @@ registerGame({
         element(
           "p",
           "lead",
-          "Read the Klallam word at the top. The animals parade across \u2014 tap the one it names before it gets away!"
+          atSea
+            ? "Read the Klallam word at the top. Birds and sea animals go by \u2014 tap the one it names before it gets away!"
+            : "Read the Klallam word at the top. The animals parade across \u2014 tap the one it names before it gets away!"
         ),
         go,
         voice.soundButton()
@@ -126,8 +136,13 @@ registerGame({
       const bar = element("div", "bar");
       bar.append(status, voice.soundButton());
       const prompt = element("div", "prompt");
-      const meadow = element("div", "meadow");
-      meadow.append(element("span", "sun"), element("span", "hill h1"), element("span", "hill h2"));
+      const meadow = element("div", atSea ? "meadow sea" : "meadow");
+      meadow.append(
+        element("span", "sun"),
+        ...(atSea
+          ? [element("span", "cloud c1"), element("span", "cloud c2"), element("span", "waves")]
+          : [element("span", "hill h1"), element("span", "hill h2")])
+      );
       const lanes = Array.from({ length: LANES }, (_, i) => {
         const lane = element("div", `lane l${i + 1}`);
         meadow.append(lane);
@@ -147,7 +162,7 @@ registerGame({
         for (const walker of walkers) walker.node.remove();
         const goal = animals[Math.floor(Math.random() * animals.length)] as LexiconEntry;
         const others = shuffle(animals.filter((entry) => entry !== goal)).slice(0, LANES - 1);
-        const wave = shuffle([goal, ...others]);
+        const wave = atSea ? seaWave(goal) : shuffle([goal, ...others]);
         // Built as text, never markup, so no Klallam mark can be lost to HTML parsing.
         const word = element("span", "word", goal.klallam);
         prompt.replaceChildren(element("span", "prompt-label", "Tap the animal for:"), word);
@@ -178,6 +193,19 @@ registerGame({
           lanes[i]?.append(node);
           return walker;
         });
+      }
+
+      /** One flyer for the sky row, swimmers for the water rows; the goal is always one of them. */
+      function seaWave(goal: LexiconEntry): LexiconEntry[] {
+        const flyers = shuffle(animals.filter((entry) => FLYERS.has(entry.id) && entry !== goal));
+        const swimmers = shuffle(animals.filter((entry) => !FLYERS.has(entry.id) && entry !== goal));
+        if (FLYERS.has(goal.id)) {
+          if (swimmers.length >= LANES - 1) return [goal, ...shuffle(swimmers.slice(0, LANES - 1))];
+        } else if (flyers.length > 0 && swimmers.length >= LANES - 2) {
+          return [flyers[0] as LexiconEntry, ...shuffle([goal, ...swimmers.slice(0, LANES - 2)])];
+        }
+        // Not enough of one kind: fall back to any rows.
+        return shuffle([goal, ...shuffle(animals.filter((entry) => entry !== goal)).slice(0, LANES - 1)]);
       }
 
       function tapped(walker: Walker): void {

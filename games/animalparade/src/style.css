@@ -97,6 +97,49 @@
 .hill.h1 { left: -40px; width: 340px; height: 70px; }
 .hill.h2 { right: -60px; width: 420px; height: 54px; background: #7bd65f; }
 
+/* Birds & Water Animals: sky above, the sea below, waves where the grass would be. */
+.meadow.sea {
+  background: linear-gradient(180deg, #7cc8ff 0%, #c9ecff 50%, #4fb3e8 50%, #2a86c4 78%, #16609a 100%);
+}
+
+.cloud {
+  position: absolute;
+  height: 26px;
+  border-radius: 999px;
+  background: #ffffff;
+  opacity: 0.9;
+}
+
+.cloud::before {
+  content: "";
+  position: absolute;
+  left: 22%;
+  top: -16px;
+  width: 44%;
+  height: 34px;
+  border-radius: 50%;
+  background: inherit;
+}
+
+.cloud.c1 { top: 34px; left: 40px; width: 110px; }
+.cloud.c2 { top: 64px; left: 52%; width: 90px; }
+
+.waves {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(50% - 7px);
+  height: 14px;
+  background: radial-gradient(circle at 10px -4px, transparent 10px, #ffffff 11px, #ffffff 13px, transparent 14px) 0 0 / 20px 14px repeat-x;
+  opacity: 0.8;
+}
+
+.meadow.sea .lane::after {
+  height: 6px;
+  bottom: 10px;
+  background: rgba(255, 255, 255, 0.35);
+}
+
 /* Three rows of the parade, each on its own strip of grass. */
 .lane {
   position: absolute;
