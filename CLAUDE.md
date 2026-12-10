@@ -15,9 +15,11 @@ These are not v1 limitations. They apply for the life of the project.
 
 ### The one exception: game round results (decided by the maintainer, Nov and Dec 2026)
 The maintainer changed the rules so she can track each player's improvement.
-- Three games, and only these three, may send a finished round's result to the maintainer's
+- These games, and only these, may send a finished round's result to the maintainer's
   own Google Sheet, through a Google Apps Script web app she deploys from her account:
-  FishyBird (Nov 2026), Build the Phrase and Phrase Rain (Dec 2026). Each has its own tab.
+  FishyBird (Nov 2026), Build the Phrase and Phrase Rain (Dec 2026), and the Animals
+  picture games Picture Match, Memory Flip (only when played with pictures, in Animals),
+  Picture Rain and Animal Parade (Dec 10, 2026). Each has its own tab.
 - What is sent, and nothing else: a round id, the game, the player name typed on the
   device, the date and time, and
   - FishyBird: the level (starting with the site section, for example "Grammar: Level 1"),
@@ -26,6 +28,11 @@ The maintainer changed the rules so she can track each player's improvement.
     English of phrases that took more than one try.
   - Phrase Rain: the chapter, the score, the number of wrong taps, and the English of
     phrases tapped wrong or missed.
+  - Picture Match: the chapter, first-try count out of the round's pictures, and the
+    English of animals that took more than one try.
+  - Memory Flip (pictures): the chapter, the number of pairs, moves, and seconds taken.
+  - Picture Rain and Animal Parade: the chapter, the score, the number of wrong taps, and
+    the English of animals tapped wrong or missed.
 - Every round is saved on the device first. Sending is best effort: with no internet, or
   no sheet address set, the game plays exactly as before and sends later.
 - Still not allowed, for every game: logins, passwords, accounts, leaderboards, showing one
