@@ -13,20 +13,20 @@
       "live": true
     },
     {
+      "id": "nests",
+      "label": "Language Nests",
+      "order": 3,
+      "live": true
+    },
+    {
       "id": "grammar",
       "label": "Klallam Grammar",
-      "order": 3,
+      "order": 4,
       "live": true
     },
     {
       "id": "sounds",
       "label": "Alphabet & Sounds",
-      "order": 4,
-      "live": true
-    },
-    {
-      "id": "nests",
-      "label": "Language Nests",
       "order": 5,
       "live": true
     }

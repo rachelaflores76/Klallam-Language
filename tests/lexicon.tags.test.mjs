@@ -54,12 +54,13 @@ test("every chapter a learner can choose belongs to a known section", async () =
   }
 });
 
-// The home page's five areas, in the maintainer's order (Dec 10, 2026), all on the page.
+// The home page's five areas, in the maintainer's order (Dec 10, 2026: Language Nests
+// moved up under Frequent Words), all on the page.
 test("the five areas are live and in the maintainer's order", async () => {
   const { readFile } = await import("node:fs/promises");
   const file = JSON.parse(await readFile(new URL("../lexicon/tags.json", import.meta.url), "utf8"));
   const order = [...file.sections].sort((a, b) => a.order - b.order).map((section) => section.id);
-  assert.deepEqual(order, ["phrases", "frequent-words", "grammar", "sounds", "nests"]);
+  assert.deepEqual(order, ["phrases", "frequent-words", "nests", "grammar", "sounds"]);
   for (const id of order) {
     assert.equal(file.sections.find((section) => section.id === id).live, true);
   }
