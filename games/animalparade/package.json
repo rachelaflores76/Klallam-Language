@@ -1,0 +1,19 @@
+{
+  "name": "@klallam/animalparade",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Animal Parade: a Klallam word at the top, animals move across, tap the right one.",
+  "main": "./src/main.ts",
+  "types": "./src/main.ts",
+  "exports": {
+    ".": "./src/main.ts"
+  },
+  "dependencies": {
+    "@klallam/game-kit": "*",
+    "@klallam/lexicon": "*"
+  },
+  "devDependencies": {
+    "vite": "^8.2.2"
+  }
+}

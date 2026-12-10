@@ -58,7 +58,7 @@ and the player taps the one that matches. Lives, speed-up, splashes and confetti
 Phrase Rain.
 **Done when:** a game plays to game over in both Animals chapters.
 
-### 7. Animal Parade
+### 7. Animal Parade ✔
 The Klallam word at the top; animal pictures move across the screen at different heights
 and speeds; tap the right animal. Speeds up with the score; Darn on a wrong tap.
 **Done when:** a game plays to the end in both Animals chapters.

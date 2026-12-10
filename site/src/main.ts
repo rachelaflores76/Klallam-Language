@@ -179,6 +179,15 @@ const GAMES: GameTab[] = [
     sections: ["animals"],
   },
   {
+    id: "animalparade",
+    label: "Animal Parade",
+    icon: "\u{1F3AA}",
+    wordsToHand: (chapter) => chapterWordIds(chapter),
+    load: () => import("@klallam/animalparade"),
+    minWords: 3,
+    sections: ["animals"],
+  },
+  {
     id: "wordlist",
     label: "Words",
     icon: "\u{1F4D6}",
