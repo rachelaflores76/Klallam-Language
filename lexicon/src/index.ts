@@ -31,6 +31,8 @@ export interface Chapter {
   hidden?: boolean;
   /** The section the chapter belongs to; see Section. */
   section?: string;
+  /** Planned but not ready: shown as "Coming soon" and cannot be opened. */
+  comingSoon?: boolean;
 }
 
 /**

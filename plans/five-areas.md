@@ -19,7 +19,7 @@ Grammar (today's Grammar), Alphabet & Sounds, Language Nests.
 **Done when:** the page lists the five areas in that order and every existing chapter and
 game still opens and plays.
 
-### 2. "Coming soon" cards
+### 2. "Coming soon" cards ✔
 A chapter can be marked coming soon: it shows greyed with a "Coming soon" label and does
 not open. Frequent Words gets the other 26 categories (Transportation ... Pronouns) as
 coming-soon cards.

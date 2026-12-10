@@ -65,6 +65,33 @@ const DECORATION: Record<string, Decoration> = {
   spouse: { color: "teal", icon: "\u{1F491}" },
   "playing-games": { color: "orange", icon: "\u{1F3B2}" },
   "land-animals": { color: "green", icon: "\u{1F43B}" },
+  // Frequent Words categories, coming soon until their word lists are ready.
+  transportation: { color: "blue", icon: "\u{1F6F6}" },
+  location: { color: "teal", icon: "\u{1F4CD}" },
+  clothing: { color: "purple", icon: "\u{1F455}" },
+  color: { color: "orange", icon: "\u{1F3A8}" },
+  people: { color: "green", icon: "\u{1F465}" },
+  job: { color: "blue", icon: "\u{1F6E0}\uFE0F" },
+  society: { color: "teal", icon: "\u{1F3D8}\uFE0F" },
+  art: { color: "purple", icon: "\u{1F58C}\uFE0F" },
+  beverages: { color: "orange", icon: "\u{1F964}" },
+  food: { color: "green", icon: "\u{1F35E}" },
+  home: { color: "blue", icon: "\u{1F3E0}" },
+  electronics: { color: "teal", icon: "\u{1F4BB}" },
+  body: { color: "purple", icon: "\u{1F590}\uFE0F" },
+  nature: { color: "green", icon: "\u{1F332}" },
+  materials: { color: "orange", icon: "\u{1FAB5}" },
+  "math-measurements": { color: "blue", icon: "\u{1F4CF}" },
+  "misc-nouns": { color: "teal", icon: "\u{1F4E6}" },
+  directions: { color: "purple", icon: "\u{1F9ED}" },
+  seasons: { color: "orange", icon: "\u{1F342}" },
+  numbers: { color: "green", icon: "\u{1F522}" },
+  months: { color: "blue", icon: "\u{1F4C5}" },
+  "days-of-the-week": { color: "teal", icon: "\u{1F5D3}\uFE0F" },
+  time: { color: "purple", icon: "\u{23F0}" },
+  verbs: { color: "orange", icon: "\u{1F3C3}" },
+  adjectives: { color: "green", icon: "\u{2728}" },
+  "pronoun-words": { color: "blue", icon: "\u{1F449}" },
   "birds-water-animals": { color: "blue", icon: "\u{1F985}" },
 };
 
@@ -207,7 +234,30 @@ const guideTitle = document.querySelector("#pg-title");
 const phrases = document.querySelector("#phr");
 const phrasesTitle = document.querySelector("#phr-title");
 
+/** A planned chapter that is not ready yet: its name and "Coming soon", and nothing to open. */
+function comingSoonCard(chapter: Chapter): HTMLElement {
+  const card = document.createElement("div");
+  card.className = "scard soon";
+  card.dataset["chapter"] = chapter.tag;
+  const icon = DECORATION[chapter.tag]?.icon;
+  if (icon !== undefined) {
+    const glyph = document.createElement("span");
+    glyph.className = "s-emoji";
+    glyph.textContent = icon;
+    card.append(glyph);
+  }
+  const name = document.createElement("span");
+  name.className = "s-name";
+  name.textContent = chapter.label;
+  const soon = document.createElement("span");
+  soon.className = "s-count";
+  soon.textContent = "Coming soon";
+  card.append(name, soon);
+  return card;
+}
+
 function chapterCard(chapter: Chapter): HTMLElement {
+  if (chapter.comingSoon === true) return comingSoonCard(chapter);
   const decoration = DECORATION[chapter.tag];
   const count = getWords({ tags: [chapter.tag] }).length;
 
@@ -540,7 +590,7 @@ function showWhatTheAddressAsksFor(scroll: boolean): void {
   const params = new URLSearchParams(location.search);
   const chapter = visibleSections()
     .flatMap((section) => getChapters(section.id))
-    .find((item) => item.tag === params.get("chapter"));
+    .find((item) => item.tag === params.get("chapter") && item.comingSoon !== true);
   if (chapter === undefined) {
     closePanel();
     return;

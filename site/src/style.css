@@ -966,3 +966,23 @@ body {
 #game-area {
   scroll-margin-top: 76px;
 }
+
+/* A chapter planned but not ready: greyed, with "Coming soon", and nothing to open. */
+.scard.soon {
+  cursor: default;
+  background: #f4f6fa;
+  border-style: dashed;
+  box-shadow: none;
+  opacity: 0.75;
+}
+.scard.soon:hover {
+  transform: none;
+  box-shadow: none;
+}
+.scard.soon .s-emoji {
+  filter: grayscale(0.7);
+}
+.scard.soon .s-count {
+  font-weight: 800;
+  color: #8a6a10;
+}

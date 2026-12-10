@@ -159,6 +159,188 @@
       "section": "frequent-words"
     },
     {
+      "tag": "transportation",
+      "label": "Transportation",
+      "order": 32,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "location",
+      "label": "Location",
+      "order": 33,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "clothing",
+      "label": "Clothing",
+      "order": 34,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "color",
+      "label": "Color",
+      "order": 35,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "people",
+      "label": "People",
+      "order": 36,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "job",
+      "label": "Job",
+      "order": 37,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "society",
+      "label": "Society",
+      "order": 38,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "art",
+      "label": "Art",
+      "order": 39,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "beverages",
+      "label": "Beverages",
+      "order": 40,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "food",
+      "label": "Food",
+      "order": 41,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "home",
+      "label": "Home",
+      "order": 42,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "electronics",
+      "label": "Electronics",
+      "order": 43,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "body",
+      "label": "Body",
+      "order": 44,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "nature",
+      "label": "Nature",
+      "order": 45,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "materials",
+      "label": "Materials",
+      "order": 46,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "math-measurements",
+      "label": "Math / Measurements",
+      "order": 47,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "misc-nouns",
+      "label": "Misc Nouns",
+      "order": 48,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "directions",
+      "label": "Directions",
+      "order": 49,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "seasons",
+      "label": "Seasons",
+      "order": 50,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "numbers",
+      "label": "Numbers",
+      "order": 51,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "months",
+      "label": "Months",
+      "order": 52,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "days-of-the-week",
+      "label": "Days of the Week",
+      "order": 53,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "time",
+      "label": "Time",
+      "order": 54,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "verbs",
+      "label": "Verbs",
+      "order": 55,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "adjectives",
+      "label": "Adjectives",
+      "order": 56,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
+      "tag": "pronoun-words",
+      "label": "Pronouns",
+      "order": 57,
+      "section": "frequent-words",
+      "comingSoon": true
+    },
+    {
       "tag": "feedback",
       "label": "Game feedback phrases",
       "order": 99,
