@@ -167,6 +167,8 @@ registerGame({
         const word = element("span", "word", goal.klallam);
         prompt.replaceChildren(element("span", "prompt-label", "Tap the animal for:"), word);
         fitText(word);
+        // The word is spoken as it appears, when it has a recording.
+        voice.say(goal);
         const width = meadow.clientWidth;
         walkers = wave.map((entry, i) => {
           const direction = Math.random() < 0.5 ? 1 : -1;
@@ -217,8 +219,7 @@ registerGame({
           walker.node.classList.add("caught");
           for (const other of walkers) other.gone = true;
           showStatus();
-          if (context.canPlay(walker.entry)) voice.say(walker.entry);
-          else voice.praise();
+          voice.praise();
           confettiAt(meadow, walker.node, 26, 100);
           wait(newWave, 650);
           return;
