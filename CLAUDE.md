@@ -8,7 +8,9 @@ It will contain multiple games over time, all sharing a single lexicon.
 These are not v1 limitations. They apply for the life of the project.
 - No backend, no servers, no APIs, no databases.
 - No user accounts, authentication, or login.
-- No multiplayer, leaderboards, or networked features.
+- No multiplayer, leaderboards, or networked features. One exception, decided by the
+  maintainer (Dec 10, 2026): two players on one shared screen, such as a classroom smart
+  board, is allowed. Playing across devices or over the internet is still not allowed.
 - Everything runs client-side and ships as static files.
 - Persist player progress in `localStorage` only.
 - Do not introduce a dependency that requires a server to function.
