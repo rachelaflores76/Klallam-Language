@@ -1,4 +1,5 @@
 import { getWordById, type LexiconEntry } from "@klallam/lexicon";
+import { afterCurrentRecording } from "./audio";
 import type { GameContext } from "./index";
 
 // Shared by the picture games (Animals, Dec 2026): small DOM helpers, confetti, and the
@@ -102,6 +103,8 @@ export interface Voices {
   darn(): void;
   /** Plays a word's own recording, when it has one and sound is on. */
   say(entry: LexiconEntry): void;
+  /** The same, but only once whatever is playing now ("Good job", "Darn") has finished. */
+  sayNext(entry: LexiconEntry): void;
 }
 
 export function voices(context: GameContext): Voices {
@@ -135,6 +138,10 @@ export function voices(context: GameContext): Voices {
     },
     say(entry) {
       if (soundOn() && context.canPlay(entry)) context.playRecording(entry);
+    },
+    sayNext(entry) {
+      if (!soundOn() || !context.canPlay(entry)) return;
+      afterCurrentRecording(() => context.playRecording(entry));
     },
   };
 }

@@ -5,7 +5,7 @@ import { awardPoints, getPoints, storageFor, type GameStorage } from "./storage"
 
 export type { GameStorage } from "./storage";
 export { awardPoints, getPoints, storageFor } from "./storage";
-export { pictureUrl, recordingUrl, playRecording } from "./audio";
+export { afterCurrentRecording, pictureUrl, recordingUrl, playRecording } from "./audio";
 export type { Voices } from "./fun";
 export {
   button,

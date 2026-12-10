@@ -174,8 +174,9 @@ registerGame({
         const word = element("span", "word", goal.klallam);
         prompt.replaceChildren(element("span", "prompt-label", "Tap the animal for:"), word);
         fitText(word);
-        // The word is spoken as it appears, when it has a recording.
-        voice.say(goal);
+        // The word is spoken as it appears, when it has a recording, once any "Good job"
+        // or "Darn" still playing has finished.
+        voice.sayNext(goal);
         const width = meadow.clientWidth;
         walkers = wave.map((entry, i) => {
           const direction = Math.random() < 0.5 ? 1 : -1;
