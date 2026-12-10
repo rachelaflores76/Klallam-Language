@@ -1,7 +1,8 @@
 # Sending game results to your Google Sheet
 
-Every finished round of FishyBird, Build the Phrase and Phrase Rain can add one row to a
-Google Sheet that only you can open. Each game has its own tab:
+Every finished round of FishyBird, Build the Phrase, Phrase Rain and the four Animals
+picture games can add one row to a Google Sheet that only you can open. Each game has its
+own tab:
 
 - **FishyBird:** round id, date, player, level, caught, out of, percent, and the English
   meaning of the words that got away.
@@ -9,10 +10,16 @@ Google Sheet that only you can open. Each game has its own tab:
   first try, out of how many, percent, and the English of phrases that took more tries.
 - **Phrase Rain:** round id, date, player, chapter, score, wrong taps, and the English of
   phrases tapped wrong or missed.
+- **Picture Match:** round id, date, player, chapter, how many animals were right on the
+  first try, out of how many, percent, and the animals that took more tries.
+- **Memory Flip** (Animals, with pictures): round id, date, player, chapter, pairs, moves,
+  and seconds taken.
+- **Picture Rain** and **Animal Parade:** round id, date, player, chapter, score, wrong
+  taps, and the animals tapped wrong or missed.
 
 You set this up once. It takes about ten minutes.
 
-## Already set up for FishyBird? Update the script (about 3 minutes)
+## Already set up? Update the script (about 3 minutes)
 
 1. Open your results sheet, then **Extensions > Apps Script**.
 2. Delete everything in the code box, paste in the new `fishybird-sheet.gs`, and click
@@ -20,11 +27,11 @@ You set this up once. It takes about ten minutes.
 3. Click **Deploy > Manage deployments**. Click the **pencil** (Edit) on your deployment.
 4. Under **Version**, choose **New version**. Click **Deploy**. (Do not make a new
    deployment: that would change the address.)
-5. Visit the Web app address in a browser. It should now say `"version":2`.
-6. Tell Claude it is done, so Build the Phrase and Phrase Rain can start sending.
+5. Visit the Web app address in a browser. It should now say `"version":3`.
+6. Tell Claude it is done, so the new games can start sending.
 
 Your **Rounds** tab becomes the **FishyBird** tab the next time a FishyBird round arrives.
-No rows are lost. The two new tabs appear the first time each game sends a round.
+No rows are lost. Each game's tab appears the first time that game sends a round.
 
 ## Setting up for the first time
 
@@ -59,7 +66,7 @@ Google. First names or initials are safest.
 ## 4. Check it works
 
 Paste the Web app URL into a new browser tab. You should see:
-`{"ok":true,"message":"Fun With Klallam sheet is ready.","version":2}`
+`{"ok":true,"message":"Fun With Klallam sheet is ready.","version":3}`
 
 ## 5. Send the address to Claude
 

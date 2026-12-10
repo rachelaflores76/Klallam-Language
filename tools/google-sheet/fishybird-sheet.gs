@@ -1,12 +1,14 @@
 /**
- * Fun With Klallam round results -> this Google Sheet. Version 2 (Dec 2026).
+ * Fun With Klallam round results -> this Google Sheet. Version 3 (Dec 10, 2026).
  *
  * Paste this whole file into Extensions > Apps Script of the results sheet, replacing what
  * is there, then deploy it as a NEW VERSION of the existing deployment (see README.md next
  * to this file) so the web address stays the same.
  *
- * Each game has its own tab: FishyBird, Build the Phrase, Phrase Rain. The tab version 1
- * used, "Rounds", is renamed "FishyBird" the first time this runs; no rows are lost.
+ * Each game has its own tab: FishyBird, Build the Phrase, Phrase Rain, and the Animals
+ * picture games Picture Match, Memory Flip, Picture Rain and Animal Parade. A tab appears
+ * the first time its game sends a round. The tab version 1 used, "Rounds", is renamed
+ * "FishyBird" the first time this runs; no rows are lost.
  */
 
 var MAX_ROUNDS_PER_REQUEST = 200;
@@ -42,6 +44,46 @@ var TABS = {
       return [safe_(text_(r.chapter, 40)), score, wrong, list_(r.practice)];
     },
     percentColumn: 0
+  },
+  picturematch: {
+    name: 'Picture Match',
+    headers: ['Round id', 'Date', 'Player', 'Chapter', 'First try', 'Out of', 'Percent', 'Animals to practice'],
+    row: function (r) {
+      var first = num_(r.firstTry), outOf = num_(r.outOf);
+      if (first === null || outOf === null) return null;
+      return [safe_(text_(r.chapter, 40)), first, outOf, outOf > 0 ? first / outOf : 0, list_(r.practice)];
+    },
+    percentColumn: 7
+  },
+  memoryflip: {
+    name: 'Memory Flip',
+    headers: ['Round id', 'Date', 'Player', 'Chapter', 'Pairs', 'Moves', 'Seconds'],
+    row: function (r) {
+      var pairs = num_(r.pairs), moves = num_(r.moves), seconds = num_(r.seconds);
+      if (pairs === null || moves === null || seconds === null) return null;
+      return [safe_(text_(r.chapter, 40)), pairs, moves, seconds];
+    },
+    percentColumn: 0
+  },
+  picturerain: {
+    name: 'Picture Rain',
+    headers: ['Round id', 'Date', 'Player', 'Chapter', 'Score', 'Wrong taps', 'Animals to practice'],
+    row: function (r) {
+      var score = num_(r.score), wrong = num_(r.wrongTaps);
+      if (score === null || wrong === null) return null;
+      return [safe_(text_(r.chapter, 40)), score, wrong, list_(r.practice)];
+    },
+    percentColumn: 0
+  },
+  animalparade: {
+    name: 'Animal Parade',
+    headers: ['Round id', 'Date', 'Player', 'Chapter', 'Score', 'Wrong taps', 'Animals to practice'],
+    row: function (r) {
+      var score = num_(r.score), wrong = num_(r.wrongTaps);
+      if (score === null || wrong === null) return null;
+      return [safe_(text_(r.chapter, 40)), score, wrong, list_(r.practice)];
+    },
+    percentColumn: 0
   }
 };
 
@@ -69,7 +111,7 @@ function doPost(e) {
       sheet.getRange(first, 2, rows.length, 1).setNumberFormat('yyyy-mm-dd h:mm am/pm');
       if (tab.percentColumn > 0) sheet.getRange(first, tab.percentColumn, rows.length, 1).setNumberFormat('0%');
     }
-    return reply_({ ok: true, game: game, added: rows.length, version: 2 });
+    return reply_({ ok: true, game: game, added: rows.length, version: 3 });
   } catch (error) {
     return reply_({ ok: false, error: String(error) });
   } finally {
@@ -79,7 +121,7 @@ function doPost(e) {
 
 /** Visiting the web app address in a browser shows this, which proves it is deployed. */
 function doGet() {
-  return reply_({ ok: true, message: 'Fun With Klallam sheet is ready.', version: 2 });
+  return reply_({ ok: true, message: 'Fun With Klallam sheet is ready.', version: 3 });
 }
 
 function getSheet_(tab) {
