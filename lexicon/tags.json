@@ -1,21 +1,33 @@
 {
   "sections": [
     {
-      "id": "grammar",
-      "label": "Grammar",
+      "id": "phrases",
+      "label": "Useful Phrases",
       "order": 1,
       "live": true
     },
     {
-      "id": "phrases",
-      "label": "Useful Phrases",
+      "id": "frequent-words",
+      "label": "Frequent Words",
       "order": 2,
       "live": true
     },
     {
-      "id": "animals",
-      "label": "Animals",
+      "id": "grammar",
+      "label": "Klallam Grammar",
       "order": 3,
+      "live": true
+    },
+    {
+      "id": "sounds",
+      "label": "Alphabet & Sounds",
+      "order": 4,
+      "live": true
+    },
+    {
+      "id": "nests",
+      "label": "Language Nests",
+      "order": 5,
       "live": true
     }
   ],
@@ -138,13 +150,13 @@
       "tag": "land-animals",
       "label": "Land Animals",
       "order": 30,
-      "section": "animals"
+      "section": "frequent-words"
     },
     {
       "tag": "birds-water-animals",
       "label": "Birds & Water Animals",
       "order": 31,
-      "section": "animals"
+      "section": "frequent-words"
     },
     {
       "tag": "feedback",

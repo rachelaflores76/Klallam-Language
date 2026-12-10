@@ -136,7 +136,7 @@ const GAMES: GameTab[] = [
     // can be spoken, from every chapter in the section (the maintainer's choice, Nov 2026).
     // In Animals the pairs are pictures, so every animal plays, recorded or not.
     wordsToHand: (chapter) =>
-      chapter.section === "animals" ? chapterWordIds(chapter) : spokenWordIds(chapter),
+      chapter.section === "frequent-words" ? chapterWordIds(chapter) : spokenWordIds(chapter),
     load: () => import("@klallam/memoryflip"),
     minWords: MIN_SPOKEN_WORDS,
   },
@@ -166,7 +166,7 @@ const GAMES: GameTab[] = [
     load: () => import("@klallam/picturematch"),
     minWords: 4,
     // A picture game, for the chapters whose words have pictures (Animals, Dec 2026).
-    sections: ["animals"],
+    sections: ["frequent-words"],
   },
   {
     id: "picturerain",
@@ -176,7 +176,7 @@ const GAMES: GameTab[] = [
     // Picture Rain is Phrase Rain showing the picture instead of the English.
     load: () => import("@klallam/phraserain"),
     minWords: 3,
-    sections: ["animals"],
+    sections: ["frequent-words"],
   },
   {
     id: "animalparade",
@@ -185,7 +185,7 @@ const GAMES: GameTab[] = [
     wordsToHand: (chapter) => chapterWordIds(chapter),
     load: () => import("@klallam/animalparade"),
     minWords: 3,
-    sections: ["animals"],
+    sections: ["frequent-words"],
   },
   {
     id: "wordlist",
@@ -489,8 +489,11 @@ function showPhrases(): void {
 }
 
 const SECTION_ICONS: Record<string, string> = {
-  grammar: "\u{1F4D8}",
   phrases: "\u{1F4AC}",
+  "frequent-words": "\u{1F43E}",
+  grammar: "\u{1F4D8}",
+  sounds: "\u{1F524}",
+  nests: "\u{1FAB9}",
 };
 
 /**

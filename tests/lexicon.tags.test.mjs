@@ -54,11 +54,13 @@ test("every chapter a learner can choose belongs to a known section", async () =
   }
 });
 
-// The maintainer switched Useful Phrases on (Dec 2026). Grammar must always stay live.
-test("Grammar and Useful Phrases are both live", async () => {
+// The home page's five areas, in the maintainer's order (Dec 10, 2026), all on the page.
+test("the five areas are live and in the maintainer's order", async () => {
   const { readFile } = await import("node:fs/promises");
   const file = JSON.parse(await readFile(new URL("../lexicon/tags.json", import.meta.url), "utf8"));
-  for (const id of ["grammar", "phrases"]) {
+  const order = [...file.sections].sort((a, b) => a.order - b.order).map((section) => section.id);
+  assert.deepEqual(order, ["phrases", "frequent-words", "grammar", "sounds", "nests"]);
+  for (const id of order) {
     assert.equal(file.sections.find((section) => section.id === id).live, true);
   }
 });
