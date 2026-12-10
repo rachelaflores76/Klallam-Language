@@ -11,6 +11,8 @@ import {
   playerPicker,
   reducedMotion,
   registerGame,
+  saveResult,
+  sendResultsWhenOnline,
   shuffle,
   voices,
   whenPlayerChosen,
@@ -131,6 +133,10 @@ registerGame({
       let score = 0;
       let walkers: Walker[] = [];
       let last = 0;
+      let wrongTaps = 0;
+      let goalNow: LexiconEntry | null = null;
+      // The English of animals tapped wrong or missed, once each, for the sheet.
+      const practice = new Set<string>();
 
       const status = element("div", "status");
       const bar = element("div", "bar");
@@ -163,6 +169,7 @@ registerGame({
         const goal = animals[Math.floor(Math.random() * animals.length)] as LexiconEntry;
         const others = shuffle(animals.filter((entry) => entry !== goal)).slice(0, LANES - 1);
         const wave = atSea ? seaWave(goal) : shuffle([goal, ...others]);
+        goalNow = goal;
         // Built as text, never markup, so no Klallam mark can be lost to HTML parsing.
         const word = element("span", "word", goal.klallam);
         prompt.replaceChildren(element("span", "prompt-label", "Tap the animal for:"), word);
@@ -227,17 +234,32 @@ registerGame({
         walker.gone = true;
         walker.node.disabled = true;
         walker.node.classList.add("wrong");
+        wrongTaps += 1;
+        if (goalNow !== null) practice.add(goalNow.english);
         voice.darn();
       }
 
       function gotAway(): void {
         for (const walker of walkers) walker.gone = true;
+        if (goalNow !== null) practice.add(goalNow.english);
         voice.darn();
         lives -= 1;
         showStatus();
         prompt.classList.add("shake");
         wait(() => prompt.classList.remove("shake"), 450);
-        if (lives <= 0) wait(() => gameOver(score), 700);
+        if (lives <= 0) {
+          // Saved on the device first, then sent to the sheet when it can be.
+          if (player !== null) {
+            saveResult("animalparade", player.name, {
+              chapter: chapterOf(animals)?.label ?? "",
+              score,
+              wrongTaps,
+              practice: [...practice],
+            });
+            sendResultsWhenOnline("animalparade");
+          }
+          wait(() => gameOver(score), 700);
+        }
         else wait(newWave, 700);
       }
 

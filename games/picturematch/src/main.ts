@@ -6,12 +6,19 @@ import {
   funStyles,
   oneWordPerMeaning,
   picture,
+  pickerStyles,
   pictureUrl,
+  playerBadge,
+  playerPicker,
   registerGame,
+  saveResult,
+  sendResultsWhenOnline,
   shuffle,
   voices,
+  whenPlayerChosen,
+  type Player,
 } from "@klallam/game-kit";
-import type { LexiconEntry } from "@klallam/lexicon";
+import { chapterOf, type LexiconEntry } from "@klallam/lexicon";
 import styles from "./style.css?inline";
 
 // Picture Match (Animals, Dec 2026): a picture, four Klallam words, tap the right one.
@@ -32,7 +39,7 @@ registerGame({
     const sheet = document.createElement("style");
     sheet.textContent = styles;
     const body = element("div", "picturematch");
-    context.root.append(sheet, funStyles(), body);
+    context.root.append(sheet, funStyles(), pickerStyles(), body);
 
     const words = oneWordPerMeaning(context.words().filter((entry) => pictureUrl(entry) !== null));
     if (words.length < CHOICES) {
@@ -50,14 +57,46 @@ registerGame({
       timers.add(id);
     };
 
+    let player: Player | null = null;
+
+    function badge(): HTMLElement {
+      const row = element("div", "who");
+      if (player !== null) {
+        row.append(
+          playerBadge(player, () => {
+            for (const id of timers) window.clearTimeout(id);
+            body.replaceChildren(
+              playerPicker((chosen) => {
+                player = chosen;
+                playRound();
+              })
+            );
+          })
+        );
+      }
+      return row;
+    }
+
     function playRound(): void {
       const round = shuffle(words).slice(0, ROUND_LENGTH);
       let index = 0;
       let firstTries = 0;
+      // The English of animals that took more than one try, for the sheet.
+      const practice: string[] = [];
 
       function next(): void {
         const word = round[index];
         if (word === undefined) {
+          // Saved on the device first, then sent to the sheet when it can be.
+          if (player !== null) {
+            saveResult("picturematch", player.name, {
+              chapter: chapterOf(words)?.label ?? "",
+              firstTry: firstTries,
+              outOf: round.length,
+              practice,
+            });
+            sendResultsWhenOnline("picturematch");
+          }
           finished(firstTries, round.length);
           return;
         }
@@ -65,6 +104,8 @@ registerGame({
           if (firstTry) {
             firstTries += 1;
             context.awardPoints(POINTS_PER_PICTURE);
+          } else {
+            practice.push(word.english);
           }
           index += 1;
           wait(next, PAUSE_BEFORE_NEXT);
@@ -118,7 +159,7 @@ registerGame({
         return choice;
       });
       choices.append(...buttons);
-      body.replaceChildren(top, frame, element("p", "ask", "Which Klallam word is this?"), choices, feedback);
+      body.replaceChildren(badge(), top, frame, element("p", "ask", "Which Klallam word is this?"), choices, feedback);
       for (const choice of buttons) fitText(choice);
     }
 
@@ -134,13 +175,19 @@ registerGame({
         element("p", "", `${firstTries} of ${total} right on the first try \u2014 +${firstTries * POINTS_PER_PICTURE} points`),
         again
       );
-      body.replaceChildren(done);
+      body.replaceChildren(badge(), done);
       if (great) {
         for (let i = 0; i < 3; i += 1) wait(() => confettiAt(body, done, 30, 140), i * 250);
       }
     }
 
-    playRound();
+    whenPlayerChosen(
+      (picker) => body.replaceChildren(picker),
+      (chosen) => {
+        player = chosen;
+        playRound();
+      }
+    );
     return () => {
       for (const id of timers) window.clearTimeout(id);
     };

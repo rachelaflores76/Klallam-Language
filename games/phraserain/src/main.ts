@@ -446,5 +446,5 @@ function registerRain(options: RainOptions): void {
 }
 
 registerRain({ id: "phraserain", name: "Phrase Rain", icon: "\u{1F327}\uFE0F", pictures: false, track: true });
-registerRain({ id: "picturerain", name: "Picture Rain", icon: "\u{1F43E}", pictures: true, track: false });
+registerRain({ id: "picturerain", name: "Picture Rain", icon: "\u{1F43E}", pictures: true, track: true });
 

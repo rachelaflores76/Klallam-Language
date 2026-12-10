@@ -1,5 +1,15 @@
-import { pictureUrl, registerGame } from "@klallam/game-kit";
-import type { LexiconEntry } from "@klallam/lexicon";
+import {
+  pickerStyles,
+  pictureUrl,
+  playerBadge,
+  playerPicker,
+  registerGame,
+  saveResult,
+  sendResultsWhenOnline,
+  whenPlayerChosen,
+  type Player,
+} from "@klallam/game-kit";
+import { chapterOf, type LexiconEntry } from "@klallam/lexicon";
 import styles from "./style.css?inline";
 
 interface Size {
@@ -154,6 +164,27 @@ registerGame({
       timers.add(id);
     };
 
+    // Picture mode (Animals) asks who is playing, so its rounds can go to the sheet.
+    let player: Player | null = null;
+    function badge(): HTMLElement {
+      const row = element("div", "who");
+      if (pictures && player !== null) {
+        row.append(
+          playerBadge(player, () => {
+            for (const id of timers) window.clearTimeout(id);
+            timers.clear();
+            body.replaceChildren(
+              playerPicker((chosen) => {
+                player = chosen;
+                chooseSize();
+              })
+            );
+          })
+        );
+      }
+      return row;
+    }
+
     function chooseSize(): void {
       const sizes = element("div", "sizes");
       for (const size of SIZES) {
@@ -163,6 +194,7 @@ registerGame({
         sizes.append(pick);
       }
       body.replaceChildren(
+        badge(),
         element("h2", "title", "Memory Flip"),
         element(
           "p",
@@ -279,6 +311,16 @@ registerGame({
           }, FLIP_TIME);
           if (matched === pairCount) {
             context.finish({ score: pairCount, outOf: pairCount });
+            // Saved on the device first, then sent to the sheet when it can be.
+            if (pictures && player !== null) {
+              saveResult("memoryflip", player.name, {
+                chapter: chapterOf(usable)?.label ?? "",
+                pairs: pairCount,
+                moves,
+                seconds: Math.round((Date.now() - (startedAt ?? Date.now())) / 1000),
+              });
+              sendResultsWhenOnline("memoryflip");
+            }
             finished(size, pairCount, moves, Date.now() - (startedAt ?? Date.now()));
           }
           return;
@@ -304,7 +346,7 @@ registerGame({
       const buttons = element("div", "status");
       buttons.append(soundButton(), sizesButton);
       top.append(status, buttons);
-      body.replaceChildren(top, board);
+      body.replaceChildren(badge(), top, board);
     }
 
     /** Fewest moves so far for each size on this device. */
@@ -359,14 +401,24 @@ registerGame({
         sizes
       );
       wait(() => {
-        body.replaceChildren(done);
+        body.replaceChildren(badge(), done);
         const box = done.getBoundingClientRect();
         confetti(done, box.width / 2, 40, newBest ? 110 : 60, newBest ? 300 : 220);
       }, 700);
     }
 
-    chooseSize();
-    context.root.append(sheet, body);
+    context.root.append(sheet, pickerStyles(), body);
+    if (pictures) {
+      whenPlayerChosen(
+        (picker) => body.replaceChildren(picker),
+        (chosen) => {
+          player = chosen;
+          chooseSize();
+        }
+      );
+    } else {
+      chooseSize();
+    }
 
     return () => {
       for (const id of timers) window.clearTimeout(id);
