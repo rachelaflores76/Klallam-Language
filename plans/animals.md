@@ -63,7 +63,7 @@ The Klallam word at the top; animal pictures move across the screen at different
 and speeds; tap the right animal. Speeds up with the score; Darn on a wrong tap.
 **Done when:** a game plays to the end in both Animals chapters.
 
-### 8. Animals section games, checks and preview
+### 8. Animals section games, checks and preview ✔
 The Animals chapters offer the four picture games plus Flashcards, Quiz, Matching and Word
 List. Checks run, the site publishes with Animals still hidden, and the maintainer previews.
 **Done when:** the preview link shows both chapters with their games, and the main page
