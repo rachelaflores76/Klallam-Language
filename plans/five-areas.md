@@ -25,7 +25,7 @@ not open. Frequent Words gets the other 26 categories (Transportation ... Pronou
 coming-soon cards.
 **Done when:** Frequent Words shows its two live animal chapters and 26 coming-soon cards.
 
-### 3. Alphabet & Sounds
+### 3. Alphabet & Sounds ✔
 The Pronunciation Quick Guide and the Game Phrases guide move into this area, with
 "Names of letters" and "Listening quiz: choose the sound you hear" as coming-soon cards.
 **Done when:** the guides show in the area exactly as before, and the two cards say Coming soon.

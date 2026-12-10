@@ -341,6 +341,20 @@
       "comingSoon": true
     },
     {
+      "tag": "letter-names",
+      "label": "Names of Letters",
+      "order": 60,
+      "section": "sounds",
+      "comingSoon": true
+    },
+    {
+      "tag": "listening-quiz",
+      "label": "Listening Quiz: Choose the Sound You Hear",
+      "order": 61,
+      "section": "sounds",
+      "comingSoon": true
+    },
+    {
       "tag": "feedback",
       "label": "Game feedback phrases",
       "order": 99,

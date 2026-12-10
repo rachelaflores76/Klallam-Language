@@ -92,6 +92,8 @@ const DECORATION: Record<string, Decoration> = {
   verbs: { color: "orange", icon: "\u{1F3C3}" },
   adjectives: { color: "green", icon: "\u{2728}" },
   "pronoun-words": { color: "blue", icon: "\u{1F449}" },
+  "letter-names": { color: "purple", icon: "\u{1F521}" },
+  "listening-quiz": { color: "teal", icon: "\u{1F442}" },
   "birds-water-animals": { color: "blue", icon: "\u{1F985}" },
 };
 
@@ -577,11 +579,17 @@ function sectionBlock(section: Section): HTMLElement {
 
   const lead = document.createElement("p");
   lead.className = "section-lead";
-  lead.textContent = "Choose a chapter to study";
+  lead.textContent = chapters.some((chapter) => chapter.comingSoon !== true)
+    ? "Choose a chapter to study"
+    : "Coming soon";
   const grid = document.createElement("div");
   grid.className = "subject-grid";
   grid.replaceChildren(...chapters.map(chapterCard));
   block.append(lead, grid);
+  // Alphabet & Sounds holds the Pronunciation Quick Guide and the Game Phrases guide.
+  if (section.id === "sounds") {
+    block.append(...[guideTitle, guide, phrasesTitle, phrases].filter((node): node is Element => node !== null));
+  }
   return block;
 }
 
