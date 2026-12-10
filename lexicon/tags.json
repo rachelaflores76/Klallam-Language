@@ -355,6 +355,20 @@
       "comingSoon": true
     },
     {
+      "tag": "nest-domains",
+      "label": "Areas / Domains",
+      "order": 70,
+      "section": "nests",
+      "comingSoon": true
+    },
+    {
+      "tag": "nest-resources",
+      "label": "Practice Resources",
+      "order": 71,
+      "section": "nests",
+      "comingSoon": true
+    },
+    {
       "tag": "feedback",
       "label": "Game feedback phrases",
       "order": 99,

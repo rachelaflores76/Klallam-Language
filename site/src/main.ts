@@ -94,6 +94,8 @@ const DECORATION: Record<string, Decoration> = {
   "pronoun-words": { color: "blue", icon: "\u{1F449}" },
   "letter-names": { color: "purple", icon: "\u{1F521}" },
   "listening-quiz": { color: "teal", icon: "\u{1F442}" },
+  "nest-domains": { color: "green", icon: "\u{1F3E1}" },
+  "nest-resources": { color: "orange", icon: "\u{1F4DA}" },
   "birds-water-animals": { color: "blue", icon: "\u{1F985}" },
 };
 

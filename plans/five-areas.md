@@ -30,7 +30,7 @@ The Pronunciation Quick Guide and the Game Phrases guide move into this area, wi
 "Names of letters" and "Listening quiz: choose the sound you hear" as coming-soon cards.
 **Done when:** the guides show in the area exactly as before, and the two cards say Coming soon.
 
-### 4. Language Nests
+### 4. Language Nests ✔
 The area shows "Areas / Domains" and "Practice resources" as coming-soon cards.
 **Done when:** the area shows on the page with both cards.
 
