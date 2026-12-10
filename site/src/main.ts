@@ -169,6 +169,16 @@ const GAMES: GameTab[] = [
     sections: ["animals"],
   },
   {
+    id: "picturerain",
+    label: "Picture Rain",
+    icon: "\u{1F43E}",
+    wordsToHand: (chapter) => chapterWordIds(chapter),
+    // Picture Rain is Phrase Rain showing the picture instead of the English.
+    load: () => import("@klallam/phraserain"),
+    minWords: 3,
+    sections: ["animals"],
+  },
+  {
     id: "wordlist",
     label: "Words",
     icon: "\u{1F4D6}",

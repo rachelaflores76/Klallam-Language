@@ -52,7 +52,7 @@ In the Animals section, each pair is a picture card and its Klallam word card, s
 longer needs recordings there. Grammar and Useful Phrases are unchanged.
 **Done when:** a board plays to the end in both Animals chapters.
 
-### 6. Picture Rain
+### 6. Picture Rain ✔
 Phrase Rain with the animal picture at the top in place of the English; Klallam words fall
 and the player taps the one that matches. Lives, speed-up, splashes and confetti as in
 Phrase Rain.
