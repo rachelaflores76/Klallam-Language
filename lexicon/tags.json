@@ -16,7 +16,7 @@
       "id": "animals",
       "label": "Animals",
       "order": 3,
-      "live": false
+      "live": true
     }
   ],
   "chapters": [
