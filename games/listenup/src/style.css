@@ -1,0 +1,102 @@
+/* Listen Up! Self-contained: nothing here depends on the page it is placed on. */
+
+.listenup {
+  position: relative;
+  overflow: hidden;
+  padding: 6px 2px 12px;
+  color: #1f2a44;
+  text-align: center;
+}
+
+.big-ear { font-size: 3.2rem; }
+.title { margin: 4px 0; font-size: 1.7rem; color: #4b2c9e; }
+.lead { max-width: 520px; margin: 0 auto 16px; font-weight: 700; color: #4a5570; }
+.empty { padding: 20px; font-weight: 700; color: #4a5570; }
+
+.go {
+  font: inherit;
+  font-size: 1.1rem;
+  font-weight: 900;
+  padding: 13px 30px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #a368ff, #2f9bff);
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 5px 0 #5a35b8;
+  margin: 8px 0 12px;
+}
+
+.go + .sound { display: block; margin: 0 auto; }
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.count { font-size: 0.85rem; font-weight: 800; color: #4a5570; }
+
+.speaker {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  background: radial-gradient(circle at 35% 30%, #c9a6ff, #7b4ff0 70%);
+  box-shadow: 0 8px 0 #4b2c9e, 0 0 0 8px rgba(123, 79, 240, 0.18);
+  font-size: 3rem;
+  cursor: pointer;
+}
+
+.speaker:hover { transform: translateY(-2px); }
+
+.ask { font-weight: 900; font-size: 1.1rem; margin: 18px 0 12px; }
+
+.choices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+/* Klallam stacks combining marks that other fonts misplace, so it never falls back. */
+.choice {
+  font-family: "Charis", serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  padding: 16px 10px;
+  border-radius: 16px;
+  border: 3px solid #d9cff5;
+  background: #fff;
+  color: #1f2a44;
+  cursor: pointer;
+  word-break: keep-all;
+  overflow-wrap: normal;
+  box-shadow: 0 4px 0 #d9cff5;
+}
+
+.choice:hover:not(:disabled) { border-color: #7b4ff0; transform: translateY(-2px); }
+
+.choice.right {
+  background: #18c29c;
+  border-color: #0e9a7b;
+  color: #fff;
+  box-shadow: 0 4px 0 #0e9a7b;
+}
+
+.choice.wrong {
+  background: #ffe1e8;
+  border-color: #ff5c8a;
+  color: #a3304f;
+  opacity: 0.75;
+}
+
+.meaning { min-height: 1.6em; margin-top: 14px; font-weight: 900; font-size: 1.05rem; }
+.meaning.good { color: #0e9a7b; }
+.meaning.bad { color: #d23a62; }
+
+.done { padding: 30px 10px; }
+.done .emoji { font-size: 3.4rem; }
+.done h2 { margin: 8px 0; font-size: 1.8rem; }

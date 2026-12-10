@@ -1,0 +1,19 @@
+{
+  "name": "@klallam/listenup",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Listen Up!: hear a Klallam word, then pick it from four that sound alike.",
+  "main": "./src/main.ts",
+  "types": "./src/main.ts",
+  "exports": {
+    ".": "./src/main.ts"
+  },
+  "dependencies": {
+    "@klallam/game-kit": "*",
+    "@klallam/lexicon": "*"
+  },
+  "devDependencies": {
+    "vite": "^8.2.2"
+  }
+}

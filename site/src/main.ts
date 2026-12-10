@@ -219,6 +219,15 @@ const GAMES: GameTab[] = [
     sections: ["frequent-words"],
   },
   {
+    id: "listenup",
+    label: "Listen Up!",
+    icon: "\u{1F442}",
+    // Every word in the chapter: recorded ones are asked, any can be a wrong choice.
+    // The game itself says "coming soon" until a chapter has enough recordings.
+    wordsToHand: (chapter) => chapterWordIds(chapter),
+    load: () => import("@klallam/listenup"),
+  },
+  {
     id: "wordlist",
     label: "Words",
     icon: "\u{1F4D6}",

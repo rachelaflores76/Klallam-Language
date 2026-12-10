@@ -16,6 +16,7 @@
     "@klallam/flashcards": "*",
     "@klallam/game-kit": "*",
     "@klallam/lexicon": "*",
+    "@klallam/listenup": "*",
     "@klallam/matching": "*",
     "@klallam/memoryflip": "*",
     "@klallam/phraserain": "*",
