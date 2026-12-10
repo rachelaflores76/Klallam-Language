@@ -228,6 +228,15 @@ const GAMES: GameTab[] = [
     load: () => import("@klallam/listenup"),
   },
   {
+    id: "faceoff",
+    label: "Face-Off (2 players)",
+    icon: "\u{1F93C}",
+    // Two players on one smart board; any chapter with four or more meanings.
+    wordsToHand: (chapter) => chapterWordIds(chapter),
+    load: () => import("@klallam/faceoff"),
+    minWords: 4,
+  },
+  {
     id: "wordlist",
     label: "Words",
     icon: "\u{1F4D6}",

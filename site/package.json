@@ -12,6 +12,7 @@
   "dependencies": {
     "@klallam/animalparade": "*",
     "@klallam/buildphrase": "*",
+    "@klallam/faceoff": "*",
     "@klallam/fishybird": "*",
     "@klallam/flashcards": "*",
     "@klallam/game-kit": "*",

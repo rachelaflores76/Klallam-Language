@@ -1,0 +1,158 @@
+/* Klallam Face-Off. Self-contained: nothing here depends on the page it is placed on.
+   Built for a wide classroom smart board; big targets, two colours, no cultural artwork. */
+
+.faceoff {
+  position: relative;
+  overflow: hidden;
+  padding: 6px 2px 12px;
+  color: #1f2a44;
+  text-align: center;
+  background: #ffffff;
+}
+
+.faceoff:fullscreen {
+  padding: 24px;
+  overflow: auto;
+}
+
+.title { margin: 4px 0 12px; font-size: 1.9rem; color: #1f2a44; }
+.lead { max-width: 620px; margin: 14px auto; font-weight: 700; color: #4a5570; }
+.empty { padding: 20px; font-weight: 700; color: #4a5570; }
+
+/* The smart board notice: big and impossible to miss. */
+.notice {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  border-radius: 18px;
+  border: 4px dashed #ff9a3c;
+  background: #fff6e8;
+}
+.notice-icon { font-size: 2.6rem; }
+.notice-text { margin: 6px 0; font-size: 1.25rem; font-weight: 900; color: #8a4a00; }
+.notice-small { margin: 0; font-weight: 700; color: #8a6a3a; }
+
+.go {
+  font: inherit;
+  font-size: 1.2rem;
+  font-weight: 900;
+  padding: 14px 34px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #2f9bff 0%, #2f9bff 48%, #ff5c6a 52%, #ff5c6a 100%);
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 5px 0 rgba(0, 0, 0, 0.2);
+  margin: 6px 0 12px;
+}
+
+.start-buttons, .bar { display: flex; gap: 10px; justify-content: center; margin-bottom: 10px; }
+
+.full {
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 800;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 2px solid #d5ddef;
+  background: #fff;
+  color: #1f2a44;
+  cursor: pointer;
+}
+
+.arena {
+  display: grid;
+  grid-template-columns: 1fr minmax(150px, 0.7fr) 1fr;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.side {
+  border-radius: 22px;
+  padding: 12px;
+  transition: filter 0.2s;
+  touch-action: manipulation;
+  user-select: none;
+}
+.side.left { background: linear-gradient(180deg, #dcecff, #b9d8ff); border: 4px solid #2f9bff; }
+.side.right { background: linear-gradient(180deg, #ffe0e3, #ffc0c6); border: 4px solid #ff5c6a; }
+.side.frozen { filter: grayscale(0.8) brightness(0.9); }
+.side.frozen::after { content: "\2744\FE0F"; font-size: 2rem; }
+
+.player { font-weight: 900; font-size: 1.1rem; }
+.left .player { color: #1d5fc8; }
+.right .player { color: #c2304a; }
+
+.score {
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+.left .score { color: #1d5fc8; }
+.right .score { color: #c2304a; }
+
+.choices { display: grid; gap: 10px; }
+
+/* Klallam stacks combining marks that other fonts misplace, so it never falls back. */
+.choice {
+  font-family: "Charis", serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  min-height: 64px;
+  padding: 12px 8px;
+  border-radius: 16px;
+  border: 3px solid #ffffff;
+  background: #ffffff;
+  color: #1f2a44;
+  cursor: pointer;
+  word-break: keep-all;
+  overflow-wrap: normal;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.12);
+  touch-action: manipulation;
+}
+.choice.wrong { background: #ffe1e8; border-color: #ff5c8a; opacity: 0.6; }
+.choice.won { background: #18c29c; border-color: #0e9a7b; color: #fff; }
+.choice.answer { border-color: #18c29c; }
+
+.middle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.vs {
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: #fff;
+  background: linear-gradient(135deg, #2f9bff, #ff5c6a);
+  border-radius: 999px;
+  padding: 6px 16px;
+}
+.prompt {
+  width: 100%;
+  min-height: 150px;
+  border-radius: 22px;
+  border: 4px solid #ffd447;
+  background: #fffbe8;
+  display: grid;
+  place-items: center;
+  padding: 8px;
+}
+.prompt-pic { width: 100%; max-width: 200px; aspect-ratio: 1; object-fit: contain; }
+.english { font-size: 1.6rem; font-weight: 900; color: #1f2a44; }
+.answer { min-height: 1.8em; font-family: "Charis", serif; font-size: 1.4rem; font-weight: 700; color: #0e9a7b; opacity: 0; }
+.answer.shown { opacity: 1; }
+
+.done { padding: 30px 10px; border-radius: 22px; }
+.done.left { background: #dcecff; }
+.done.right { background: #ffe0e3; }
+.done .trophy { font-size: 4rem; }
+.done h2 { margin: 8px 0; font-size: 2.2rem; }
+
+@media (max-width: 700px) {
+  .arena { grid-template-columns: 1fr 1fr; }
+  .middle { grid-column: 1 / -1; grid-row: 1; }
+  .choice { font-size: 1.1rem; min-height: 52px; }
+}
