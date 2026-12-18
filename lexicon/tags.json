@@ -150,8 +150,7 @@
       "tag": "holidays",
       "label": "Holidays",
       "order": 24,
-      "section": "phrases",
-      "comingSoon": true
+      "section": "phrases"
     },
     {
       "tag": "land-animals",
@@ -197,8 +196,7 @@
       "tag": "people",
       "label": "People",
       "order": 36,
-      "section": "frequent-words",
-      "comingSoon": true
+      "section": "frequent-words"
     },
     {
       "tag": "job",

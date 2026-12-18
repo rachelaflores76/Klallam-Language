@@ -388,7 +388,8 @@
       "audio": "mother.mp3",
       "image": null,
       "tags": [
-        "ch-4"
+        "ch-4",
+        "people"
       ],
       "needs_review": false,
       "review_reasons": []
@@ -459,11 +460,12 @@
         "U+010D",
         "U+0063"
       ],
-      "english": "uncle, aunt",
+      "english": "aunt or uncle",
       "audio": "uncle,aunt.mp3",
       "image": null,
       "tags": [
-        "ch-4"
+        "ch-4",
+        "people"
       ],
       "needs_review": false,
       "review_reasons": []
@@ -2294,10 +2296,11 @@
         "U+0074"
       ],
       "english": "father",
-      "audio": null,
+      "audio": "family-father.mp3",
       "image": null,
       "tags": [
-        "ch-4"
+        "ch-4",
+        "people"
       ],
       "needs_review": true,
       "review_reasons": [
@@ -2359,11 +2362,12 @@
         "U+0061",
         "U+0294"
       ],
-      "english": "friend",
-      "audio": null,
+      "english": "friend/relative",
+      "audio": "family-friend-relative.mp3",
       "image": null,
       "tags": [
-        "ch-4"
+        "ch-4",
+        "people"
       ],
       "needs_review": true,
       "review_reasons": [
@@ -8711,6 +8715,957 @@
       "review_reasons": [
         "no recording linked"
       ]
+    },
+    {
+      "id": "christmas",
+      "klallam": "kə́sməs",
+      "codepoints": [
+        "U+006B",
+        "U+0259",
+        "U+0301",
+        "U+0073",
+        "U+006D",
+        "U+0259",
+        "U+0073"
+      ],
+      "english": "Christmas",
+      "audio": "holiday-christmas.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "hanukkah",
+      "klallam": "háʔnəkə",
+      "codepoints": [
+        "U+0068",
+        "U+00E1",
+        "U+0294",
+        "U+006E",
+        "U+0259",
+        "U+006B",
+        "U+0259"
+      ],
+      "english": "Hanukkah",
+      "audio": "holiday-hanukkah.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "kwanzaa",
+      "klallam": "kʷánc̕ə",
+      "codepoints": [
+        "U+006B",
+        "U+02B7",
+        "U+00E1",
+        "U+006E",
+        "U+0063",
+        "U+0315",
+        "U+0259"
+      ],
+      "english": "Kwanzaa",
+      "audio": "holiday-kwanzaa.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "new-year",
+      "klallam": "x̣ə́w̕əs sčiʔánəŋ",
+      "codepoints": [
+        "U+0078",
+        "U+0323",
+        "U+0259",
+        "U+0301",
+        "U+0077",
+        "U+0315",
+        "U+0259",
+        "U+0073",
+        "U+0020",
+        "U+0073",
+        "U+010D",
+        "U+0069",
+        "U+0294",
+        "U+00E1",
+        "U+006E",
+        "U+0259",
+        "U+014B"
+      ],
+      "english": "New Year",
+      "audio": "holiday-new-year.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "merry",
+      "klallam": "máli",
+      "codepoints": [
+        "U+006D",
+        "U+00E1",
+        "U+006C",
+        "U+0069"
+      ],
+      "english": "merry",
+      "audio": "holiday-merry.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "happy-having-fun",
+      "klallam": "ʔə́yəs",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0259",
+        "U+0073"
+      ],
+      "english": "happy; having fun",
+      "audio": "holiday-happy-having-fun.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "glad-happy",
+      "klallam": "šaʔšúʔɬ",
+      "codepoints": [
+        "U+0161",
+        "U+0061",
+        "U+0294",
+        "U+0161",
+        "U+00FA",
+        "U+0294",
+        "U+026C"
+      ],
+      "english": "glad; happy",
+      "audio": "holiday-glad-happy.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "get-along-well-happy-together",
+      "klallam": "ʔiʔnə́kʷi",
+      "codepoints": [
+        "U+0294",
+        "U+0069",
+        "U+0294",
+        "U+006E",
+        "U+0259",
+        "U+0301",
+        "U+006B",
+        "U+02B7",
+        "U+0069"
+      ],
+      "english": "get along well; happy together",
+      "audio": "holiday-get-along.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "to-be-nice-pleasant-at-peace-calm-happy",
+      "klallam": "ʔáʔiʔ",
+      "codepoints": [
+        "U+0294",
+        "U+00E1",
+        "U+0294",
+        "U+0069",
+        "U+0294"
+      ],
+      "english": "to be nice; pleasant; at peace; calm; happy",
+      "audio": "holiday-at-peace.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "a-good-time-a-joyful-time",
+      "klallam": "ʔəyətásəŋ",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0079",
+        "U+0259",
+        "U+0074",
+        "U+00E1",
+        "U+0073",
+        "U+0259",
+        "U+014B"
+      ],
+      "english": "a good time; a joyful time",
+      "audio": "holiday-good-time.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "enjoy-it-them-love-it-them-like-it-them",
+      "klallam": "ʔiʔtáxʷ",
+      "codepoints": [
+        "U+0294",
+        "U+0069",
+        "U+0294",
+        "U+0074",
+        "U+00E1",
+        "U+0078",
+        "U+02B7"
+      ],
+      "english": "enjoy it/them; love it/them; like it/them",
+      "audio": "holiday-enjoy-it.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "merry-christmas",
+      "klallam": "ʔə́yəs kə́sməs",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0259",
+        "U+0073",
+        "U+0020",
+        "U+006B",
+        "U+0259",
+        "U+0301",
+        "U+0073",
+        "U+006D",
+        "U+0259",
+        "U+0073"
+      ],
+      "english": "Merry Christmas",
+      "audio": "holiday-merry-christmas.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "happy-hanukkah",
+      "klallam": "ʔə́yəs háʔnəkə",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0259",
+        "U+0073",
+        "U+0020",
+        "U+0068",
+        "U+00E1",
+        "U+0294",
+        "U+006E",
+        "U+0259",
+        "U+006B",
+        "U+0259"
+      ],
+      "english": "Happy Hanukkah",
+      "audio": "holiday-happy-hanukkah.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "happy-kwanzaa",
+      "klallam": "ʔə́yəs kʷánc̕ə",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0259",
+        "U+0073",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+00E1",
+        "U+006E",
+        "U+0063",
+        "U+0315",
+        "U+0259"
+      ],
+      "english": "Happy Kwanzaa",
+      "audio": "holiday-happy-kwanzaa.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "happy-new-year",
+      "klallam": "ʔə́yəs x̣ə́w̕əs sčiʔánəŋ",
+      "codepoints": [
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0259",
+        "U+0073",
+        "U+0020",
+        "U+0078",
+        "U+0323",
+        "U+0259",
+        "U+0301",
+        "U+0077",
+        "U+0315",
+        "U+0259",
+        "U+0073",
+        "U+0020",
+        "U+0073",
+        "U+010D",
+        "U+0069",
+        "U+0294",
+        "U+00E1",
+        "U+006E",
+        "U+0259",
+        "U+014B"
+      ],
+      "english": "Happy New Year",
+      "audio": "holiday-happy-new-year.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "my-good-friend",
+      "klallam": "siʔám̕ nəsčáʔčaʔ",
+      "codepoints": [
+        "U+0073",
+        "U+0069",
+        "U+0294",
+        "U+00E1",
+        "U+006D",
+        "U+0315",
+        "U+0020",
+        "U+006E",
+        "U+0259",
+        "U+0073",
+        "U+010D",
+        "U+00E1",
+        "U+0294",
+        "U+010D",
+        "U+0061",
+        "U+0294"
+      ],
+      "english": "My good friend",
+      "audio": "holiday-my-good-friend.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "i-m-thinking-of-you",
+      "klallam": "nəsháhək̕ʷ cxʷ",
+      "codepoints": [
+        "U+006E",
+        "U+0259",
+        "U+0073",
+        "U+0068",
+        "U+00E1",
+        "U+0068",
+        "U+0259",
+        "U+006B",
+        "U+0315",
+        "U+02B7",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7"
+      ],
+      "english": "I’m thinking of you",
+      "audio": "holiday-thinking-of-you.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "i-m-thankful-for-you",
+      "klallam": "háʔnəŋ cn ʔaʔ nə́kʷ",
+      "codepoints": [
+        "U+0068",
+        "U+00E1",
+        "U+0294",
+        "U+006E",
+        "U+0259",
+        "U+014B",
+        "U+0020",
+        "U+0063",
+        "U+006E",
+        "U+0020",
+        "U+0294",
+        "U+0061",
+        "U+0294",
+        "U+0020",
+        "U+006E",
+        "U+0259",
+        "U+0301",
+        "U+006B",
+        "U+02B7"
+      ],
+      "english": "I’m thankful for you",
+      "audio": "holiday-thankful-for-you.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "i-like-you-love-you",
+      "klallam": "nəsƛ̕éʔ cxʷ",
+      "codepoints": [
+        "U+006E",
+        "U+0259",
+        "U+0073",
+        "U+019B",
+        "U+0315",
+        "U+00E9",
+        "U+0294",
+        "U+0020",
+        "U+0063",
+        "U+0078",
+        "U+02B7"
+      ],
+      "english": "I like you/love you",
+      "audio": "holiday-i-love-you.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "enjoy-your-day",
+      "klallam": "ʔiʔtáxʷ kʷi cə ʔən̕skʷáči",
+      "codepoints": [
+        "U+0294",
+        "U+0069",
+        "U+0294",
+        "U+0074",
+        "U+00E1",
+        "U+0078",
+        "U+02B7",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0069",
+        "U+0020",
+        "U+0063",
+        "U+0259",
+        "U+0020",
+        "U+0294",
+        "U+0259",
+        "U+006E",
+        "U+0315",
+        "U+0073",
+        "U+006B",
+        "U+02B7",
+        "U+00E1",
+        "U+010D",
+        "U+0069"
+      ],
+      "english": "Enjoy your day",
+      "audio": "holiday-enjoy-your-day.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "eat-drink-and-be-merry",
+      "klallam": "ʔíɬən kʷi, qʷúʔqʷaʔ kʷi, ʔiʔ šaʔšúʔɬ kʷi",
+      "codepoints": [
+        "U+0294",
+        "U+00ED",
+        "U+026C",
+        "U+0259",
+        "U+006E",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0069",
+        "U+002C",
+        "U+0020",
+        "U+0071",
+        "U+02B7",
+        "U+00FA",
+        "U+0294",
+        "U+0071",
+        "U+02B7",
+        "U+0061",
+        "U+0294",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0069",
+        "U+002C",
+        "U+0020",
+        "U+0294",
+        "U+0069",
+        "U+0294",
+        "U+0020",
+        "U+0161",
+        "U+0061",
+        "U+0294",
+        "U+0161",
+        "U+00FA",
+        "U+0294",
+        "U+026C",
+        "U+0020",
+        "U+006B",
+        "U+02B7",
+        "U+0069"
+      ],
+      "english": "Eat, drink, and be merry.",
+      "audio": "holiday-eat-drink-be-merry.mp3",
+      "image": null,
+      "tags": [
+        "holidays"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "sibling-cousin-general-any",
+      "klallam": "sʔúq̓ʷaʔ",
+      "codepoints": [
+        "U+0073",
+        "U+0294",
+        "U+00FA",
+        "U+0071",
+        "U+0313",
+        "U+02B7",
+        "U+0061",
+        "U+0294"
+      ],
+      "english": "sibling, cousin (general, any)",
+      "audio": "family-sibling-cousin.mp3",
+      "image": null,
+      "tags": [
+        "people"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "sibling-cousin-of-opposite-sex",
+      "klallam": "ʔáyəs",
+      "codepoints": [
+        "U+0294",
+        "U+00E1",
+        "U+0079",
+        "U+0259",
+        "U+0073"
+      ],
+      "english": "sibling/cousin of opposite sex",
+      "audio": "family-opposite-sibling.mp3",
+      "image": null,
+      "tags": [
+        "people"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "oldest-sibling-of-a-group",
+      "klallam": "yúƛ̓",
+      "codepoints": [
+        "U+0079",
+        "U+00FA",
+        "U+019B",
+        "U+0313"
+      ],
+      "english": "oldest sibling (of a group)",
+      "audio": "family-oldest-sibling.mp3",
+      "image": null,
+      "tags": [
+        "people"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "older-sibling",
+      "klallam": "sxʷtúnəq",
+      "codepoints": [
+        "U+0073",
+        "U+0078",
+        "U+02B7",
+        "U+0074",
+        "U+00FA",
+        "U+006E",
+        "U+0259",
+        "U+0071"
+      ],
+      "english": "older sibling",
+      "audio": "family-older-sibling.mp3",
+      "image": null,
+      "tags": [
+        "people"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "younger-sibling-adult-grown",
+      "klallam": "saʔə́y̓čən̓",
+      "codepoints": [
+        "U+0073",
+        "U+0061",
+        "U+0294",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0313",
+        "U+010D",
+        "U+0259",
+        "U+006E",
+        "U+0313"
+      ],
+      "english": "younger sibling (adult/grown)",
+      "audio": "family-younger-sibling-adult.mp3",
+      "image": null,
+      "tags": [
+        "people"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "younger-sibling-still-a-child",
+      "klallam": "saʔčúʔiɬ",
+      "codepoints": [
+        "U+0073",
+        "U+0061",
+        "U+0294",
+        "U+010D",
+        "U+00FA",
+        "U+0294",
+        "U+0069",
+        "U+026C"
+      ],
+      "english": "younger sibling (still a child)",
+      "audio": "family-younger-sibling-child.mp3",
+      "image": null,
+      "tags": [
+        "people"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "youngest-sibling-of-a-group",
+      "klallam": "ʔuʔúy̓č",
+      "codepoints": [
+        "U+0294",
+        "U+0075",
+        "U+0294",
+        "U+00FA",
+        "U+0079",
+        "U+0313",
+        "U+010D"
+      ],
+      "english": "youngest sibling (of a group)",
+      "audio": "family-youngest-sibling.mp3",
+      "image": null,
+      "tags": [
+        "people"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "son-daughter",
+      "klallam": "ŋə́naʔ",
+      "codepoints": [
+        "U+014B",
+        "U+0259",
+        "U+0301",
+        "U+006E",
+        "U+0061",
+        "U+0294"
+      ],
+      "english": "son/daughter",
+      "audio": "family-son-daughter.mp3",
+      "image": null,
+      "tags": [
+        "people"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "baby-son-daughter",
+      "klallam": "ŋáʔnaʔ",
+      "codepoints": [
+        "U+014B",
+        "U+00E1",
+        "U+0294",
+        "U+006E",
+        "U+0061",
+        "U+0294"
+      ],
+      "english": "baby son/daughter",
+      "audio": "family-baby-son-daughter.mp3",
+      "image": null,
+      "tags": [
+        "people"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "great-grandparent",
+      "klallam": "č̓áʔmaʔqʷ",
+      "codepoints": [
+        "U+010D",
+        "U+0313",
+        "U+00E1",
+        "U+0294",
+        "U+006D",
+        "U+0061",
+        "U+0294",
+        "U+0071",
+        "U+02B7"
+      ],
+      "english": "great-grandparent",
+      "audio": "family-great-grandparent.mp3",
+      "image": null,
+      "tags": [
+        "people"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "grandpa",
+      "klallam": "síyaʔ",
+      "codepoints": [
+        "U+0073",
+        "U+00ED",
+        "U+0079",
+        "U+0061",
+        "U+0294"
+      ],
+      "english": "grandpa",
+      "audio": "family-grandpa.mp3",
+      "image": null,
+      "tags": [
+        "people"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "grandma",
+      "klallam": "sséʔyaʔ",
+      "codepoints": [
+        "U+0073",
+        "U+0073",
+        "U+00E9",
+        "U+0294",
+        "U+0079",
+        "U+0061",
+        "U+0294"
+      ],
+      "english": "grandma",
+      "audio": "family-grandma.mp3",
+      "image": null,
+      "tags": [
+        "people"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "nephew-niece",
+      "klallam": "stíkʷən",
+      "codepoints": [
+        "U+0073",
+        "U+0074",
+        "U+00ED",
+        "U+006B",
+        "U+02B7",
+        "U+0259",
+        "U+006E"
+      ],
+      "english": "nephew/niece",
+      "audio": "family-nephew-niece.mp3",
+      "image": null,
+      "tags": [
+        "people"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "grandchild",
+      "klallam": "ʔíŋəc",
+      "codepoints": [
+        "U+0294",
+        "U+00ED",
+        "U+014B",
+        "U+0259",
+        "U+0063"
+      ],
+      "english": "grandchild",
+      "audio": "family-grandchild.mp3",
+      "image": null,
+      "tags": [
+        "people"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "spouse-partner",
+      "klallam": "sq̓ʷúʔšən",
+      "codepoints": [
+        "U+0073",
+        "U+0071",
+        "U+0313",
+        "U+02B7",
+        "U+00FA",
+        "U+0294",
+        "U+0161",
+        "U+0259",
+        "U+006E"
+      ],
+      "english": "spouse/partner",
+      "audio": "family-spouse-partner.mp3",
+      "image": null,
+      "tags": [
+        "people"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "sweetheart-bf-gf",
+      "klallam": "siyáʔ",
+      "codepoints": [
+        "U+0073",
+        "U+0069",
+        "U+0079",
+        "U+00E1",
+        "U+0294"
+      ],
+      "english": "sweetheart/bf/gf",
+      "audio": "family-sweetheart.mp3",
+      "image": null,
+      "tags": [
+        "people"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "my-husband",
+      "klallam": "nəswə́y̓qaʔ",
+      "codepoints": [
+        "U+006E",
+        "U+0259",
+        "U+0073",
+        "U+0077",
+        "U+0259",
+        "U+0301",
+        "U+0079",
+        "U+0313",
+        "U+0071",
+        "U+0061",
+        "U+0294"
+      ],
+      "english": "(my) husband",
+      "audio": "family-my-husband.mp3",
+      "image": null,
+      "tags": [
+        "people"
+      ],
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "id": "my-wife",
+      "klallam": "nəsɬániʔ",
+      "codepoints": [
+        "U+006E",
+        "U+0259",
+        "U+0073",
+        "U+026C",
+        "U+00E1",
+        "U+006E",
+        "U+0069",
+        "U+0294"
+      ],
+      "english": "(my) wife",
+      "audio": "family-my-wife.mp3",
+      "image": null,
+      "tags": [
+        "people"
+      ],
+      "needs_review": false,
+      "review_reasons": []
     }
   ]
 }

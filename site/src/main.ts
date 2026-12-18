@@ -112,6 +112,8 @@ interface GameTab {
   minWords?: number;
   /** The sections this game appears in. Leave out for every section. */
   sections?: string[];
+  /** A picture game: offered only in chapters where every word has a picture. */
+  pictures?: boolean;
 }
 
 /**
@@ -123,7 +125,13 @@ const MIN_SPOKEN_WORDS = 4;
 /** The games offered for a chapter: those that appear in the chapter's section. */
 function gamesFor(chapter: Chapter): GameTab[] {
   const section = chapter.section ?? "grammar";
-  return GAMES.filter((game) => game.sections === undefined || game.sections.includes(section));
+  const words = getWords().filter((entry) => entry.tags.includes(chapter.tag));
+  const allPictured = words.length > 0 && words.every((entry) => entry.image !== null);
+  return GAMES.filter(
+    (game) =>
+      (game.sections === undefined || game.sections.includes(section)) &&
+      (game.pictures !== true || allPictured)
+  );
 }
 
 const GAMES: GameTab[] = [
@@ -198,6 +206,7 @@ const GAMES: GameTab[] = [
     load: () => import("@klallam/picturematch"),
     minWords: 4,
     // A picture game, for the chapters whose words have pictures (Animals, Dec 2026).
+    pictures: true,
     sections: ["frequent-words"],
   },
   {
@@ -208,6 +217,7 @@ const GAMES: GameTab[] = [
     // Picture Rain is Phrase Rain showing the picture instead of the English.
     load: () => import("@klallam/phraserain"),
     minWords: 3,
+    pictures: true,
     sections: ["frequent-words"],
   },
   {
@@ -217,6 +227,7 @@ const GAMES: GameTab[] = [
     wordsToHand: (chapter) => chapterWordIds(chapter),
     load: () => import("@klallam/animalparade"),
     minWords: 3,
+    pictures: true,
     sections: ["frequent-words"],
   },
   {
