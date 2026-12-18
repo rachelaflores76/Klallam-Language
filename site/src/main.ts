@@ -64,6 +64,7 @@ const DECORATION: Record<string, Decoration> = {
   technology: { color: "green", icon: "\u{1F4F1}" },
   spouse: { color: "teal", icon: "\u{1F491}" },
   "playing-games": { color: "orange", icon: "\u{1F3B2}" },
+  holidays: { color: "teal", icon: "\u{1F384}" },
   "land-animals": { color: "green", icon: "\u{1F43B}" },
   // Frequent Words categories, coming soon until their word lists are ready.
   transportation: { color: "blue", icon: "\u{1F6F6}" },

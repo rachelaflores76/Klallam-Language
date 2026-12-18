@@ -147,6 +147,13 @@
       "section": "phrases"
     },
     {
+      "tag": "holidays",
+      "label": "Holidays",
+      "order": 24,
+      "section": "phrases",
+      "comingSoon": true
+    },
+    {
       "tag": "land-animals",
       "label": "Land Animals",
       "order": 30,
